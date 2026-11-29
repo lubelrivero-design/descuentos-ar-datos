@@ -1,5 +1,32 @@
 # Cambios
 
+## 2026-11-29 — Domingo sin altas ni bajas a mano; Comafi confirma 7; el resto de la agenda no trae nada cargable; Macro por script
+
+**1096 promos (igual que ayer).** Altas a mano: 0. Bajas a mano: 0. Revividas a mano: 0. Confirmadas a mano: 7 (Comafi, lectura del 29/11). `validar.js --arreglar` salió sin errores. Visibles sin verificar hace más de 10 días: 754 (ayer 749).
+
+- Macro (`node tools/cargar-macro.js`, sobre la lectura del 29/11):
+  - `Macro: 157 promos en porcentaje armadas de 5546 filas (1034 de MODO quedan afuera por no tener provincia conocida, 4289 ya vencidas) · 0 altas · 149 renovadas · 8 revividas · 9 bajas · 0 ya estaban cargadas a mano`
+  - Son del script, no las toqué.
+
+### Cómo se juntó el texto
+**A las 07:41 `crudo/` estaba en el 28/11: el cron de las 7 no había corrido, sexto día seguido.** Disparé `recolectar.yml` completo y llegó "Texto de las fuentes al 2026-11-29 07:54" en unos 13 minutos. No se pudieron leer hoy (quedan con su lectura anterior, no se borró nada): La Anónima (vino vacía, queda la del 28/11), Frávega (bloqueo "The request could not be satisfied", queda la del 28/11), YPF (28/11) y Santander (ERROR, como siempre). Siguen viejas como antes: BPN (1/10), ICBC (8/11), Supervielle (4/11), Yaguar (17/11), McDonald's y Musimundo (agosto).
+
+### Confirmadas
+- **Comafi (7)**: el listado de supermercados del 29/11 es idéntico al del 28/11 (solo cambian los Ray ID de Cloudflare en las otras secciones): `comafi-changomas-martes`, `comafi-coto-martes-30` (35% martes), `comafi-makro-miercoles-20`, `cuotas-comafi-makro-3`, `comafi-petshops-mar-jue-20`, `comafi-puppis-mar-jue-20` y `comafi-rappi-unico-30`. Fuente sumada y `verificado` al 29/11.
+
+### Agenda del día
+- **Trabajadas (las 7 que dio la agenda)**:
+  - **dr-ahorro** (29/11): idéntica a ayer (sigue el problema del certificado / home sin promos bancarias). Nada para cargar.
+  - **fravega**: hoy bloqueada; la lectura del 28/11 es solo menú, cupones (AIRES10, BLACK50MIL) y pie, sin promos bancarias. Nada para cargar.
+  - **comafi** (29/11): ver arriba. Las tarjetas de MODO sin detalle siguen sin tope ni vigencia: no se cargan. Combustible, salud, promos del mes y MODO siguen trabadas en Cloudflare.
+  - **la-anonima**: hoy vino vacía; la del 28/11 es la vidriera de Black Friday (productos con % OFF propio), sin ninguna promo bancaria. Nada para cargar.
+  - **maxiconsumo** (29/11): idéntica a ayer. Solo el árbol de categorías y el legal ("promociones bancarias con tarjetas de crédito no válidas pagando desde la web. Consultar medios de pago en puntos de venta"). La sección Promociones viene vacía. Nada para cargar.
+  - **vital** (29/11): idéntica a ayer. Aparecen los filtros "Por día / Por medio de pago" pero sin ninguna tarjeta de promo: el listado se carga aparte y la receta no lo alcanza. Nada para cargar.
+  - **shell** (29/11): igual que ayer, beneficios del club de puntos de Shell Box (10% V-Power, tiendas, lubricantes) sin días ni banco. No se carga.
+- **Quedaron**: ninguna (la agenda trajo 7; la sección "deuda" vino vacía, `cruzar.js` da 0 promos con vigencia asumida).
+- **Para Lucía**: **vital** y **maxiconsumo** "nunca aportan" porque la receta no llega al listado (Vital muestra los filtros vacíos; Maxiconsumo la sección Promociones vacía). **La Anónima** vino vacía y su URL muestra la home de Black Friday, no las promos bancarias. Frávega hoy bloqueó a GitHub. El cron de las 7 de GitHub va seis días seguidos sin correr a tiempo. **Mañana es 30/11 y pasado el 1/12**: muchas promos vencen el 30 (las de Comafi incluidas), así que el rollover del 1/12 va a ser grande. Lo demás, como ayer (ypf, farmacity, ICBC, Supervielle).
+
+
 ## 2026-11-28 — Sábado sin altas ni bajas a mano; Comafi confirma 7; el resto de la agenda vino igual que ayer; Macro por script
 
 **1096 promos (igual que ayer).** Altas a mano: 0. Bajas a mano: 0. Revividas a mano: 0. Confirmadas a mano: 7 (Comafi, lectura del 28/11). `validar.js --arreglar` salió sin errores. Visibles sin verificar hace más de 10 días: 749 (ayer 752).
