@@ -1,5 +1,41 @@
 # Cambios
 
+## 2026-11-30 — Último día del mes: MODO estira Disco, Vea, Coto y Diarco Barrio; Comafi confirma 7; agenda sin nada cargable; Macro por script
+
+**1096 promos (igual que ayer).** Altas a mano: 0. Bajas a mano: 0. **Revividas: 1** (Diarco Barrio, ver abajo). Confirmadas/estiradas a mano: 12. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida. Visibles sin verificar hace más de 10 días: 753 (ayer 754).
+
+- Macro (`node tools/cargar-macro.js`, sobre la lectura del 30/11):
+  - `Macro: 160 promos en porcentaje armadas de 5536 filas (1020 de MODO quedan afuera por no tener provincia conocida, 4298 ya vencidas) · 0 altas · 147 renovadas · 13 revividas · 10 bajas · 0 ya estaban cargadas a mano`
+  - Son del script, no las toqué.
+
+### Cómo se juntó el texto
+**A las 07:41 `crudo/` estaba en el 29/11: el cron de las 7 no había corrido, séptimo día seguido.** Disparé `recolectar.yml` completo y llegó "Texto de las fuentes al 2026-11-30 07:54" en unos 13 minutos. No se pudieron leer hoy (quedan con su lectura anterior, no se borró nada): YPF (queda la del 29/11, que igual es "página no disponible"), Pampa (OJO en la cabecera) y Santander (ERROR, como siempre). Siguen viejas como antes: BPN (1/10), ICBC (8/11), Supervielle (4/11), Yaguar (17/11, bloqueo de Cloudflare), McDonald's y Musimundo (agosto). **MODO ayer había venido vacío (0 de 0 links); hoy vino entero (45 de 45).**
+
+### ⚠️ Revivida — que lo mire un humano
+- **`modo-diarco-barrio-vie-dom-20-nov`**: estaba hasta el 29/11. Las bases de MODO de hoy (`diarcopueblo-pdv-nov26`) dicen **"DESDE EL 07/11/2026 HASTA EL 27/12/2026"**, mismo 20%, sin tope, mínimo $35.000, mismas sucursales. Le puse `vigencia_hasta` 27/12.
+
+### Estiradas con las bases de MODO (nivel 1, leídas hoy)
+- **`modo-disco-viernes-sabado-20`**: 30/11 → **31/12/2026**. La web de Disco todavía dice "del 01/06 al 30/11", pero la base de MODO (Play Digital) dice 01/11 al 31/12 y manda. El tope sale cortado en el texto ("$25…"): no lo cargué, sigue con "tope no publicado". Sumé `bancos` (las 20 entidades adheridas que existen como medio).
+- **`modo-vea-viernes-20`**: 30/11 → **31/12/2026** (y desde el 01/11). Tope $25.000 queda el de la web de Vea. Sumé `bancos`.
+- **`modo-coto-martes-25`**: 30/11 → **28/02/2027**. Sin tope, igual que antes.
+- **`modo-dia-vie-sab`**: confirmada, la base dice 01/11 al 31/12 (ya estaba así).
+- El resto de los slugs de MODO es igual al 28/11 (la última lectura completa). Las promos de cadenas regionales (Josimar, Almacor, Supers de Córdoba, Nini, Granja Benedetti, El Túnel, WICO, MasGo, Corrientes) siguen sin cargar porque las bases no dicen la provincia.
+
+### Confirmadas
+- **Comafi (7)**: el listado de supermercados del 30/11 es idéntico al del 29/11: `comafi-changomas-martes`, `comafi-coto-martes-30`, `comafi-makro-miercoles-20`, `cuotas-comafi-makro-3`, `comafi-petshops-mar-jue-20`, `comafi-puppis-mar-jue-20`, `comafi-rappi-unico-30`. Vencen hoy; mañana van al rollover.
+
+### Agenda del día
+- **Trabajadas (las 7 que dio la agenda)**:
+  - **dr-ahorro** (30/11): igual que ayer, sin promos bancarias (problema de certificado). Nada para cargar.
+  - **fravega** (30/11, hoy sí entró): solo cupones (cambió AIRES10 por MINI15) y menú. Sin promos bancarias.
+  - **comafi** (30/11): ver arriba. Combustible, salud, promos del mes y MODO siguen trabadas en Cloudflare, así que `comafi-axion-lunes-20`, `comafi-ypf-sabado-20` y `comafi-shell-domingo-20` no se pudieron releer (vencen hoy).
+  - **yaguar**: sigue bloqueada por Cloudflare desde GitHub; la última lectura (17/11) es la propia página de bloqueo. Nada para cargar.
+  - **ypf**: hoy no se pudo leer; la del 29/11 es solo el menú y "esta página no está disponible en este momento". Nada para cargar.
+  - **axion** (30/11): igual que ayer; aparece "Promoción Combustible Super" pero solo el título y el arranque de las bases, sin días, %, banco ni vigencia. No se carga.
+  - **shell** (30/11): igual que ayer, beneficios del club de puntos Shell Box sin días ni banco. `supervielle-shell-domingo` no se puede confirmar desde acá.
+- **Quedaron**: ninguna (la sección "deuda" vino vacía).
+- **Para Lucía**: **mañana es 1/12, rollover grande**. **YPF**: la URL `/promociones` devuelve "página no disponible", habría que buscarle otra. **Axion**: la receta no entra a las bases de "Promoción Combustible Super". **Yaguar** bloquea a GitHub. El cron de las 7 de GitHub va siete días seguidos sin correr a tiempo.
+
 ## 2026-11-29 — Domingo sin altas ni bajas a mano; Comafi confirma 7; el resto de la agenda no trae nada cargable; Macro por script
 
 **1096 promos (igual que ayer).** Altas a mano: 0. Bajas a mano: 0. Revividas a mano: 0. Confirmadas a mano: 7 (Comafi, lectura del 29/11). `validar.js --arreglar` salió sin errores. Visibles sin verificar hace más de 10 días: 754 (ayer 749).
