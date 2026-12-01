@@ -1,5 +1,59 @@
 # Cambios
 
+## 2026-12-01 — Rollover de diciembre: 6 estiradas, 68 confirmadas con texto de hoy, 7 retiradas; **72 quedan vencidas al 30/11** porque sus fuentes hoy no sirven
+
+**1098 promos (1 alta de Macro por script).** **Visibles hoy: 322** (ayer 400; de esas, Macro 151). La caída son las 72 que vencían el 30/11, llevaban más de 10 días sin releerse y hoy no hubo fuente buena para confirmarlas: **por regla no se estiraron**, quedan con su fecha del 30/11 y no se ven hasta que una fuente las confirme. Solo **1 visible con vigencia asumida** (Comafi Puppis). `validar.js --arreglar` salió sin errores.
+
+- Macro (`node tools/cargar-macro.js`). Lo corrí dos veces: a las 07:41 con la lectura del 30/11 y de nuevo con la del 1/12, que llegó después. La que vale es la segunda:
+  - `Macro: 152 promos en porcentaje armadas de 5529 filas (989 de MODO quedan afuera por no tener provincia conocida, 4338 ya vencidas) · 1 altas · 126 renovadas · 25 revividas · 34 bajas · 0 ya estaban cargadas a mano`
+  - Son del script, no las toqué. Las 34 bajas son por fin de mes, según el propio script.
+
+### Cómo se juntó el texto
+A las 07:41 `crudo/` estaba en el 30/11 (el cron de las 7 otra vez no había corrido, **octavo día seguido**). Disparé `recolectar.yml` completo y a los ~22 minutos llegó "Texto de las fuentes al 2026-12-01 07:53" (39 fuentes con `leido: 2026-12-01`). **No se pudieron leer hoy** (no borré nada): Santander (ERROR de timeout, como siempre), ICBC (timeout, queda la del 8/11), Supervielle (vino vacía, queda la del 4/11), La Anónima (vacía), Frávega (bloqueo de CloudFront, queda la del 30/11), BPN y Yaguar (siguen viejas). **Vinieron rotas o a medias**: Naranja X (2 tarjetas, ubicación "Chicago"), Carrefour (9 tarjetas de 30), MODO (45 links, con Disco y Vea afuera por la rotación del listado).
+
+### El rollover
+De las promos visibles que vencían el 30/11 (sin Macro, que va por script): **6 se estiraron al 31/12 con `vigencia_asumida: "2026-12-01"`** (las de Comafi releídas ayer) y **138 no se estiraron** por llevar más de 10 días sin verificar. Después releí las fuentes de hoy y confirmé 59 de esas 138, más las 6 de Comafi y 3 de MODO que ya iban más allá del 30/11. **Queda 1 asumida**: `comafi-puppis-mar-jue-20` — Puppis no salió hoy en el listado de Comafi (ayer sí; el listado rota entre 27 y 30 tarjetas), así que no la retiré.
+
+### Confirmadas con texto de hoy (68)
+- **Banco Ciudad (23)**, con el catálogo completo de la API: Farmacias ABC, combustible domingo, cuotas de Casa del Audio/Samsung/Almundo/Plataforma 10/On City/bicicleterías/Frávega, Comercios Vecinos, The Food Market, deportivas y calzado martes, librerías viernes, Coto lunes 25%, Arredo, perfumerías martes, Alpinestars, cines 50%, ferias, RES, gastronómicos Buepp y farmacias jubilados. La API no trae vigencia: las estiré al 31/12.
+- **Comafi (6)**: Coto martes 35%, Makro miércoles, Makro 3 cuotas, petshops, Rappi ÚNICO y ChangoMás martes (esta vale hasta el 31/01).
+- **Carrefour (7)**, legales hasta el 31/12: ANSES/mayores de 60, Club La Nación lunes, Carrefour Banco martes 20%, Mercado Pago 3 cuotas, Cuenta DNI miércoles, empleados públicos miércoles, Mercado Pago jueves 15%.
+- **ChangoMás (5)**, legales de diciembre: Mercado Pago martes 15%, BNA miércoles 35%, MODO lunes (7, 14, 21 y 28/12), ANSES, empleados públicos.
+- **Easy (6)**: Macro 3 y 6 cuotas, SOL 3 y 6 cuotas, Cencopay 12 cuotas y Cencopay Cuenta jueves 15%. **Corrección:** `cuotas-cencopay-easy-12` ahora pide compras de más de **$200.000** (antes $150.000).
+- **Jumbo/Disco/Vea (8)**: Macro 3 cuotas online jue-dom, Comafi 3 cuotas, Naranja X plan Z, MODO martes y jueves, BNA 6 cuotas electro, Cencopay Cuenta lunes 25% (el legal de diciembre dice tope **diario** de $15.000), galletitas Vea jueves, y Naranja X martes (también por ChangoMás).
+- **Personal Pay (4)**: Farmalife, Taxi Premium, Go Bar y Día jueves. **Día (3)**: Personal Pay jueves, Banco del Sol martes, 3 cuotas sábados. **Sodimac (2)**: BBVA 6 cuotas, Banco Provincia 12 cuotas. **Credicoop (2)**: Diarco jueves 20% y 30% haberes.
+- **MODO**: le sumé las bases de hoy a Coto martes, Día vie-sáb, Jumbo mar-jue, ChangoMás lunes y Diarco Barrio (ya llegaban a diciembre o más). No hay slugs nuevos de diciembre todavía: MODO sigue mostrando las campañas de noviembre, que casi todas corren hasta el 31/12.
+
+### Retiradas (7), con el motivo
+- **`ciudad-diarco-barrio-20` y `ciudad-diarco-pueblo-15`**: Banco Ciudad no las publica más. No están en el catálogo completo de la API (donde la ausencia sí cuenta) al menos desde la lectura del 8/11 ni hoy. La app las venía mostrando sin respaldo todo noviembre. Las dejé con `vigencia_hasta` 7/11.
+- **`hipotecario-changomas-martes`** y **`changomas-qr-finde`**: ChangoMás no las publica en diciembre (página cargada entera, los siete días) y tampoco estaban el 30/11.
+- **`hipotecario-jumbo-martes`**: el legal de Jumbo y Disco dice "hasta el 30/11/2026".
+- **`cuotas-naranja_x-easy-6`**: el legal de Easy dice "del 01/11/2026 al 30/11/2026".
+- **`cuotas-cencopay-easy-24-online`**: Easy sacó las 24 cuotas de fin de semana desde $250.000. Ahora hay 24 cuotas online **todos los días** desde $400.000, del 27/11 al 08/12 (no la cargué).
+
+### Quedaron vencidas al 30/11 sin retirar (72): son la cola de mañana
+No se ven en la app, pero **no tienen `baja_motivo`**: vuelven en cuanto una fuente las confirme.
+- **Naranja X (27)**: cuotas en Megatone, Naldo, Cetrogar, On City, Simmons, Samsung, La Cardeuse, Whirlpool, Suavestar, Cannon, Rosen, Piero, Suavegom, Casa del Audio, Frávega, Diarco, y micros (Andesmar, Chevallier, Plusmar, El Práctico, La Veloz, General Urquiza, Flecha Bus, El Norte), Shopgallery y Cata. La fuente vino rota.
+- **Supervielle (12)**: la lectura es del 4/11.
+- **Carrefour (11)**: Carrefour Banco jueves, viernes, finde, 3 cuotas, online y las de Carrefour Maxi, más empleados públicos jueves, Club La Nación 10%, online 10% y MP 6 cuotas. La página cargó a medias.
+- **Diarco (7)**: el sitio todavía muestra los legales de noviembre (hasta el 30/11). Si mañana siguen así, recién ahí habría que pensar en retirarlas.
+- **Comafi combustible (4)**, más Soy Tu Farmacia: las secciones que no son de supermercados siguen trabadas en Cloudflare.
+- **Banco Santa Fe (4), San Juan (1), Santa Cruz (1)**: no tienen archivo en `crudo/`.
+- **ICBC (2)**, **Patagonia y Corrientes en Frávega (2)**: lecturas viejas o bloqueadas.
+- **`sidecreer-dia-domingo-25`**: hoy Día solo muestra una de Sidecreer (jueves 40% para cuentas nuevas). **`personalpay-lareina-sabado`**: no estaba en la primera página del listado de Personal Pay.
+
+### Agenda del día
+- **Trabajadas (las 7 que dio la agenda; hoy no hubo "deuda")**:
+  - **comafi**: ver arriba. Hoy entró por GitHub (solo la sección supermercados).
+  - **dr-ahorro**: igual que ayer, solo la tienda, sin promos bancarias.
+  - **fravega**: no se pudo leer (bloqueo de CloudFront), queda la lectura del 30/11 (solo cupones).
+  - **farmacity**: la URL `/promociones-bancarias` da "No encontramos resultados". **Hay que cambiarle la receta o la URL.**
+  - **la-anonima**: vino vacía.
+  - **maxiconsumo**: igual que ayer, solo el menú de productos. Parece que las promos son imágenes.
+  - **shell**: solo beneficios de Shell Box Club (10% V-Power, tiendas, lubricantes) y un sorteo nuevo. No hay promos bancarias para cargar.
+- **No quedó ninguna sin trabajar.** Ninguna de las siete aportó promos: farmacity, la-anonima y maxiconsumo necesitan otra receta.
+- Por ser día 1 trabajé además Ciudad, Carrefour, ChangoMás, Easy, Jumbo/Disco/Vea, Personal Pay, Día, Sodimac, Credicoop, Diarco y MODO.
+
 ## 2026-11-30 — Último día del mes: MODO estira Disco, Vea, Coto y Diarco Barrio; Comafi confirma 7; agenda sin nada cargable; Macro por script
 
 **1096 promos (igual que ayer).** Altas a mano: 0. Bajas a mano: 0. **Revividas: 1** (Diarco Barrio, ver abajo). Confirmadas/estiradas a mano: 12. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida. Visibles sin verificar hace más de 10 días: 753 (ayer 754).
