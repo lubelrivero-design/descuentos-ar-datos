@@ -1,5 +1,45 @@
 # Cambios
 
+## 2026-12-02 — Carrefour y Diarco publicaron diciembre: 18 confirmadas, 1 revivida (Naranja X 4 cuotas en Carrefour), 2 retiradas; MODO y Naranja X vinieron rotos
+
+**1098 promos (igual que ayer).** **Visibles hoy: 338** (ayer 322; Macro 151). Quedan **55 vencidas al 30/11 sin retirar** (ayer 72). `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 152 promos en porcentaje armadas de 5529 filas (978 de MODO quedan afuera por no tener provincia conocida, 4349 ya vencidas) · 0 altas · 152 renovadas · 0 revividas · 0 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+Esta vez `crudo/` ya estaba al día: "Texto de las fuentes al 2026-12-02 01:58" (no hizo falta disparar el workflow). **No se pudieron leer hoy** (no borré nada): ICBC (timeout, queda la del 8/11), Supervielle (vacía, queda la del 4/11), La Anónima (vacía), Frávega (bloqueo de CloudFront, queda la del 30/11), Yaguar (bloqueo de Cloudflare, queda la del 17/11), BPN (no contestó, queda la del 1/10). Santander vino con 7 líneas. **Vinieron rotas**: **MODO** (solo el menú, sin listado ni `=== DETALLE`) y **Naranja X** (ubicación "Dulles Town Center", de Estados Unidos, otra vez).
+
+### Confirmadas con texto de hoy (18)
+- **Carrefour (10)**, con los legales de diciembre (la página cargó entera, 26 tarjetas): Carrefour Banco jueves online 20% (Cuenta Digital y tarjeta, tope $10.000), Cuenta Digital viernes 15% (**el legal dice del 1 al 30/12**), Cuenta Digital finde 10%, 3 cuotas Carrefour Banco finde, online jueves 10% (tope $8.000 semanal), tarjeta Carrefour Banco online 15% lun/mié/vie/sáb/dom, Club La Nación 10% online mar-dom, Cuenta Digital Carrefour Maxi finde 10%, y Patagonia miércoles (le sumé la fuente, ya iba hasta marzo).
+- **Diarco (7)**, legales del 01/12 al 31/12/2026: Mercado Pago 3 cuotas, Macro 3 y 6 cuotas, BNA 6 y 12, Galicia 6 y 12, Naranja X 6 cuotas, 4 cuotas en Mayorista y Plan Zeta en Barrio.
+- **Comafi**: les sumé la lectura de hoy a petshops, Makro miércoles, ChangoMás martes, Coto martes 35%, Rappi ÚNICO y Makro 3 cuotas (ya llegaban a diciembre).
+
+### ⚠️ Revivida (para que la mire un humano)
+- **`cuotas-naranja_x-carrefour-4`**: estaba vencida al 31/10 y en `baja`. El legal de Carrefour de hoy la publica de nuevo: plan 4 cuotas cero interés con Naranja X, todos los días hasta el 31/12/2026, solo tiendas de AMBA, Córdoba, Mendoza, Catamarca, San Luis y Resistencia. La dejé del 1/12 al 31/12.
+
+### Retiradas (2), con el motivo
+- **`comafi-puppis-mar-jue-20`** (la única con vigencia asumida): Comafi la listó hasta el 30/11 y el 1/12 y el 2/12 ya no aparece, con el listado entero (28 tarjetas; las otras petshops de martes a jueves siguen). `vigencia_hasta` 30/11.
+- **`carrefour-empleados-publicos-15`** (jueves, Santa Fe/Neuquén/Salta/etc.): el legal del 30/11 decía "hasta el 30/11/2026" y hoy, con la página entera, solo sigue la de los miércoles para empleados públicos.
+
+### No cargué (falta dato)
+- **Carrefour**: Patagonia online de miércoles (20%, 25% y 35% según cartera de plan sueldo) y los niveles Plus/Singular en tiendas: son por segmento y la de 35% pide cruce. Cuenta DNI miércoles 10% en Carrefour Maxi: la ficha de Cuenta DNI (todavía de noviembre) ya incluye Maxi, así que la cubre la promo que está.
+- **Comafi**: aparecen miércoles 20% vía MODO en Jumbo, Disco, Vea y Diarco, Coto 25% y 10% martes vía MODO, Cooperativa Obrera, Cordiez, Alvear, Aiello, Pezcalandia, Coquitos, Cereales El Diamante. Todas vienen "sin detalle" (ni tope ni vigencia) y varias son regionales sin provincia en la fuente.
+- **Diarco**: Diarco Club, Bonda y Credicuotas (son de club/primera compra, no de medio de pago que tengamos).
+
+### Siguen vencidas al 30/11 (55)
+Naranja X (27, la fuente sigue rota), Supervielle (12, lectura del 4/11), Banco Santa Fe/San Juan/Santa Cruz (sin archivo en `crudo/`), ICBC, Comafi combustible y Soy Tu Farmacia, Patagonia y Corrientes en Frávega, `sidecreer-dia-domingo-25`, `personalpay-lareina-sabado` y `cuotas-mp-carrefour-6` (no estaba en la página de Carrefour del 30/11 tampoco, así que no la retiro por ausencia).
+
+### Agenda del día
+- **Trabajadas (las 7 que dio; hoy tampoco hubo "deuda")**:
+  - **comafi**: ver arriba (Puppis retirada, 6 confirmadas).
+  - **dr-ahorro**: sigue con el error de certificado; solo la tienda, sin promos bancarias.
+  - **fravega**: bloqueo de CloudFront, queda la del 30/11 (solo cupones).
+  - **vital**: la página trae las sucursales y el menú de días, pero las promos no salen en el texto (deben ser imágenes o cargarse después). **Necesita otra receta.**
+  - **yaguar**: bloqueo de Cloudflare ("Sorry, you have been blocked").
+  - **ypf**: la URL `/promociones` devuelve solo el menú del sitio institucional. **Necesita otra URL o receta.**
+  - **shell**: igual que ayer, beneficios de Shell Box Club (10% V-Power, tiendas, lubricantes). Nada bancario.
+- **No quedó ninguna sin trabajar.** Ninguna aportó promos nuevas. Por ser día 2 sumé Carrefour y Diarco, que hoy sí publicaron diciembre.
+
 ## 2026-12-01 — Rollover de diciembre: 6 estiradas, 68 confirmadas con texto de hoy, 7 retiradas; **72 quedan vencidas al 30/11** porque sus fuentes hoy no sirven
 
 **1098 promos (1 alta de Macro por script).** **Visibles hoy: 322** (ayer 400; de esas, Macro 151). La caída son las 72 que vencían el 30/11, llevaban más de 10 días sin releerse y hoy no hubo fuente buena para confirmarlas: **por regla no se estiraron**, quedan con su fecha del 30/11 y no se ven hasta que una fuente las confirme. Solo **1 visible con vigencia asumida** (Comafi Puppis). `validar.js --arreglar` salió sin errores.
