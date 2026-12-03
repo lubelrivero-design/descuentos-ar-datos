@@ -1,5 +1,62 @@
 # Cambios
 
+## 2026-12-03 — Día 3: 52 confirmadas con los legales de diciembre, 2 revividas (Supervielle jubilados en ChangoMás y La Reina con Personal Pay), 1 alta, 1 retirada; MODO y Naranja X siguen rotos
+
+**1108 promos (ayer 1098: 9 altas de Macro por script y 1 alta mía).** **Visibles hoy: 346** (ayer 338; de esas, Macro 157). Quedan **52 vencidas al 30/11 sin retirar** (ayer 55). `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 168 promos en porcentaje armadas de 5766 filas (1172 de MODO quedan afuera por no tener provincia conocida, 4357 ya vencidas) · 9 altas · 127 renovadas · 32 revividas · 25 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+`crudo/` ya estaba al día: "Texto de las fuentes al 2026-12-03 06:26" (no hizo falta disparar el workflow). **No se pudieron leer hoy** (no borré nada): ICBC (timeout, queda la del 8/11), Supervielle (vacía, queda la del 4/11), La Anónima (vacía, queda la del 30/11), Frávega (bloqueo de CloudFront, queda la del 30/11), Yaguar (bloqueo de Cloudflare, queda la del 17/11), BPN (no contestó, queda la del 1/10). Santander vino con 7 líneas. **Vinieron rotas**: **MODO** (solo el menú, `=== DETALLE` con 0 links, tercer día seguido) y **Naranja X** (ubicación "San Jose", otra vez de Estados Unidos). Comafi: supermercados cargó; combustible, salud, promos del mes y MODO quedaron en la verificación de Cloudflare.
+
+### ⚠️ Revividas (para que las mire un humano)
+- **`supervielle-jubilados`** (ChangoMás y MásGO, martes 20%, tope $25.000 por mes): estaba vencida al 30/11. El legal de Supervielle publicado hoy en ChangoMás (S2) la renueva: martes del 1/12/2026 al **31/03/2027**, jubilados que cobran en el banco, Visa débito del paquete previsional, presencial y masonline. Le dejé esa vigencia y la letra chica del legal.
+- **`personalpay-lareina-sabado`**: estaba vencida al 30/11. El listado de Personal Pay de hoy vuelve a mostrar "Supermercado La Reina 15% Sábado" (en noviembre era **10%**; el 1/12 y el 2/12 no aparecía). La dejé 15%, del 3/12 al 31/12 (el listado no da tope ni vigencia; ya tenía `tope_publicado: false`). **Ojo con la zona**: está cargada como "Nacional" desde agosto y ninguna fuente dice dónde están esos supermercados; convendría verificarlo en la cadena.
+
+### Alta (1)
+- **`cuotas-supervielle-changomas-3`**: legal de Supervielle en ChangoMás (SV), todos los días del 1/12/2026 al 31/03/2027, 3 cuotas sin interés con crédito Visa/Mastercard de paquete (incluye Mastercard Walmart, IUDÚ y Carta), presencial y masonline.
+
+### Retirada (1), con el motivo
+- **`sidecreer-dia-domingo-25`** (Día, domingos, Entre Ríos): su propio legal decía del 01/07 al 30/11/2026, y hoy Día publica otra promo de Sidecreer (la de los jueves) y la de los domingos ya no está. `vigencia_hasta` 30/11.
+
+### Cambios de datos
+- **`clarin365-cencopay-easy-jueves-20`**: el legal de diciembre de Easy baja el tope de **$30.000 a $25.000 por compra** (jueves del 1/12 al 31/12). Actualicé tope y requisitos.
+- **`cuotas-patagonia-easy-6`**: el legal dice "compras presenciales"; decíamos "presencial y online". Corregido.
+- **`patagonia-changomas-sabado-singular`**: ChangoMás se contradice sola (la tarjeta dice Singular 30% tope $15.000; el legal de esa misma tarjeta dice **25%** tope $15.000). El banco (nivel 1) publica hoy 30% tope $20.000, así que queda lo del banco y el requisito avisa que el legal de ChangoMás dice 25% / $15.000. Para que lo mire un humano.
+
+### Confirmadas con texto de hoy (52)
+- **Banco Patagonia (12)**, página del banco: ChangoMás sábados (Clásica/Plus y Singular), La Anónima lunes NFC y jueves Río Negro, Havanna NFC, heladerías del finde, Negroni/Demuru/La Pulpería, indumentaria jueves, Cúspide, Nutrican, Tienda de Mascotas, cines viernes NFC. Ninguna se había releído desde el 20/10.
+- **ChangoMás (10 promos, legales de diciembre)**: Galicia 3 cuotas jue-dom, Patagonia sábados (las dos), Credicoop Cabal jueves 30%, YOY jueves, Columbia mar/sáb, MásClub 15% y MásGO 20% mié/jue (legales 1/12 al 31/12), Naranja X 4 cuotas, Cuenta DNI jueves.
+- **Cuenta DNI (7)**, legales de la API: Día lunes (10% dinero en cuenta y 20% NFC), librerías lun/mar (hasta el 29/12), farmacias y perfumerías mié/jue, Mostaza jue/vie (las dos, **vencen el 11/12**), ChangoMás jueves.
+- **Comafi (6)**, listado de supermercados: ChangoMás martes, Coto martes 35%, Makro miércoles, petshops, Rappi ÚNICO, Makro 3 cuotas.
+- **Easy (5)**: Naranja X 3 cuotas, Patagonia 3 y 6 cuotas, Clarín 365 (con el tope nuevo), Club La Nación miércoles.
+- **Personal Pay (4)**: Día jueves, Farmalife, Go Bar, Taxi Premium.
+- **Día (3)**: Credicoop miércoles (tope $15.000), Columbia lun/vie, Banco de Corrientes mié/jue.
+- **Banco Ciudad (2)**: Farmaonline 10% + 6 cuotas, MasGO jueves 35% Mastercard.
+- **Banco de La Pampa (1)**: Promo Alimentos.
+
+### No cargué (falta dato o cruce)
+- **Sidecreer en Día, jueves de diciembre, 40% en 3 cuotas** (tope $50.000 por cuenta y ciclo; cuentas nuevas sin tope): el legal no dice en qué provincias (la de los domingos era solo Entre Ríos) y al ser 40% pide cruce con una segunda fuente.
+- **Cuenta DNI 13/17 gastronomía 35% sáb/dom**: viene con "falta legal" y es para el segmento de 13 a 17 años.
+- **Personal Pay: Cooperativa Obrera y Supercoop 15% mié/jue**: el listado no dice provincia.
+- **ChangoMás**: Credicoop Cabal 30% el sábado 26/12 y YOY 20% el cuarto finde (26 y 27/12): son fechas puntuales, no un día de la semana fijo. Tuya 3 cuotas vie/sáb solo en Resistencia, Corrientes y Goya (no tenemos ese medio).
+- **Comafi**: las mismas "sin detalle" de ayer (MODO miércoles 20% en Jumbo/Disco/Vea/Diarco, Coto 25% y 10% vía MODO, regionales sin provincia).
+
+### Siguen vencidas al 30/11 (52)
+Naranja X (27, la fuente sigue rota), Supervielle (11, lectura del 4/11), Banco Santa Fe/San Juan/Santa Cruz (sin archivo en `crudo/`), ICBC (2), Comafi combustible (Axion, YPF, Shell, Puma) y Soy Tu Farmacia (la sección de combustible y salud quedó en Cloudflare), Patagonia y Corrientes en Frávega, y `cuotas-mp-carrefour-6`.
+
+### Agenda del día
+- **Trabajadas (las 7 que dio; otra vez sin "deuda")**:
+  - **comafi**: supermercados cargó entero (27 tarjetas, las mismas de ayer): 6 confirmadas. Combustible y salud en Cloudflare: las de combustible siguen vencidas sin tocar.
+  - **dr-ahorro**: sigue con el error de certificado; solo la tienda.
+  - **fravega**: bloqueo de CloudFront, queda la del 30/11 (cupones, nada bancario).
+  - **axion**: solo hay "Promoción Combustible Super" (de Axion, sin banco; el texto no trae las bases) y promos de pelotas/Lollapalooza. Nada que cargar.
+  - **farmacity**: la URL `/promociones-bancarias` devuelve "No encontramos resultados". **Necesita otra URL.**
+  - **la-anonima**: hoy vino vacía y la del 30/11 solo trae el catálogo de Black Friday; las promos bancarias no salen en el texto. **Necesita otra receta.**
+  - **shell**: igual que ayer, Shell Box Club (10% V-Power, tiendas, lubricantes). Nada bancario.
+- **No quedó ninguna sin trabajar.** De la agenda solo aportó Comafi. Por ser día 3 sumé ChangoMás, Patagonia, Cuenta DNI, Día, Easy, Personal Pay, Ciudad y Pampa para confirmar lo que no se releía desde octubre/noviembre.
+
+
 ## 2026-12-02 — Carrefour y Diarco publicaron diciembre: 18 confirmadas, 1 revivida (Naranja X 4 cuotas en Carrefour), 2 retiradas; MODO y Naranja X vinieron rotos
 
 **1098 promos (igual que ayer).** **Visibles hoy: 338** (ayer 322; Macro 151). Quedan **55 vencidas al 30/11 sin retirar** (ayer 72). `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**.
