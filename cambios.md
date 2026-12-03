@@ -1,6 +1,6 @@
 # Cambios
 
-## 2026-12-03 — Día 3: 52 confirmadas con los legales de diciembre, 2 revividas (Supervielle jubilados en ChangoMás y La Reina con Personal Pay), 1 alta, 1 retirada; MODO y Naranja X siguen rotos
+## 2026-12-03 — Día 3: 47 confirmadas con los legales de diciembre, 2 revividas (Supervielle jubilados en ChangoMás y La Reina con Personal Pay), 1 alta, 1 retirada; MODO y Naranja X siguen rotos
 
 **1108 promos (ayer 1098: 9 altas de Macro por script y 1 alta mía).** **Visibles hoy: 346** (ayer 338; de esas, Macro 157). Quedan **52 vencidas al 30/11 sin retirar** (ayer 55). `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**.
 
@@ -24,7 +24,7 @@
 - **`cuotas-patagonia-easy-6`**: el legal dice "compras presenciales"; decíamos "presencial y online". Corregido.
 - **`patagonia-changomas-sabado-singular`**: ChangoMás se contradice sola (la tarjeta dice Singular 30% tope $15.000; el legal de esa misma tarjeta dice **25%** tope $15.000). El banco (nivel 1) publica hoy 30% tope $20.000, así que queda lo del banco y el requisito avisa que el legal de ChangoMás dice 25% / $15.000. Para que lo mire un humano.
 
-### Confirmadas con texto de hoy (52)
+### Confirmadas con texto de hoy (47 promos; algunas con dos fuentes)
 - **Banco Patagonia (12)**, página del banco: ChangoMás sábados (Clásica/Plus y Singular), La Anónima lunes NFC y jueves Río Negro, Havanna NFC, heladerías del finde, Negroni/Demuru/La Pulpería, indumentaria jueves, Cúspide, Nutrican, Tienda de Mascotas, cines viernes NFC. Ninguna se había releído desde el 20/10.
 - **ChangoMás (10 promos, legales de diciembre)**: Galicia 3 cuotas jue-dom, Patagonia sábados (las dos), Credicoop Cabal jueves 30%, YOY jueves, Columbia mar/sáb, MásClub 15% y MásGO 20% mié/jue (legales 1/12 al 31/12), Naranja X 4 cuotas, Cuenta DNI jueves.
 - **Cuenta DNI (7)**, legales de la API: Día lunes (10% dinero en cuenta y 20% NFC), librerías lun/mar (hasta el 29/12), farmacias y perfumerías mié/jue, Mostaza jue/vie (las dos, **vencen el 11/12**), ChangoMás jueves.
