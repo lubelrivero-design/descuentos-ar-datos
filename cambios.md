@@ -1,5 +1,38 @@
 # Cambios
 
+## 2026-12-04 — Frávega renovó los legales de diciembre: 3 bancos Petersen revividos, 3 altas, 2 renovadas; las mayoristas de la agenda no traen promos en el texto
+
+**1123 promos (ayer 1108: 12 altas de Macro por script y 3 mías).** Vigentes hoy, con días y confianza no baja: 376 por mi cuenta. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas (arregló 12 de Macro que el script dejó sin `confianza`).
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 178 promos en porcentaje armadas de 5881 filas (1262 de MODO quedan afuera por no tener provincia conocida, 4359 ya vencidas) · 12 altas · 151 renovadas · 15 revividas · 17 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` seguía con la lectura del 3/12 (el cron de hoy no había corrido). **Disparé el workflow a mano** y llegó a las 07:54: "Texto de las fuentes al 2026-12-04 07:54". **No se pudieron leer hoy** (no borré nada): BPN (no contestó), ICBC (timeout), Santander (timeout), Supervielle, YPF (queda la del 3/12) y Yaguar (bloqueo de Cloudflare, queda la del 17/11). Comafi: otra vez solo supermercados; el resto quedó en la verificación de Cloudflare.
+
+### Agenda del día
+- **Trabajadas**: **Frávega** (hoy sí cargó, con 17 legales), **Comafi** (listado idéntico al de ayer, que ya se había confirmado el 3/12; nada nuevo), **Maxiconsumo**, **Vital**, **Shell**, **Dr. Ahorro**.
+  - Maxiconsumo (sucursal Moreno): el texto es solo el menú de categorías y el pie legal; la sección de promociones bancarias no aparece en lo que baja el recolector. Nada para cargar.
+  - Vital: solo los botones "Por día / Por medio de pago" sin las tarjetas de las promos (se arman al tocar). Nada para cargar. Habría que ajustar la receta para que haga clic en cada día.
+  - Shell (Shell Box): lista beneficios del club (10% V-Power, tiendas, lubricantes) sin medio de pago, día ni vigencia: no son promos de billetera/banco. No toqué `ciudad-estaciones-de-servicio-adheridas-10` ni las de Supervielle/Comafi en Shell (vencidas al 30/11, ninguna fuente de hoy las renueva).
+  - Dr. Ahorro: el sitio ya carga (antes daba error 526), pero solo muestra productos y precios, no promos bancarias.
+- **No se pudo**: **Yaguar** (bloqueada por Cloudflare desde GitHub).
+
+### ⚠️ Revividas (para que las mire un humano)
+- **`cuotas-san_juan-fravega-12`**, **`cuotas-santa_fe-fravega-12`**, **`cuotas-santa_cruz-fravega-12`**: estaban de baja desde el 31/10. Los legales de Frávega de hoy los vuelven a publicar: hasta 12 cuotas sin interés todos los días, productos seleccionados, del **01/12 al 31/12/2026**. Les puse `vigencia_desde` 1/12 (en noviembre no estuvieron) y saqué el `baja_motivo`.
+
+### Altas (3), legales de Frávega
+- **`cuotas-galicia-fravega-18-dic`**: Galicia hasta 18 cuotas con Visa, Mastercard y Amex, del 26/11 al **08/12/2026**.
+- **`cuotas-naranja_x-fravega-18-dic`**: Naranja X hasta 18 cuotas, del 27/11 al **06/12/2026**.
+- **`cuotas-entre_rios-fravega-12`**: Banco de Entre Ríos hasta 12 cuotas, del 01/12 al 31/12/2026. **Medio nuevo** (`entre_rios` / "Banco Entre Ríos"): no existía en promos.json. Quedó como "Nacional" igual que sus hermanos de Petersen; la app no le tiene color propio en `COLORES`.
+
+### Renovadas (2)
+- **`cuotas-patagonia-fravega-12`**: hasta 12 cuotas, legal del 01/12 al 31/12/2026 → vigencia al 31/12.
+- **`corrientes-fravega-viernes-10`** (el id dice viernes pero es miércoles desde noviembre): 10% + 6 cuotas sin tope, miércoles del 01/12 al 31/12/2026, Visa crédito → vigencia al 31/12.
+
+### No cargué
+- Frávega sigue mostrando los legales **de noviembre** de MODO, BBVA, Santander, Macro, Credicoop, American Express y Banco Ciudad (todos "del 01 al 30 de Noviembre"): vencidos, no los renové. Ciudad ya estaba al 31/12 por su propia API.
+- BNA "hasta 18 cuotas" en Frávega: el legal no dice vigencia.
+
 ## 2026-12-03 — Día 3: 47 confirmadas con los legales de diciembre, 2 revividas (Supervielle jubilados en ChangoMás y La Reina con Personal Pay), 1 alta, 1 retirada; MODO y Naranja X siguen rotos
 
 **1108 promos (ayer 1098: 9 altas de Macro por script y 1 alta mía).** **Visibles hoy: 346** (ayer 338; de esas, Macro 157). Quedan **52 vencidas al 30/11 sin retirar** (ayer 55). `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**.
