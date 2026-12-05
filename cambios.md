@@ -1,5 +1,44 @@
 # Cambios
 
+## 2026-12-05 — MODO volvió a traer las bases completas: 4 altas (Farmacity y Simplicity), 1 revivida (MásGO domingo), 6 confirmadas; la agenda de hoy (combustible y farmacias) no trajo nada cargable
+
+**1131 promos (ayer 1123: 4 altas mías y 4 de Macro por script).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 183 promos en porcentaje armadas de 5931 filas (1304 de MODO quedan afuera por no tener provincia conocida, 4360 ya vencidas) · 4 altas · 159 renovadas · 20 revividas · 19 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` seguía con la lectura del 4/12 (el cron de hoy no había corrido). **Disparé el workflow a mano** y llegó a las 07:53: "Texto de las fuentes al 2026-12-05 07:53". **No se pudieron leer hoy** (no borré nada): BPN (no contestó), ICBC (timeout), La Anónima, Supervielle e YPF (vinieron vacías), Frávega (bloqueo de CloudFront, queda la del 4/12), Yaguar (Cloudflare), Maxiconsumo (**certificado SSL vencido** del lado de ellos: `ERR_CERT_DATE_INVALID`). Comafi: solo supermercados, igual que ayer; el resto quedó en Cloudflare. **MODO volvió a venir entero**: 47 de 47 bases (venía roto desde el 1/12).
+
+### Agenda del día
+- **Trabajadas** (nada cargable en ninguna):
+  - **YPF**: hoy vino vacía; la del 4/12 es el menú del sitio y "Lo sentimos, esta página no está disponible en este momento". La URL `/promociones` parece no existir más: hay que buscarle otra a la receta.
+  - **Axion**: solo títulos de bases y condiciones ("Descuento Super", pelotas, Lollapalooza) sin medio de pago, día ni vigencia. No son promos de banco/billetera.
+  - **Farmacity**: la URL `/promociones-bancarias` devuelve "No encontramos resultados": la página ya no existe. Hay que buscarle otra a la receta. (Igual sumé promos de Farmacity desde las bases de MODO, ver abajo.)
+  - **Shell**: igual que ayer, beneficios del club Shell Box sin medio de pago. Nada.
+  - **Comafi**: listado de supermercados idéntico al de ayer. Nada nuevo.
+  - **Dr. Ahorro**: carga, pero sigue mostrando productos y no promos bancarias.
+  - **Frávega**: hoy no se pudo leer (CloudFront); la lectura del 4/12 ya se trabajó ayer.
+- **Extra, fuera de agenda**: como MODO volvió entero, trabajé sus bases de supermercados, farmacias y combustible.
+
+### ⚠️ Revivida (para que la mire un humano)
+- **`modo-masgo-domingo-20`**: había vencido el 31/10. Las bases de MODO de hoy (`masgo-nov26`) la publican del **01/11 al 31/12/2026**: 20% domingos en MasGO, compra desde $30.000, QR o NFC, no online. El tope sale cortado en el texto ("hasta $20..."); dejé los $20.000 por mes y por banco del legal de ChangoMás de octubre, que coincide.
+
+### Altas (4), bases de MODO (nivel 1)
+- **`cuotas-bna-farmacity-3-mar-vie`**: BNA+ (crédito Mastercard Nación, solo con BNA+ MODO por QR), 3 cuotas sin interés martes a viernes en Farmacity, 01/12 al 31/12/2026.
+- **`cuotas-bna-farmacity-6-sabado`**: lo mismo, 6 cuotas los sábados.
+- **`macro-modo-farmacity-lunes-10`**: Macro por MODO, 10% los lunes en Farmacity (local y online), crédito Visa/Mastercard/Amex, tope $15.000 por mes, 09/11/2026 al 31/03/2027.
+- **`macro-modo-simplicity-lunes-10`**: idem en Simplicity.
+
+### Confirmadas (6), bases de MODO de hoy
+`modo-dia-vie-sab`, `modo-vea-viernes-20`, `modo-disco-viernes-sabado-20` (el tope sigue cortado, sigue sin cargarse), `modo-coto-martes-25`, `modo-diarco-barrio-vie-dom-20-nov`, y la revivida de MásGO.
+
+### No cargué
+- **YPF Selecta nivel 4 (Macro, 30% miércoles)**: la cabecera de MODO dice hasta 31/03/2027 pero el legal dice "PROMOCIÓN DEL 01/06/2026 AL 30/09/2026". Se contradicen: no se carga.
+- **WICO 15% jueves sin tope** (19/11 al 11/03/2027): la base no dice en qué provincias están las estaciones adheridas; sin zona no se carga.
+- **Topes cortados**: el recolector corta los legales de MODO a ~1.500 caracteres y el campo `tope` a la altura del punto de miles ("$20", "$25"). Por eso no se pueden cargar Mayorista Nini, Arredo, EXTY, Mizuno, Under Armour, Openfarma y otras. **Habría que arreglar la receta de MODO** para que no corte en el punto de miles.
+- Regionales sin provincia clara (Mercado Municipal, Almacor, El Túnel, Granja Benedetti, Super UAA, El Puente) quedan para otro día.
+
+
 ## 2026-12-04 — Frávega renovó los legales de diciembre: 3 bancos Petersen revividos, 3 altas, 2 renovadas; las mayoristas de la agenda no traen promos en el texto
 
 **1123 promos (ayer 1108: 12 altas de Macro por script y 3 mías).** Vigentes hoy, con días y confianza no baja: 376 por mi cuenta. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas (arregló 12 de Macro que el script dejó sin `confianza`).
