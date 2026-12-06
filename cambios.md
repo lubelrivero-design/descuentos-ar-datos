@@ -1,5 +1,38 @@
 # Cambios
 
+## 2026-12-06 — Supervielle en Coto este finde y Plataforma10 por MODO: 2 altas; 10 de MODO confirmadas; la agenda (mayoristas, combustible, farmacias) otra vez sin nada cargable
+
+**1133 promos (ayer 1131: 2 altas mías; Macro por script sin altas).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 186 promos en porcentaje armadas de 5940 filas (1308 de MODO quedan afuera por no tener provincia conocida, 4360 ya vencidas) · 0 altas · 176 renovadas · 10 revividas · 7 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` seguía con la lectura del 5/12 (el cron de hoy no había corrido). **Disparé el workflow a mano** y llegó a las 07:53: "Texto de las fuentes al 2026-12-06 07:53". **No se pudieron leer hoy** (no borré nada): BPN (no contestó), ICBC (timeout), Supervielle y La Anónima (vinieron vacías), Frávega (CloudFront, queda la del 4/12), Yaguar y Comafi (Cloudflare; de Comafi solo vino supermercados, igual que ayer). Maxiconsumo volvió a cargar (ayer tenía el certificado vencido). MODO vino entero: 48 bases.
+
+### Agenda del día
+- **Trabajadas** (nada cargable en ninguna; el texto es idéntico al de ayer salvo la fecha):
+  - **La Anónima**: vacía hoy; la lectura del 4/12 es la portada con productos (lavarropas, aires) y no las promos bancarias. Habría que apuntar la receta a otra sección.
+  - **Maxiconsumo**: cargó, pero otra vez solo menú de categorías y pie legal.
+  - **Vital**: solo los botones "Por día / Por medio de pago", sin las tarjetas.
+  - **Shell**: beneficios del club Shell Box sin medio de pago ni día.
+  - **Comafi**: supermercados igual que ayer; el resto en Cloudflare.
+  - **Dr. Ahorro**: productos, no promos bancarias.
+  - **Frávega**: no se pudo leer hoy; la del 4/12 ya está trabajada.
+- **Extra, fuera de agenda**: MODO (dos slugs nuevos), Credicoop y Naranja X, que eran las que cambiaron.
+
+### Altas (2), bases de MODO (nivel 1)
+- **`supervielle-modo-coto-finde-5-6-dic`**: Supervielle, **solo sábado 5 y domingo 6/12**: 20% en Coto de todo el país, presencial, QR de MODO con crédito Visa/Mastercard de paquete, tope $10.000 por cliente por los dos días; Identité/plan sueldo 5% más con tope $5.000. Vence hoy.
+- **`modo-plataforma10-dic-10`**: 10% en pasajes nacionales de micro comprados en la app de Plataforma 10 pagando con MODO, todo diciembre, tope $5.000 por compra. Las bases no traen entidades adheridas, así que va sin `bancos` (solo la ve quien tiene MODO).
+
+### Confirmadas (10), bases de MODO de hoy (día, %, vigencia iguales)
+`modo-dia-vie-sab`, `modo-disco-viernes-sabado-20`, `modo-vea-viernes-20`, `modo-masgo-domingo-20`, `modo-coto-martes-25`, `modo-diarco-barrio-vie-dom-20-nov`, `cuotas-bna-farmacity-3-mar-vie`, `cuotas-bna-farmacity-6-sabado`, `macro-modo-farmacity-lunes-10`, `macro-modo-simplicity-lunes-10`.
+
+### No cargué
+- **Credicoop, 15 tarjetas nuevas de los miércoles** (Hiper Libertad, Kilbel, Aiello, El Túnel, La Gallega, Alvear, Arcoiris, La Banderita, El Abastecedor, Kilgelmann, La Yunta, MicroGO, Beer Market, Emar Phone, Rotter; 10% a 30%): el listado no publica tope, vigencia ni provincia. Son cadenas regionales y sin zona no se cargan. Quedan para cruzar con otra fuente.
+- **MODO Mercado Municipal Supervielle (martes, 20%/25%)**: sigue sin provincia clara.
+- **Naranja X**: cambió el maquetado (se fue el bloque de filtros), pero las tarjetas son las mismas, sin día ni tope. Nada nuevo.
+- Siguen pendientes de ayer: el tope cortado de MODO en el punto de miles, YPF Selecta nivel 4 (fechas contradictorias) y WICO (sin zona).
+
 ## 2026-12-05 — MODO volvió a traer las bases completas: 4 altas (Farmacity y Simplicity), 1 revivida (MásGO domingo), 6 confirmadas; la agenda de hoy (combustible y farmacias) no trajo nada cargable
 
 **1131 promos (ayer 1123: 4 altas mías y 4 de Macro por script).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
