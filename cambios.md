@@ -1,5 +1,34 @@
 # Cambios
 
+## 2026-12-07 — Carrefour con Mercado Pago solo por hoy (20% online); Frávega confirmada con la lectura de casa; la agenda otra vez sin nada cargable y MODO vino sin bases
+
+**1134 promos (ayer 1133: 1 alta mía; Macro por script sin altas y con 13 bajas que maneja él).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 183 promos en porcentaje armadas de 5936 filas (1309 de MODO quedan afuera por no tener provincia conocida, 4363 ya vencidas) · 0 altas · 173 renovadas · 10 revividas · 13 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` seguía con la lectura del 6/12 (más la que subió Lucía desde casa a las 20:05: Comafi, Frávega, Macro). **Disparé el workflow a mano** y llegó a las 07:53: "Texto de las fuentes al 2026-12-07 07:53". **No se pudieron leer hoy** (no borré nada): BPN (no contestó), ICBC (timeout), La Anónima y Supervielle (vinieron vacías), Frávega (CloudFront; queda la de casa del 6/12), Yaguar (Cloudflare). McDonald's y Musimundo siguen con la lectura del 27/8.
+- ⚠️ **MODO vino roto otra vez: "0 de 0 links" en la sección DETALLE**, sin las bases. No retiré ni confirmé nada de MODO por eso.
+
+### Agenda del día
+- **Trabajadas** (nada cargable salvo Frávega; texto idéntico al de ayer salvo la fecha):
+  - **Dr. Ahorro**: productos de farmacia, no promos bancarias.
+  - **Frávega** (lectura de casa del 6/12): el legal es igual al del 4/12. Confirmé con fecha 6/12 las de diciembre: Galicia 18 cuotas (hasta el 8/12), Entre Ríos, San Juan, Santa Fe, Santa Cruz y Patagonia 12 cuotas, Corrientes miércoles 10% + 6 cuotas. Los legales de BBVA, Santander, Macro, Credicoop, MODO y Amex siguen diciendo noviembre: no los estiré.
+  - **Comafi** (lectura de casa del 6/12): solo supermercados, igual que antes y sin detalle (ni tope ni vigencia); el resto en Cloudflare. Nada cargable.
+  - **YPF**: solo el menú del sitio; `/promociones` sigue sin existir. Hay que buscarle otra URL a la receta.
+  - **Axion**: bases de sorteos y "Descuento Super" sin medio de pago ni día.
+  - **Shell**: beneficios del club Shell Box (10% V-Power, tiendas, lubricantes) sin medio de pago bancario.
+  - **Yaguar**: bloqueada (Cloudflare), lectura vieja del 17/11 que también era un bloqueo.
+- **Ninguna quedó sin trabajar.** Las de "nunca aportaron" (YPF, Axion, Yaguar) siguen rotas del lado de la receta o del bloqueo: no van a aportar hasta que se les cambie la URL.
+- **Extra, fuera de agenda**: Carrefour (cambió el texto).
+
+### Alta (1)
+- **`mp-carrefour-online-7-dic-20`** (Carrefour, nivel 2, legal completo): **solo hoy lunes 7/12**, 20% online (web y app) con Mercado Pago dinero en cuenta, tope $15.000 por usuario, una compra, acumulable. No vale en tiendas físicas. Vence hoy. Es de un solo día y tiene una sola fuente (la del comercio, nivel 2).
+
+### No cargué
+- **Diarco**: el carrusel rotó (hoy muestra 3 cuotas Tarjeta MP desde $150.000, Diarco Club lunes 15% en sucursales patagónicas, Bonda 10%); las de MODO que no aparecen hoy **no las retiré** (rotan). Diarco Club no es un medio de pago.
+- **Credicoop**: sumó tarjetas (La Fonte D'Oro, Guolis, Lo de Granado, Pinturerías Fernández, Rosen…) sin tope, vigencia ni provincia. Igual que ayer, no se cargan sin zona.
+
 ## 2026-12-06 — Supervielle en Coto este finde y Plataforma10 por MODO: 2 altas; 10 de MODO confirmadas; la agenda (mayoristas, combustible, farmacias) otra vez sin nada cargable
 
 **1133 promos (ayer 1131: 2 altas mías; Macro por script sin altas).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
