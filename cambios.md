@@ -1,5 +1,26 @@
 # Cambios
 
+## 2026-12-08 — Sin cambios en las promos: la agenda (farmacias, mayoristas, combustible, La Anónima) otra vez sin nada cargable
+
+**1134 promos (igual que ayer: 0 altas, 0 bajas, 0 cambios a mano; Macro por script sin altas ni bajas).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 183 promos en porcentaje armadas de 5936 filas (1308 de MODO quedan afuera por no tener provincia conocida, 4364 ya vencidas) · 0 altas · 183 renovadas · 0 revividas · 0 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` tenía la lectura del 7/12 (la última, de las 18:06). **Disparé el workflow a mano, solo con las fuentes de la agenda que se leen desde GitHub** (farmacity, la-anonima, maxiconsumo, shell), y llegó a las 07:42: "Texto de las fuentes al 2026-12-08 07:42". Las otras 39 fuentes quedan con la lectura del 7/12; hoy no las trabajé.
+- **La Anónima no se pudo leer** (vino vacía otra vez; queda la lectura del 4/12). No borré nada.
+
+### Agenda del día
+- **Trabajadas, todas sin nada cargable:**
+  - **Dr. Ahorro** (lectura del 7/12): la página carga, pero es la portada de la tienda, con productos y precios. No hay promociones bancarias.
+  - **Frávega** (lectura de casa del 6/12; desde GitHub sigue bloqueada por CloudFront): no cambió desde ayer. Galicia 18 cuotas vence hoy 8/12, como estaba cargado.
+  - **Comafi** (lectura del 7/12): solo vino supermercados, sin detalle (ni tope ni vigencia); el resto lo frena Cloudflare. Coincide con lo que ya está cargado. Nada nuevo.
+  - **Farmacity**: `/promociones-bancarias` contesta "No encontramos resultados". **La URL de la receta está muerta**: hay que buscarle otra.
+  - **La Anónima**: vacía hoy; la lectura del 4/12 es la portada de la tienda online (electro con % de rebaja de precio, no promos bancarias). **La URL `/promociones_bancarias` cae en la home**: hay que revisar la receta.
+  - **Maxiconsumo** (sucursal Moreno): la página de promociones son solo imágenes con botones "LEGALES" y sin texto. El pie aclara que las promos bancarias con crédito no valen pagando por la web. **La receta tendría que leer los legales o el alt de las imágenes.**
+  - **Shell**: beneficios del club Shell Box (10% V-Power, tiendas, lubricantes, Starbucks, etc.), sin medio de pago bancario ni día. Nada cargable.
+- **No quedó ninguna sin trabajar.** Farmacity, La Anónima, Maxiconsumo y Shell no van a aportar nada mientras no se les cambie la receta o la URL, por más que la agenda las vuelva a poner.
+
 ## 2026-12-07 — Carrefour con Mercado Pago solo por hoy (20% online); Frávega confirmada con la lectura de casa; la agenda otra vez sin nada cargable y MODO vino sin bases
 
 **1134 promos (ayer 1133: 1 alta mía; Macro por script sin altas y con 13 bajas que maneja él).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
