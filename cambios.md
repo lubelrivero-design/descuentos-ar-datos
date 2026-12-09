@@ -1,5 +1,34 @@
 # Cambios
 
+## 2026-12-09 — Dos promos nuevas de cuotas en Tienda Credicoop (MODO); la agenda otra vez sin nada cargable
+
+**1136 promos (ayer 1134: 2 altas mías; Macro por script sin altas, con 7 revividas y 8 bajas que maneja él).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 182 promos en porcentaje armadas de 5922 filas (1298 de MODO quedan afuera por no tener provincia conocida, 4364 ya vencidas) · 0 altas · 175 renovadas · 7 revividas · 8 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` tenía la lectura del 8/12. **Disparé el workflow a mano (todas las fuentes)** y llegó a las 07:53: "Texto de las fuentes al 2026-12-09 07:53". **No se pudieron leer hoy** (no borré nada): BPN (no contestó; queda la del 1/10), ICBC (timeout; queda la del 8/11), La Anónima y Supervielle (vacías), Frávega (CloudFront; queda la de casa del 6/12), Yaguar (Cloudflare), Santander (timeout, como siempre). Comafi sigue frenada por Cloudflare salvo supermercados. McDonald's y Musimundo siguen con la lectura del 27/8.
+- **MODO vino entero hoy (47 de 47 bases).**
+
+### Altas
+- **Credicoop — Tienda Credicoop, hasta 24 cuotas sin interés** (8 al 13/12) y **hasta 18 cuotas sin interés** (8 al 20/12), con crédito Cabal Credicoop, online, productos seleccionados, pagando con MODO o la app del banco. Fuente: bases de MODO (`24-tiendacredicoop-credicoop-dic26` y `18-tiendacredicoop-credicoop-dic26`), slugs que aparecen por primera vez hoy. El 3/9 la de 24 cuotas se había dejado afuera por no tener legal; hoy el legal está completo. Rubro puesto como "comercios adheridos" porque la tienda vende de todo.
+
+### Reconfirmadas
+- 11 promos de MODO coinciden con las bases de hoy (días y vigencia): se les sumó la fuente del 9/12 y `verificado` de hoy. Ninguna contradicción.
+
+### Agenda del día
+- **Trabajadas, todas sin nada cargable (el texto es idéntico al de ayer salvo la fecha):**
+  - **Dr. Ahorro**: portada de la tienda, sin promociones bancarias.
+  - **Frávega** (lectura de casa del 6/12): sin cambios; ya estaba confirmada el 7/12.
+  - **Comafi**: solo supermercados sin detalle, igual que lo cargado; el resto en Cloudflare.
+  - **Vital**: la página de promociones bancarias viene vacía (solo los botones por día y el listado de sucursales). Las promos se cargan después por JavaScript o en imágenes: **la receta no las está leyendo**.
+  - **Yaguar**: bloqueada por Cloudflare (queda la lectura del 17/11, que también era un bloqueo). Nunca se leyó bien desde GitHub.
+  - **YPF**: solo el menú institucional; `/promociones` no existe. **Hay que buscarle otra URL a la receta.**
+  - **Shell**: beneficios del club Shell Box (10% V-Power, tiendas, lubricantes), sin medio de pago bancario ni día. Nada cargable.
+- **No quedó ninguna sin trabajar.** Para Lucía: Vital, Yaguar, YPF, Shell, Farmacity, La Anónima y Maxiconsumo van a seguir sin aportar mientras no se les cambie la receta o la URL; la agenda las sigue poniendo y comen el lugar de otras.
+- Ojo: `validar.js` sigue marcando 628 promos sin verificar hace más de 10 días (la mayoría de fuentes que no están en la agenda).
+
+
 ## 2026-12-08 — Sin cambios en las promos: la agenda (farmacias, mayoristas, combustible, La Anónima) otra vez sin nada cargable
 
 **1134 promos (igual que ayer: 0 altas, 0 bajas, 0 cambios a mano; Macro por script sin altas ni bajas).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
