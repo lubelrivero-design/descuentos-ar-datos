@@ -1,5 +1,32 @@
 # Cambios
 
+## 2026-12-10 — Sin cambios a mano: la agenda otra vez sin nada cargable; Comafi supermercados reconfirmado
+
+**1137 promos (ayer 1136: 1 alta de Macro por script; ninguna alta ni baja mía).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas (arregló sola una de Macro, `macro-api-santa-fe-gurme-mie-30`, que venía sin confianza).
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 186 promos en porcentaje armadas de 5944 filas (1305 de MODO quedan afuera por no tener provincia conocida, 4368 ya vencidas) · 1 altas · 171 renovadas · 14 revividas · 11 bajas · 0 ya estaban cargadas a mano`
+  - Ojo: corrió con `crudo/macro.txt` del 9/12 (hoy no lo releí, porque disparé solo las fuentes de la agenda).
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` tenía la lectura del 9/12 (19:48). **Disparé el workflow a mano, solo con las 7 fuentes de la agenda** (axion farmacity la-anonima shell dr-ahorro fravega comafi) y llegó a las 07:45: "Texto de las fuentes al 2026-12-10 07:45". Las otras fuentes quedan con la lectura del 9/12; hoy no las trabajé.
+- **No se pudieron leer hoy** (no borré nada): **Frávega** (CloudFront; queda la de casa del 6/12) y **La Anónima** (vacía; queda la del 4/12). Comafi sigue frenada por Cloudflare salvo supermercados.
+
+### Reconfirmadas
+- **Comafi, 6 promos de supermercados** (Coto 35% martes, Makro 20% miércoles, ChangoMás 20% martes, pet shops 20% martes a jueves, Rappi 30% ÚNICO/Black, Makro 3 cuotas): siguen en el listado de hoy con el mismo día y %. Se les sumó la fuente del 10/12 (listado sin detalle: tope y vigencia no se ven) y `verificado` de hoy.
+
+### Agenda del día
+- **Trabajadas, todas sin nada cargable** (el texto es idéntico al de ayer salvo la fecha):
+  - **Dr. Ahorro**: la página carga (ya no da el error 526 que dice la cabecera), pero `/promociones` muestra la portada de la tienda, sin promociones bancarias.
+  - **Frávega** (lectura de casa del 6/12): sin cambios.
+  - **Comafi**: supermercados sin detalle, coincide con lo cargado (ver arriba). Hay MODO en Cooperativa Obrera, Cordiez, Diarco, Disco/Jumbo/Vea, Alvear, Aiello, etc., pero **sin tope, vigencia ni zona**: no se cargan.
+  - **Axion**: lista "Promoción combustible Super" con link a bases, pero el texto de las bases no viene en la lectura. Nada cargable. **La receta tendría que bajar el detalle de las bases.**
+  - **Farmacity**: `/promociones-bancarias` sigue contestando "No encontramos resultados". **URL muerta.**
+  - **La Anónima**: vacía hoy; la del 4/12 es la portada de la tienda. **URL a revisar.**
+  - **Shell**: beneficios del club Shell Box (10% V-Power, tiendas, lubricantes), sin banco ni día. Nada cargable.
+- **No quedó ninguna sin trabajar.** Para Lucía (se repite): Axion, Farmacity, La Anónima y Shell no van a aportar mientras no se les cambie la receta o la URL.
+- `validar.js` sigue marcando 624 promos sin verificar hace más de 10 días (casi todas de fuentes fuera de la agenda).
+
+
 ## 2026-12-09 — Dos promos nuevas de cuotas en Tienda Credicoop (MODO); la agenda otra vez sin nada cargable
 
 **1136 promos (ayer 1134: 2 altas mías; Macro por script sin altas, con 7 revividas y 8 bajas que maneja él).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas.
