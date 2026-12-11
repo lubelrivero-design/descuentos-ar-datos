@@ -1,5 +1,42 @@
 # Cambios
 
+## 2026-12-11 — Frávega se dejó leer desde GitHub: 5 promos de cuotas de diciembre (una revivida); el resto de la agenda sin nada cargable
+
+**1153 promos (ayer 1137: 16 altas de Macro por script; mías ninguna alta nueva, 5 actualizadas/revividas, ninguna baja).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**; arregló sola 16 confianzas de promos nuevas de Macro que venían sin confianza.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 198 promos en porcentaje armadas de 6187 filas (1498 de MODO quedan afuera por no tener provincia conocida, 4379 ya vencidas) · 16 altas · 165 renovadas · 17 revividas · 21 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:40 `crudo/` tenía la lectura del 10/12 (21:37). **Disparé el workflow a mano (todas las fuentes)** y llegó a las 07:54: "Texto de las fuentes al 2026-12-11 07:54".
+- **No se pudieron leer hoy** (no borré nada): BPN (no contestó; queda la del 1/10), ICBC (timeout; queda la del 8/11), Supervielle e YPF (vacías), Yaguar (Cloudflare), Santander (timeout, como siempre). Comafi sigue frenada por Cloudflare salvo supermercados. McDonald's y Musimundo siguen con la lectura del 27/8.
+
+### ⚠ Para que lo mire un humano
+- **Revivida: `cuotas-modo-fravega-9`** (MODO hasta 12 cuotas en Frávega). Estaba dada de baja porque en noviembre Frávega no publicaba el legal; hoy vuelve: "válido del 01/12 al 31/12". Quedó con vigencia 1 al 31/12 y sin `bancos` (el legal no dice cuáles).
+- **Frávega se leyó desde GitHub Actions** (la cabecera dice que CloudFront lo bloquea). Puede ser casualidad; si se repite, se podría sacar de la tarea semanal de casa.
+
+### Actualizadas (legales de Frávega del 11/12, nivel 2)
+- **Galicia**: el legal se partió en dos, ambos del 01/12 al 31/12/2026 y todos los días:
+  - `cuotas-galicia-fravega-12` revivida: **12 cuotas con Visa o Amex** (venció el 9/11 con 18).
+  - `cuotas-galicia-fravega-18-dic`: **18 cuotas, ahora solo Mastercard**, estirada del 8/12 al 31/12.
+- **BBVA** `cuotas-bbva-fravega-12`: 12 cuotas con crédito BBVA y por MODO, vuelve del 01/12 al 31/12 (había vencido el 9/11).
+- **Macro** `cuotas-macro-fravega-12`: **12 cuotas solo con MODO**, del 01/12 al 31/12 (en noviembre eran 24 y vencía el 9/11). No es de las del script.
+- **No cargadas**: BNA (12 y hasta 18 cuotas) porque el legal no tiene fechas; **Santander** porque su legal dice "del 01/12/2025 al 31/12/2025" — **año viejo**, no se usa.
+- **Sin tocar**: Naranja X, Ciudad, Credicoop, Patagonia, Entre Ríos, San Juan, Santa Fe, Santa Cruz y Corrientes no figuran hoy, pero el bloque de legales viene cortado (termina a mitad del de Macro), así que la ausencia no prueba nada. Las de bancos provinciales y Patagonia siguen vigentes al 31/12 por la lectura del 6/12; Ciudad 18 cuotas la sigue confirmando la API del Ciudad.
+
+### Agenda del día
+- **Trabajadas (las 7 que dio la agenda; "deuda" vino vacía):**
+  - **Frávega**: ver arriba.
+  - **Dr. Ahorro**: carga, pero `/promociones` es la portada de la tienda, sin promos bancarias. Nada cargable (la cabecera del error 526 está desactualizada).
+  - **Comafi**: igual que ayer — supermercados sin detalle (coinciden con lo cargado), el resto Cloudflare. No le sumé fuente nueva porque el listado es idéntico al de ayer.
+  - **Maxiconsumo** (sucursal Moreno): solo el catálogo y 18 botones "LEGALES" sin el texto desplegado; las promos bancarias deben estar en imágenes. Nada cargable. **La receta tendría que abrir los legales.**
+  - **Vital**: la página "Conocé todas nuestras promociones bancarias" trae los filtros por día y medio, pero no las tarjetas de promo (se arman después o son imágenes). Nada cargable. **Receta a revisar.**
+  - **Yaguar**: Cloudflare, sin leer (queda la del 17/11, que también era un bloqueo).
+  - **Shell**: beneficios de Shell Box Club (10% V-Power, tiendas, lubricantes) sin banco ni día. Nada cargable.
+- **No quedó ninguna sin trabajar.**
+- `validar.js` sigue marcando 624 promos sin verificar hace más de 10 días (casi todas de fuentes fuera de la agenda).
+
+
+
 ## 2026-12-10 — Sin cambios a mano: la agenda otra vez sin nada cargable; Comafi supermercados reconfirmado
 
 **1137 promos (ayer 1136: 1 alta de Macro por script; ninguna alta ni baja mía).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 confianzas desparejas (arregló sola una de Macro, `macro-api-santa-fe-gurme-mie-30`, que venía sin confianza).
