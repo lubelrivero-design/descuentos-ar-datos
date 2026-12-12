@@ -1,5 +1,26 @@
 # Cambios
 
+## 2026-12-12 — Sin altas ni bajas: la agenda (Comafi, Frávega, Dr. Ahorro, YPF, Axion, Farmacity, Shell) no trajo nada cargable; 7 promos de Comafi reconfirmadas
+
+**1153 promos (igual que ayer: ninguna alta, ninguna baja; 7 reconfirmadas).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 198 promos en porcentaje armadas de 6187 filas (1497 de MODO quedan afuera por no tener provincia conocida, 4380 ya vencidas) · 0 altas · 198 renovadas · 0 revividas · 0 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 11/12 (21:52); el cron de las 7 todavía no había corrido. **Disparé el workflow a mano solo con las fuentes de la agenda** (`ypf axion farmacity shell`) y llegó a las 07:32: "Texto de las fuentes al 2026-12-12 07:32". Comafi, Frávega y Dr. Ahorro son de las que se leen desde casa / ya venían del 11/12: las trabajé con esa lectura y las fechas de fuente van al 11/12.
+
+### Agenda del día (las 7 que dio; "deuda" vino vacía) — trabajadas todas
+- **Comafi** (lectura 11/12, solo supermercados; combustible, salud, promos del mes y MODO siguen en Cloudflare): el listado coincide con lo cargado. Les sumé la fuente del 11/12 y actualicé `verificado` a 7 promos: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Rappi Único 30%.
+  - **Nuevo en el listado: Tienda Nova 30% todos los días con MODO** (las bases de MODO dicen 01/11/26 al 31/01/27, tope mensual $20.000 general / $40.000 Único). **No la cargué**: igual que en días anteriores, ninguna fuente dice en qué provincia está Tienda Nova. Si Lucía confirma la zona, está todo lo demás para cargarla (también la tienen ICBC jueves a domingo y Macro jueves y viernes).
+  - Siguen sin cargar Coto 10% MODO martes, Cooperativa Obrera, Alvear, Aiello martes, Cordiez, Cereales El Diamante, Pezcalandia, Coquitos: el listado no trae tope, vigencia ni zona.
+- **Frávega**: el texto es el mismo del 11/12 a la mañana que ya trabajó la corrida de ayer (el reintento de anoche fue bloqueado por CloudFront). Sin cambios. Siguen afuera BNA (legal sin fechas) y Santander (legal de **2025**).
+- **Dr. Ahorro**: carga la portada de la tienda, sin promos bancarias. Nada cargable.
+- **YPF**: ⚠ hoy vino vacía y la lectura anterior (9/12) es "Lo sentimos, esta página no está disponible". **La URL `ypf.com/promociones` parece muerta**: habría que buscarle otra receta (¿App YPF / ServiClub?).
+- **Axion**: solo bases de promos propias (Descuento Super, pelotas, Lollapalooza), ninguna bancaria. Nada cargable.
+- **Farmacity**: ⚠ **la URL `farmacity.com/promociones-bancarias` ya no existe** (la página dice "No encontramos resultados para promociones-bancarias"). Hay que actualizar la receta en `tools/recolectar.js`. Sus promos (vienen de Comafi, Macro, MODO) no se tocaron.
+- **Shell**: portada de Shell Box Club (10% en V-Power, tiendas y lubricantes, por puntos de la app), sin banco, días ni tope. Nada cargable.
+
+
 ## 2026-12-11 — Frávega se dejó leer desde GitHub: 5 promos de cuotas de diciembre (una revivida); el resto de la agenda sin nada cargable
 
 **1153 promos (ayer 1137: 16 altas de Macro por script; mías ninguna alta nueva, 5 actualizadas/revividas, ninguna baja).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**; arregló sola 16 confianzas de promos nuevas de Macro que venían sin confianza.
