@@ -1,5 +1,30 @@
 # Cambios
 
+## 2026-12-13 — Sin altas ni bajas propias: la agenda no trajo nada cargable; 7 promos de Comafi reconfirmadas, Macro renovó por script
+
+**1153 promos (igual que ayer).** Mías: ninguna alta, ninguna baja, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 201 promos en porcentaje armadas de 6181 filas (1487 de MODO quedan afuera por no tener provincia conocida, 4381 ya vencidas) · 0 altas · 181 renovadas · 20 revividas · 17 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 12/12 (20:26). **Disparé el workflow a mano (todas las fuentes)** y llegó a las 07:43: "Texto de las fuentes al 2026-12-13 07:43".
+- **No se pudieron leer hoy** (no borré nada): **La Anónima** (vacía; queda la del 11/12, que es la portada de la tienda online sin promos bancarias), **Frávega** (bloqueo de CloudFront; queda la del 11/12), Santander, Supervielle, ICBC, BPN, Personal Pay, Yaguar e YPF (vienen con lecturas viejas). McDonald's y Musimundo siguen con la del 27/8.
+
+### Agenda del día (dio 7; "deuda" vino vacía) — trabajadas todas
+- **Comafi** (lectura 13/12, solo supermercados; combustible, salud, promos del mes y MODO siguen en Cloudflare): listado idéntico al de ayer. Sumé la fuente del 13/12 y actualicé `verificado` a 7 promos: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Rappi Único 30%.
+  - Sigue sin cargar **Tienda Nova 30% todos los días con MODO**: ninguna fuente dice en qué provincia está. Lo mismo Coto 10% MODO, Cooperativa Obrera, Alvear, Aiello, Cordiez, Cereales El Diamante, Pezcalandia y Coquitos (sin tope, vigencia ni zona).
+- **Frávega**: no se pudo leer hoy (CloudFront). El texto del 11/12 ya lo trabajaron las corridas anteriores. Sin cambios.
+- **Dr. Ahorro**: misma portada de la tienda, sin promos bancarias. Nada cargable.
+- **La Anónima**: hoy vacía; la lectura anterior es la portada de productos de laanonimaonline.com, sin promos bancarias. Nada cargable. **La receta apunta a una página que no muestra las promos bancarias**: habría que revisarla.
+- **Maxiconsumo** (Moreno): igual que siempre, 18 botones "LEGALES" sin texto desplegado. Nada cargable; la receta tendría que abrir los legales.
+- **Vital**: filtros por día y medio de pago, pero sin las tarjetas de promo. Nada cargable; receta a revisar.
+- **Shell**: Shell Box Club (10% V-Power, tiendas, lubricantes) sin banco, día ni tope. Nada cargable.
+
+### Pendientes para un humano (se arrastran)
+- YPF (`ypf.com/promociones` parece muerta) y Farmacity (`/promociones-bancarias` ya no existe): hay que actualizar las recetas en `tools/recolectar.js`.
+- La Anónima, Maxiconsumo y Vital llevan varios días en la agenda sin poder aportar nada por cómo está armada la receta, no por falta de promos.
+- `validar.js` marca 706 promos sin verificar hace más de 10 días (ayer 624), casi todas de fuentes fuera de la agenda.
+
 ## 2026-12-12 — Sin altas ni bajas: la agenda (Comafi, Frávega, Dr. Ahorro, YPF, Axion, Farmacity, Shell) no trajo nada cargable; 7 promos de Comafi reconfirmadas
 
 **1153 promos (igual que ayer: ninguna alta, ninguna baja; 7 reconfirmadas).** `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar.
