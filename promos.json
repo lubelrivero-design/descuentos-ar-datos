@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "promos": [
     {
       "id": "mp-coto-viernes",
@@ -6141,7 +6141,7 @@
       "zona": "Nacional",
       "vigencia_desde": "2026-12-01",
       "vigencia_hasta": "2026-12-31",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-13",
       "confianza": "alta",
       "fuentes": [
         {
@@ -6214,6 +6214,12 @@
           "nivel": 2,
           "fecha": "2026-12-11",
           "nota": "legales de Frávega 11/12 (leídos desde GitHub): \"Promoción MODO: HASTA 12 CUOTAS SIN INTERÉS\", válido del 01/12 al 31/12, financiación de los bancos adheridos. Vuelve después de no figurar en noviembre"
+        },
+        {
+          "url": "https://www.fravega.com/e/promociones/",
+          "nivel": 2,
+          "fecha": "2026-12-13",
+          "nota": "lectura desde la PC de Lucía del 13/12: legal MODO hasta 12 cuotas sin interés, válido del 01/12 al 31/12 (bancos adheridos, sin listar)"
         }
       ]
     },
@@ -34364,7 +34370,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-13",
       "id": "cuotas-bbva-fravega-12",
       "medio": "bbva",
       "medio_nombre": "BBVA",
@@ -34445,6 +34451,12 @@
           "nivel": 2,
           "fecha": "2026-12-11",
           "nota": "legales de Frávega 11/12: \"BBVA: HASTA 12 CUOTAS SIN INTERÉS\", del 01/12/2026 al 31/12/2026, crédito BBVA y a través de MODO, productos seleccionados, locales adheridos y fravega.com"
+        },
+        {
+          "url": "https://www.fravega.com/e/promociones/",
+          "nivel": 2,
+          "fecha": "2026-12-13",
+          "nota": "lectura desde la PC de Lucía del 13/12: BBVA hasta 12 cuotas, del 01/12/2026 al 31/12/2026, crédito BBVA y por MODO, productos seleccionados"
         }
       ],
       "fuente": "https://www.fravega.com/e/promociones/"
@@ -34455,7 +34467,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-13",
       "id": "cuotas-galicia-fravega-12",
       "medio": "galicia",
       "medio_nombre": "Banco Galicia",
@@ -34536,6 +34548,12 @@
           "nivel": 2,
           "fecha": "2026-12-11",
           "nota": "legales de Frávega 11/12: \"GALICIA: HASTA 12 CUOTAS SIN INTERÉS CON TARJETAS VISA Y AMEX\", todos los días del 01/12/2026 al 31/12/2026, productos seleccionados; no Visa Business/Rural ni débito"
+        },
+        {
+          "url": "https://www.fravega.com/e/promociones/",
+          "nivel": 2,
+          "fecha": "2026-12-13",
+          "nota": "lectura desde la PC de Lucía del 13/12: Galicia hasta 12 cuotas con Visa y Amex, todos los días del 01/12/2026 al 31/12/2026, productos seleccionados; no Visa Business/Rural ni débito"
         }
       ],
       "fuente": "https://www.fravega.com/e/promociones/"
@@ -34546,7 +34564,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-13",
       "id": "cuotas-macro-fravega-12",
       "medio": "macro",
       "medio_nombre": "Banco Macro",
@@ -34627,6 +34645,12 @@
           "nivel": 2,
           "fecha": "2026-12-11",
           "nota": "legales de Frávega 11/12: \"BANCO MACRO: HASTA 12 CUOTAS SIN INTERÉS SOLO CON MODO\", del 01/12/2026 al 31/12/2026, todos los días, crédito Visa/Master/Amex Macro, productos seleccionados (en noviembre eran 24)"
+        },
+        {
+          "url": "https://www.fravega.com/e/promociones/",
+          "nivel": 2,
+          "fecha": "2026-12-13",
+          "nota": "lectura desde la PC de Lucía del 13/12: Macro hasta 12 cuotas solo con MODO, del 01/12/2026 al 31/12/2026, Visa/Master/Amex Macro, productos seleccionados"
         }
       ],
       "fuente": "https://www.fravega.com/e/promociones/"
@@ -61195,7 +61219,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-13",
       "rubro": "electro",
       "comercios": [
         "Frávega"
@@ -61235,6 +61259,12 @@
           "nivel": 2,
           "fecha": "2026-12-11",
           "nota": "legales de Frávega 11/12: \"GALICIA: HASTA 18 CUOTAS SIN INTERÉS CON TARJETAS MASTERCARD\", todos los días del 01/12/2026 al 31/12/2026, productos seleccionados (el legal del 26/11 al 08/12 era para Visa/Master/Amex)"
+        },
+        {
+          "url": "https://www.fravega.com/e/promociones/",
+          "nivel": 2,
+          "fecha": "2026-12-13",
+          "nota": "lectura desde la PC de Lucía del 13/12: Galicia hasta 18 cuotas con Mastercard, del 01/12/2026 al 31/12/2026, productos seleccionados"
         }
       ]
     },
