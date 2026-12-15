@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "promos": [
     {
       "id": "mp-coto-viernes",
@@ -15349,7 +15349,7 @@
       "vigencia_desde": "2026-02-03",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.modo.com.ar/promos/20-comafi-changomas-feb26",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "confianza": "alta",
       "fuentes": [
         {
@@ -15626,6 +15626,12 @@
           "nivel": 1,
           "fecha": "2026-12-13",
           "nota": "Listado de supermercados de Comafi (leído 13/12, sin detalle): Changomas | 20% | MODO | Los Martes. Sigue publicada igual."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-15",
+          "nota": "Listado de supermercados de Comafi (leído 15/12, sin detalle): Changomas | 20% | MODO | Los Martes. Sigue publicada igual."
         }
       ]
     },
@@ -32920,7 +32926,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "id": "comafi-coto-martes-30",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -33211,6 +33217,12 @@
           "nivel": 1,
           "fecha": "2026-12-13",
           "nota": "Listado de supermercados de Comafi (leído 13/12, sin detalle): Coto | 35% | Los Martes (y Coto [ÚNICO/Black] 35%). Sigue publicada igual."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-15",
+          "nota": "Listado de supermercados de Comafi (leído 15/12, sin detalle): Coto | 35% | Los Martes. Sigue publicada igual."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -33221,7 +33233,7 @@
       "tope_periodo": "semanal",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "id": "comafi-makro-miercoles-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -33488,6 +33500,12 @@
           "nivel": 1,
           "fecha": "2026-12-13",
           "nota": "Listado de supermercados de Comafi (leído 13/12, sin detalle): Makro | 20% | MODO | Los Miércoles (y [ÚNICO/Black]). Sigue publicada igual."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-15",
+          "nota": "Listado de supermercados de Comafi (leído 15/12, sin detalle): Makro | 20% | MODO | Los Miércoles. Sigue publicada igual."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -33989,7 +34007,7 @@
       "tope_periodo": "mensual",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "id": "comafi-petshops-mar-jue-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -34256,6 +34274,12 @@
           "nivel": 1,
           "fecha": "2026-12-13",
           "nota": "Listado de supermercados de Comafi (leído 13/12, sin detalle): Delivery Pet Food / Natural life / Zoocopet | 20% y cuotas | MODO | De Martes a Jueves. Sigue publicada igual."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-15",
+          "nota": "Listado de supermercados de Comafi (leído 15/12, sin detalle): Delivery Pet Food / Natural life / Zoocopet | 20% | Y CUOTAS | MODO | De Martes a Jueves. Sigue publicada igual."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -38662,7 +38686,7 @@
       "tope_publicado": false,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -38851,6 +38875,12 @@
           "nivel": 1,
           "fecha": "2026-12-13",
           "nota": "Listado de supermercados de Comafi (leído 13/12, sin detalle): Rappi [ÚNICO/Black] | 30% | lunes a viernes y domingos. Sigue publicada igual."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-15",
+          "nota": "Listado de supermercados de Comafi (leído 15/12, sin detalle): Rappi [solo segmento ÚNICO/Black] | 30% | Lunes a viernes y domingos. Sigue publicada igual."
         }
       ],
       "id": "comafi-rappi-unico-30",
@@ -39084,7 +39114,7 @@
       "tope_publicado": true,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -39327,6 +39357,12 @@
           "nivel": 1,
           "fecha": "2026-12-13",
           "nota": "Listado de supermercados de Comafi (leído 13/12, sin detalle): Makro | 3 cuotas | Todos los días. Sigue publicada igual."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-15",
+          "nota": "Listado de supermercados de Comafi (leído 15/12, sin detalle): Makro | 3 | CUOTAS | Todos los días. Sigue publicada igual."
         }
       ],
       "id": "cuotas-comafi-makro-3",
@@ -44108,12 +44144,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-0, Gastronomia): 30% de reintegro General"
         }
       ],
@@ -44140,12 +44176,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-0, Otros Beneficios): 30% de reintegro General"
         }
       ],
@@ -44400,12 +44436,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Librerias): 10% y 3 cuotas sin interés General"
         }
       ],
@@ -44475,7 +44511,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Solo para clientes Macro Selecta. El banco no publica el tope de reintegro.",
       "zona": "Provincia de Buenos Aires",
       "vigencia_desde": "2026-11-26",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -44487,7 +44523,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-provincia-de-buenos-aires-teatro-san-carlos-junin-sab-dom-30",
@@ -44508,20 +44545,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $10.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Provincia de Buenos Aires",
       "vigencia_desde": "2026-10-09",
-      "vigencia_hasta": "2026-12-10",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-09",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Entretenimiento): 30% de reintegro General"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-11)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-provincia-de-buenos-aires-bernardino-todos-20",
@@ -44549,12 +44585,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -44587,12 +44623,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -44623,20 +44659,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $20.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Provincia de Buenos Aires",
       "vigencia_desde": "2026-10-19",
-      "vigencia_hasta": "2026-12-10",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-09",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Gastronomia): 20% de reintegro Platinum"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-11)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-provincia-de-buenos-aires-jardin-zen-todos-20",
@@ -44926,12 +44961,12 @@
       "vigencia_desde": "2026-11-05",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Hogar y Deco): 10% y 12 cuotas sin interés General"
         }
       ],
@@ -44960,12 +44995,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Indumentaria): 20% de reintegro y 12 cuotas sin interés General"
         }
       ],
@@ -45038,12 +45073,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Librerias): 20% de reintegro General"
         }
       ],
@@ -45152,12 +45187,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -45376,12 +45411,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -45415,12 +45450,12 @@
       "vigencia_desde": "2026-06-24",
       "vigencia_hasta": "2027-05-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro Selecta"
         }
       ],
@@ -45601,12 +45636,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -45639,12 +45674,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -45671,12 +45706,12 @@
       "vigencia_desde": "2026-10-06",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 35% de reintegro General"
         }
       ],
@@ -45735,12 +45770,12 @@
       "vigencia_desde": "2026-08-04",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 35% de reintegro General"
         }
       ],
@@ -45838,12 +45873,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
@@ -46059,12 +46094,12 @@
       "vigencia_desde": "2026-11-20",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Turismo): 10% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -46130,12 +46165,12 @@
       "vigencia_desde": "2026-12-04",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-C, Indumentaria): 20% de reintegro y hasta 12 cuotas Selecta"
         }
       ],
@@ -46209,12 +46244,12 @@
       "vigencia_desde": "2026-09-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-C, Otros Beneficios): 15% y hasta 3 cuotas sin interés Platinum / 15% y hasta 3 cuotas sin interés Selecta"
         }
       ],
@@ -46281,12 +46316,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-C, Otros Beneficios): 30% de reintegro General"
         }
       ],
@@ -46319,12 +46354,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -46355,20 +46390,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "San Luis",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-12",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Gastronomia): 20% de reintegro General"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-13)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-san-luis-bowery-todos-20",
@@ -46435,12 +46469,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -46533,12 +46567,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
@@ -46597,12 +46631,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -46635,12 +46669,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -46673,12 +46707,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -46700,18 +46734,18 @@
       "tope_monto": 15000,
       "tope_periodo": "sin_aclarar",
       "tope_publicado": true,
-      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
+      "requisitos": "Con tarjeta de crédito Macro. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "San Luis",
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
+          "fecha": "2026-12-15",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General / 30% de reintegro Selecta"
         }
       ],
       "origen": "macro-api",
@@ -46782,12 +46816,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -46814,12 +46848,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -46844,20 +46878,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Entre Ríos",
       "vigencia_desde": "2026-10-14",
-      "vigencia_hasta": "2026-12-04",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-04",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-04",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-E, Supermercados): 20% de reintegro General"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-05)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-la-rioja-oliva-todos-20",
@@ -46999,12 +47032,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-G, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -47106,20 +47139,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "San Juan",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-12",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Gastronomia): 20% de reintegro General"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-13)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-san-juan-al-rojo-vivo-mie-20",
@@ -47212,12 +47244,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Otros Beneficios): 20% de reintegro General / 30% de reintegro Selecta"
         }
       ],
@@ -47250,12 +47282,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -47283,12 +47315,12 @@
       "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-01-15",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -47360,12 +47392,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -47398,12 +47430,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -47430,12 +47462,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -47462,12 +47494,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Supermercados): 20% de reintegro General / 30% de reintegro Selecta"
         }
       ],
@@ -48939,12 +48971,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -49429,12 +49461,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Indumentaria): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -49468,12 +49500,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Otros Beneficios): 20% y hasta 3 cuotas sin interés Selecta"
         }
       ],
@@ -49506,12 +49538,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -49580,20 +49612,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Mendoza",
       "vigencia_desde": "2026-11-01",
-      "vigencia_hasta": "2026-12-12",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Otros Beneficios): 20% de reintegro General"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-13)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-mendoza-conga-todos-20",
@@ -49621,12 +49652,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -49697,12 +49728,12 @@
       "vigencia_desde": "2026-11-05",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -49735,12 +49766,12 @@
       "vigencia_desde": "2026-11-05",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -49773,12 +49804,12 @@
       "vigencia_desde": "2026-11-05",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -49852,12 +49883,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Turismo): 10%  y hasta 6 cuotas sin interés Selecta"
         }
       ],
@@ -49891,12 +49922,12 @@
       "vigencia_desde": "2026-08-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Turismo): 20% y hasta 12 cuotas Selecta"
         }
       ],
@@ -49930,12 +49961,12 @@
       "vigencia_desde": "2026-07-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Turismo): 20% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -49967,7 +49998,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Solo para clientes Macro Selecta. Además, 12 cuotas sin interés. El banco no publica el tope de reintegro.",
       "zona": "Mendoza",
       "vigencia_desde": "2026-09-03",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -49979,7 +50010,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-mendoza-la-morada-lodge-todos-10",
@@ -50008,12 +50040,12 @@
       "vigencia_desde": "2026-07-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Turismo): 10% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -50140,7 +50172,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Es parte del programa provincial \"Ahora\": vale en los comercios adheridos de ese rubro. Además, 6 cuotas sin interés. Tope de reintegro: $99.999 (el banco no aclara si es por mes o por compra).",
       "zona": "Misiones",
       "vigencia_desde": "2026-12-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -50152,7 +50184,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-misiones-ahora-gondola-b-irigoyen-jue-15",
@@ -50279,12 +50312,12 @@
       "vigencia_desde": "2026-12-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-N, Otros Beneficios): 20% de reintegro y 6 cuotas sin interés General"
         }
       ],
@@ -50311,12 +50344,12 @@
       "vigencia_desde": "2026-12-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-N, Otros Beneficios): 15% de reintegro General"
         }
       ],
@@ -50350,12 +50383,12 @@
       "vigencia_desde": "2026-12-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-N, Otros Beneficios): 20% de reintegro y 6 cuotas sin interés General"
         }
       ],
@@ -50454,7 +50487,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Es parte del programa provincial \"Ahora\": vale en los comercios adheridos de ese rubro. Además, 3 cuotas sin interés. Tope de reintegro: $4.750 (el banco no aclara si es por mes o por compra).",
       "zona": "Misiones",
       "vigencia_desde": "2026-12-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -50466,7 +50499,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-misiones-ahora-mujer-debito-25-jue-25",
@@ -50601,12 +50635,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -50639,12 +50673,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -50715,12 +50749,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -50791,12 +50825,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -50829,12 +50863,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -50982,12 +51016,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -51020,12 +51054,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -51133,20 +51167,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Neuquén",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-08",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Gastronomia): 20% de reintegro General"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-09)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-neuquen-alta-vision-todos-20",
@@ -51174,12 +51207,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51239,12 +51272,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
@@ -51277,12 +51310,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51309,12 +51342,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -51341,12 +51374,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -51418,12 +51451,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51456,12 +51489,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51494,12 +51527,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51526,12 +51559,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General / 30% de reintegro Selecta"
         }
       ],
@@ -51564,12 +51597,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51701,12 +51734,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -51739,12 +51772,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51810,12 +51843,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51879,7 +51912,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Neuquén",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -51891,7 +51924,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-neuquen-rio-juegos-todos-20",
@@ -51958,12 +51992,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -51996,12 +52030,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -52034,12 +52068,12 @@
       "vigencia_desde": "2026-09-22",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -52111,12 +52145,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -52143,12 +52177,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
@@ -52281,12 +52315,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Entretenimiento): 30% de reintegro General"
         }
       ],
@@ -52813,12 +52847,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -53460,12 +53494,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53492,12 +53526,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53525,12 +53559,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 30% de reintegro General"
         }
       ],
@@ -53563,12 +53597,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53593,20 +53627,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Río Negro",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-04",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-04",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-04",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-05)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-rio-negro-libreria-jumbo-todos-20",
@@ -53634,12 +53667,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53705,12 +53738,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53743,12 +53776,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53781,12 +53814,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53819,12 +53852,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -53974,12 +54007,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Gastronomia): 20% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -54006,12 +54039,12 @@
       "vigencia_desde": "2026-09-25",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Gastronomia): 15% de reintegro General"
         }
       ],
@@ -54077,12 +54110,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -54116,12 +54149,12 @@
       "vigencia_desde": "2026-11-13",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 10% de reintegro General / 5% de reintegro General"
         }
       ],
@@ -54188,12 +54221,12 @@
       "vigencia_desde": "2026-11-03",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 15% y hasta 3 cuotas sin interés General"
         }
       ],
@@ -54256,12 +54289,12 @@
       "vigencia_desde": "2026-08-14",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 10% de reintegro General"
         }
       ],
@@ -54354,18 +54387,18 @@
       "tope_monto": 15000,
       "tope_periodo": "sin_aclarar",
       "tope_publicado": true,
-      "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
+      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Santa Fe",
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 20% de reintegro General"
+          "fecha": "2026-12-15",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
       "origen": "macro-api",
@@ -54392,12 +54425,12 @@
       "vigencia_desde": "2026-10-21",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 15% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -54430,12 +54463,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -54460,7 +54493,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $6.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Santa Fe",
       "vigencia_desde": "2026-08-03",
-      "vigencia_hasta": "2026-12-30",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -54472,7 +54505,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-santa-fe-sabores-del-sol-todos-20",
@@ -54500,12 +54534,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -54538,12 +54572,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -54568,7 +54602,7 @@
       "requisitos": "Con tarjeta de débito Macro. Tope de reintegro: $7.500 (el banco no aclara si es por mes o por compra).",
       "zona": "Santa Fe",
       "vigencia_desde": "2026-09-14",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -54580,7 +54614,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-santa-fe-autoservicio-perrone-mie-10",
@@ -54634,12 +54669,12 @@
       "vigencia_desde": "2026-05-12",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 20% de reintegro General"
         }
       ],
@@ -55055,12 +55090,12 @@
       "vigencia_desde": "2026-08-26",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 15% de reintegro General"
         }
       ],
@@ -55087,12 +55122,12 @@
       "vigencia_desde": "2026-08-26",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 10% de reintegro General / 10% de reintegro Selecta"
         }
       ],
@@ -55119,12 +55154,12 @@
       "vigencia_desde": "2026-10-06",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
@@ -55151,12 +55186,12 @@
       "vigencia_desde": "2026-09-15",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 10% de reintegro General"
         }
       ],
@@ -55216,12 +55251,12 @@
       "vigencia_desde": "2026-05-12",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
@@ -55280,12 +55315,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 20% de reintegro General"
         }
       ],
@@ -55345,12 +55380,12 @@
       "vigencia_desde": "2026-07-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 10% de reintegro General"
         }
       ],
@@ -55383,12 +55418,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-T, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -55421,12 +55456,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-T, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -55594,18 +55629,18 @@
       "tope_monto": 15000,
       "tope_periodo": "sin_aclarar",
       "tope_publicado": true,
-      "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
+      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Tucumán",
       "vigencia_desde": "2026-11-03",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-T, Supermercados): 20% de reintegro General"
+          "fecha": "2026-12-15",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-T, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
       "origen": "macro-api",
@@ -55631,12 +55666,12 @@
       "vigencia_desde": "2026-10-05",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-T, Supermercados): 20% de reintegro General"
         }
       ],
@@ -55895,7 +55930,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Tierra del Fuego",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -55907,7 +55942,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-tierra-del-fuego-el-asador-steak-house-todos-30",
@@ -56012,12 +56048,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -56089,12 +56125,12 @@
       "vigencia_desde": "2026-10-23",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -56121,12 +56157,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General / 30% de reintegro Selecta"
         }
       ],
@@ -56187,18 +56223,18 @@
       "tope_monto": 15000,
       "tope_periodo": "sin_aclarar",
       "tope_publicado": true,
-      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
+      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Tierra del Fuego",
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
+          "fecha": "2026-12-15",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
       "origen": "macro-api",
@@ -56230,12 +56266,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -56262,12 +56298,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -56300,12 +56336,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -56411,12 +56447,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 30% de reintegro General"
         }
       ],
@@ -56443,12 +56479,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Otros Beneficios): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -56508,12 +56544,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -56535,18 +56571,18 @@
       "tope_monto": 15000,
       "tope_periodo": "sin_aclarar",
       "tope_publicado": true,
-      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
+      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Tierra del Fuego",
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
+          "fecha": "2026-12-15",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
       "origen": "macro-api",
@@ -56570,7 +56606,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Tierra del Fuego",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -56582,7 +56618,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-tierra-del-fuego-trelew-mie-20",
@@ -56604,12 +56641,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
@@ -56719,12 +56756,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-W, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -57021,12 +57058,12 @@
       "vigencia_desde": "2026-07-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Shoppings y Tiendas): 10% y hasta 3 cuotas sin interés Selecta / 20% y hasta 3 cuotas sin interés Selecta"
         }
       ],
@@ -57099,12 +57136,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Turismo): 10% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -57326,12 +57363,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-H, Supermercados): 20% de reintegro General / 30% de reintegro Selecta"
         }
       ],
@@ -57358,12 +57395,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-W, Supermercados): 20% de reintegro General"
         }
       ],
@@ -57390,12 +57427,12 @@
       "vigencia_desde": "2026-09-30",
       "vigencia_hasta": "2026-12-30",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-W, Supermercados): 20% de reintegro General"
         }
       ],
@@ -57422,12 +57459,12 @@
       "vigencia_desde": "2026-09-30",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-W, Supermercados): 20% de reintegro General"
         }
       ],
@@ -57597,12 +57634,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -57958,20 +57995,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Córdoba",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-12",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-13)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-cordoba-supermercados-en-la-carlota-mie-20",
@@ -57988,18 +58024,18 @@
       "tope_monto": 15000,
       "tope_periodo": "sin_aclarar",
       "tope_publicado": true,
-      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
+      "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Córdoba",
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
+          "fecha": "2026-12-15",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Supermercados): 20% de reintegro General / 25% de reintegro Platinum"
         }
       ],
       "origen": "macro-api",
@@ -58023,20 +58059,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Según la tarjeta, entre 20% y 25%. Con Macro Selecta, 30%. Tope de reintegro: $15.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Córdoba",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-12",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-11",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-13)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-cordoba-supermercado-en-rio-cuarto-mie-20",
@@ -58154,12 +58189,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Supermercados): 20% de reintegro General / 25% de reintegro Platinum / 25% de reintegro Platinum / 30% de reintegro Selecta / 30% de reintegro Selecta"
         }
       ],
@@ -58218,12 +58253,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -58314,20 +58349,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Con Macro Selecta, 30%. Tope de reintegro: $100.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Santa Fe",
       "vigencia_desde": "2026-08-03",
-      "vigencia_hasta": "2026-12-08",
+      "vigencia_hasta": "2026-12-30",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-09)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-cordoba-shop-terron-todos-20",
@@ -58488,7 +58522,7 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-02-28",
       "fuente": "https://www.modo.com.ar/promos/coto-noviembre26",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.modo.com.ar/promos/coto-noviembre26",
@@ -58561,6 +58595,12 @@
           "nivel": 1,
           "fecha": "2026-12-13",
           "nota": "Listado de supermercados de Comafi (leído 13/12, sin detalle): Coto | 25% | MODO | Los Martes. Sigue publicada igual."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-15",
+          "nota": "Listado de supermercados de Comafi (leído 15/12, sin detalle): Coto | 25% | MODO | Los Martes. Sigue publicada igual."
         }
       ],
       "confianza": "alta",
@@ -58779,12 +58819,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -58883,12 +58923,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Turismo): 30% de reintegro Selecta"
         }
       ],
@@ -58946,7 +58986,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $20.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Córdoba",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -58958,7 +58998,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-neuquen-luz-de-esperanza-mie-25",
@@ -59046,12 +59087,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Otros Beneficios): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -59142,7 +59183,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Con Macro Selecta, 30%. Tope de reintegro: $20.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Córdoba",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -59154,7 +59195,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-tierra-del-fuego-trelew-mie-25",
@@ -59209,12 +59251,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Supermercados): 30% de reintegro Selecta"
         }
       ],
@@ -59343,20 +59385,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $20.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Tierra del Fuego",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-10",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-09",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Supermercados): 25% de reintegro Platinum"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-11)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-san-juan-un-rincon-de-napoli-mie-25",
@@ -59411,12 +59452,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Otros Beneficios): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -59443,12 +59484,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -59508,12 +59549,12 @@
       "vigencia_desde": "2026-10-26",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Supermercados): 25% de reintegro Platinum"
         }
       ],
@@ -59573,12 +59614,12 @@
       "vigencia_desde": "2026-09-30",
       "vigencia_hasta": "2026-12-30",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-W, Supermercados): 25% de reintegro Platinum"
         }
       ],
@@ -59605,12 +59646,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -59637,12 +59678,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Supermercados): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -59735,12 +59776,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 30% de reintegro Selecta"
         }
       ],
@@ -59866,12 +59907,12 @@
       "vigencia_desde": "2026-11-05",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 35% reintegro General"
         }
       ],
@@ -59902,7 +59943,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Solo para clientes Macro Selecta. Tope de reintegro: $25.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Provincia de Buenos Aires",
       "vigencia_desde": "2026-11-05",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -59914,7 +59955,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-neuquen-carniceria-el-nieto-mie-30",
@@ -59969,12 +60011,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-V, Supermercados): 25% de reintegro Platinum"
         }
       ],
@@ -60034,12 +60076,12 @@
       "vigencia_desde": "2026-09-03",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -60099,12 +60141,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Otros Beneficios): 30% de reintegro Selecta"
         }
       ],
@@ -60203,12 +60245,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -60235,12 +60277,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-D, Otros Beneficios): 30% de reintegro Selecta"
         }
       ],
@@ -60342,12 +60384,12 @@
       "vigencia_desde": "2026-12-04",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-C, Indumentaria): 20% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -60381,12 +60423,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Salud y Belleza): 20% de reintegro y 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -60413,12 +60455,12 @@
       "vigencia_desde": "2026-10-09",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Supermercados): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -60451,12 +60493,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -60600,12 +60642,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Salud y Belleza): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -60638,12 +60680,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Y, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -60676,12 +60718,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -60708,12 +60750,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Supermercados): 25% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
@@ -60783,12 +60825,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y hasta 12 CSI Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
@@ -60821,12 +60863,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
@@ -60859,12 +60901,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Y, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
@@ -60897,12 +60939,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -60936,12 +60978,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -60974,12 +61016,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -61011,12 +61053,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Y, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y hasta 12 CSI Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
@@ -61087,12 +61129,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -61125,12 +61167,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -61164,12 +61206,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum / 30% de reintegro y 12 cuotas sin interés Selecta"
         }
       ],
@@ -61201,12 +61243,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Y, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y hasta 12 CSI Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
@@ -61562,12 +61604,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y hasta 12 CSI Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
@@ -61625,7 +61667,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Con Macro Selecta, 30%. Tope de reintegro: $20.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Río Negro",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2026-12-14",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-13",
       "fuentes": [
@@ -61637,7 +61679,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-15)."
     },
     {
       "id": "macro-api-santa-fe-spy-san-jose-lun-mar-mie-vie-sab-dom-20",
@@ -61664,12 +61707,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y hasta 12 CSI Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
@@ -61924,12 +61967,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% de reintegro y 12 cuotas sin interés General / 25% de reintegro y 12 cuotas sin interés Platinum"
         }
       ],
@@ -61962,12 +62005,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro General"
         }
       ],
@@ -62000,12 +62043,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-E, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -62039,12 +62082,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -62077,12 +62120,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -62115,12 +62158,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Librerias): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -62153,12 +62196,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -62191,12 +62234,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Salud y Belleza): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -62229,12 +62272,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -62267,12 +62310,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum"
         }
       ],
@@ -62305,12 +62348,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Salud y Belleza): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -62343,12 +62386,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Salud y Belleza): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -62381,12 +62424,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -62420,12 +62463,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Librerias): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -62458,12 +62501,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Y, Indumentaria): 20% y hasta 12 cuotas sin interés General / 25% y hasta 12 cuotas sin interés Platinum / 30% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -62495,12 +62538,12 @@
       "vigencia_desde": "2026-12-18",
       "vigencia_hasta": "2026-12-23",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-13",
+      "verificado": "2026-12-15",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-13",
+          "fecha": "2026-12-15",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Indumentaria): 20% de reintegro y hasta 12 CSI General / 25% de reintegro y hasta 12 CSI Platinum / 30% de reintegro y hasta 12 CSI Selecta"
         }
       ],
