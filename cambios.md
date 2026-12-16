@@ -1,5 +1,30 @@
 # Cambios
 
+## 2026-12-16 — Sin altas ni bajas propias: 7 promos de Comafi reconfirmadas; Macro sumó 16 y dio de baja 32; el resto de la agenda sin nada cargable
+
+**1169 promos (ayer 1153; la diferencia son las 16 altas de Macro).** Mías: ninguna alta, ninguna baja, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. Las 16 altas de Macro llegaron sin `confianza` y `--arreglar` se la puso (alta, fuente nivel 1).
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 247 promos en porcentaje armadas de 6992 filas (2191 de MODO quedan afuera por no tener provincia conocida, 4385 ya vencidas) · 16 altas · 168 renovadas · 63 revividas · 32 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` ya tenía la lectura de hoy ("Texto de las fuentes al 2026-12-16 00:14", 34 fuentes con `leido: 2026-12-16`), así que **no hizo falta disparar el workflow**.
+- **No se pudieron leer hoy** (no borré nada): Frávega (CloudFront; queda la de casa del 13/12), Vital (timeout; queda la del 15/12), Yaguar (Cloudflare; queda la del 17/11, que también es un bloqueo), YPF (vacía; queda la del 9/12), y las que se arrastran: La Anónima (11/12), Personal Pay (11/12), Naranja X, Santander, ICBC (8/11), Supervielle (4/11), BPN (1/10), McDonald's y Musimundo (27/8).
+
+### Agenda del día (dio 7; "deuda" vino vacía) — trabajadas todas
+- **Comafi** (lectura de GitHub de hoy: solo supermercados; combustible, salud, promos del mes y MODO siguen en Cloudflare): las mismas 29 tarjetas que ayer, sin un cambio. Sumé la fuente del 16/12 y actualicé `verificado` a 7 promos: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Rappi Único 30%. Siguen sin cargar (las tarjetas no traen detalle: sin tope, vigencia ni zona): Diarco, Disco, Jumbo y Vea miércoles 20% MODO, Tienda Nova 30% MODO, Coto 10% MODO, Cooperativa Obrera, Alvear, Aiello, Cordiez, Cereales El Diamante, Pezcalandia y Coquitos.
+- **Frávega**: hoy rebotó en CloudFront; el texto es la lectura de casa del 13/12, ya trabajada el 14/12. Sin cambios.
+- **Dr. Ahorro**: portada de la tienda, sin promos bancarias. Nada cargable.
+- **Vital**: timeout hoy; la del 15/12 solo dice "Conocé todas nuestras promociones bancarias" sin abrirlas. Nada cargable.
+- **Yaguar**: bloqueada por Cloudflare (la lectura guardada del 17/11 también es la página de bloqueo). Nada cargable.
+- **YPF**: vacía hoy; la del 9/12 es el menú institucional. Nada cargable.
+- **Shell**: Shell Box Club (10% V-Power, tiendas y lubricantes; Starbucks, SushiClub, Lacoste, Arredo, Samsonite) sin banco, día ni tope. Nada cargable; la promo de Comafi en Shell no se tocó.
+
+### Pendientes para un humano (se arrastran)
+- Recetas a revisar en `tools/recolectar.js`: Farmacity (URL muerta), YPF (URL muerta), La Anónima, Maxiconsumo y Vital (no muestran/abren las promos bancarias), Dr. Ahorro (apunta a la tienda, no a promos), Yaguar (Cloudflare). Mientras no se arreglen, la agenda las va a seguir poniendo sin que aporten nada.
+- `tools/cargar-macro.js` deja las altas sin `confianza` (hoy 16); `validar.js --arreglar` las corrige, pero conviene que el script la ponga.
+- `validar.js` marca 713 promos sin verificar hace más de 10 días (ayer 761), casi todas de fuentes fuera de la agenda.
+
+
 ## 2026-12-15 — Sin altas ni bajas propias: 7 promos de Comafi reconfirmadas; el resto de la agenda sin nada cargable
 
 **1153 promos (igual que ayer).** Mías: ninguna alta, ninguna baja, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
