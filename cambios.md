@@ -1,5 +1,31 @@
 # Cambios
 
+## 2026-12-17 — Sin altas ni bajas propias: 7 promos de Comafi reconfirmadas; Macro sumó 1 y dio de baja 13; el resto de la agenda sin nada cargable
+
+**1170 promos (ayer 1169; la diferencia es el alta de Macro).** Mías: ninguna alta, ninguna baja, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. El alta de Macro llegó sin `confianza` y `--arreglar` se la puso (alta, fuente nivel 1).
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 247 promos en porcentaje armadas de 7057 filas (2256 de MODO quedan afuera por no tener provincia conocida, 4386 ya vencidas) · 1 altas · 234 renovadas · 12 revividas · 13 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía solo la lectura de ayer (16/12), así que **disparé el workflow a mano** (corrida completa, 07:30). Llegó a las 07:43 ("Texto de las fuentes al 2026-12-17 07:43", 35 fuentes con `leido: 2026-12-17`).
+- **No se pudieron leer hoy** (no borré nada): Frávega (CloudFront; queda la de casa del 13/12), La Anónima (vacía; queda la del 11/12), Yaguar (Cloudflare; la guardada del 17/11 también es bloqueo), YPF (queda la del 9/12), y las que se arrastran: Personal Pay (11/12), ICBC (8/11), Supervielle (4/11), BPN (1/10), McDonald's y Musimundo (27/8).
+
+### Agenda del día (dio 7; "deuda" vino vacía) — trabajadas todas
+- **Comafi** (lectura de GitHub de hoy: solo supermercados): las mismas 29 tarjetas que ayer, solo cambiaron de orden. Sumé la fuente del 17/12 y actualicé `verificado` a 7 promos: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Rappi Único 30%. Siguen sin cargar (las tarjetas no traen tope, vigencia ni zona): Diarco, Disco, Jumbo y Vea miércoles 20% MODO, Tienda Nova 30% MODO, Coto 10% MODO, Cooperativa Obrera, Alvear, Aiello, Cordiez, Cereales El Diamante, Pezcalandia y Coquitos.
+- **Frávega**: rebotó en CloudFront; el texto es la lectura de casa del 13/12, ya trabajada el 14/12. Sin cambios.
+- **Dr. Ahorro**: portada de la tienda (productos), sin promos bancarias. Nada cargable.
+- **Axion**: idéntica a ayer. Solo "Promoción combustible Super" (bases de Pan American sin banco, día ni tope abiertos), Desafío Redondo, pelotas, Coca-Cola, Lollapalooza. Nada cargable.
+- **Farmacity**: la URL de promociones bancarias devuelve la portada de la tienda. Nada cargable.
+- **La Anónima**: vacía hoy; la del 11/12 son ofertas de productos (% OFF sobre artículos), no promos bancarias. Nada cargable.
+- **Shell**: idéntica a ayer, Shell Box Club (10% V-Power, tiendas, lubricantes; Starbucks, SushiClub, Lacoste, Arredo, Samsonite) sin banco, día ni tope. Nada cargable.
+
+### Pendientes para un humano (se arrastran)
+- Recetas a revisar en `tools/recolectar.js`: Farmacity (URL muerta), YPF (URL muerta), La Anónima, Maxiconsumo y Vital (no muestran/abren las promos bancarias), Dr. Ahorro (apunta a la tienda, no a promos), Yaguar (Cloudflare), Axion (habría que abrir las bases de "Promoción combustible Super"). Mientras no se arreglen, la agenda las va a seguir poniendo sin que aporten nada.
+- El cron de GitHub otra vez no había corrido a las 07:30; hubo que dispararlo a mano (tardó 13 minutos).
+- `tools/cargar-macro.js` deja las altas sin `confianza` (hoy 1); `validar.js --arreglar` la corrige, pero conviene que el script la ponga.
+- `validar.js` marca 718 promos sin verificar hace más de 10 días (ayer 713), casi todas de fuentes fuera de la agenda.
+
+
 ## 2026-12-16 — Sin altas ni bajas propias: 7 promos de Comafi reconfirmadas; Macro sumó 16 y dio de baja 32; el resto de la agenda sin nada cargable
 
 **1169 promos (ayer 1153; la diferencia son las 16 altas de Macro).** Mías: ninguna alta, ninguna baja, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. Las 16 altas de Macro llegaron sin `confianza` y `--arreglar` se la puso (alta, fuente nivel 1).
