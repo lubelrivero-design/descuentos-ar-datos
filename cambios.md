@@ -1,5 +1,34 @@
 # Cambios
 
+## 2026-12-18 — Puppis con Comafi revivida (⚠️ mirar); 7 promos reconfirmadas; Macro sumó 2 y dio de baja 15
+
+**1172 promos (ayer 1170; la diferencia son las 2 altas de Macro).** Mías: ninguna alta nueva, **1 revivida**, 7 reconfirmadas, ninguna baja. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida en la cola, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. Las 2 altas de Macro (Mizuno, Provincia de Buenos Aires) llegaron sin `confianza` y `--arreglar` se la puso (alta, nivel 1).
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 256 promos en porcentaje armadas de 7075 filas (2238 de MODO quedan afuera por no tener provincia conocida, 4410 ya vencidas) · 2 altas · 232 renovadas · 22 revividas · 15 bajas · 0 ya estaban cargadas a mano`
+
+### ⚠️ Para que lo mire un humano
+- **Revivida: `comafi-puppis-mar-jue-20`** (Puppis 20% + cuotas con MODO, martes a jueves, tope $20.000 por mes). Estaba dada de baja desde el 30/11 porque Comafi dejó de listarla el 1/12; hoy el listado de supermercados de Comafi la vuelve a mostrar ("Puppis | 20% | Y CUOTAS | MODO | De Martes a Jueves"). La tarjeta no trae detalle: le dejé el tope y los requisitos de las bases que ya teníamos (iguales a los de las otras pet shops de Comafi) y la vigencia al 31/12, como las demás pet shops. Si Comafi cambió el tope, hay que corregirlo.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía solo la lectura de ayer (17/12), así que **disparé el workflow a mano** (corrida completa, 07:30). Llegó a las 07:43 ("Texto de las fuentes al 2026-12-18 07:43", 35 fuentes con `leido: 2026-12-18`).
+- **No se pudieron leer hoy** (no borré nada): Frávega (CloudFront; queda la de casa del 13/12), La Anónima, Yaguar (Cloudflare; la guardada del 17/11 también es bloqueo), YPF, Personal Pay, ICBC, Supervielle y BPN.
+
+### Agenda del día (dio 7; "deuda" vino vacía) — trabajadas todas
+- **Comafi** (lectura de GitHub de hoy, solo supermercados; el resto sigue en Cloudflare): 30 tarjetas (ayer 29). Aparecieron Leocan y Puppis (pet shops, martes a jueves), Pingüino Supermercados 20% MODO martes y Tienda Nova 3 cuotas; no aparecieron Coto 25% MODO, Pezcalandia ni Coquitos. Comafi no es catálogo completo (rota), así que **no retiré nada por ausencia**; el Coto 25% es promo de MODO y hoy la confirman las bases de MODO (sumé esa fuente). Sumé la fuente del 18/12 y actualicé `verificado` a: ChangoMás martes 20%, Coto martes 35%, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Rappi Único 30%, y revivir Puppis (ver arriba). Pingüino no se carga: la tarjeta no trae tope, vigencia ni zona (igual que Alvear, Aiello, Cordiez, Cooperativa Obrera, Cereales El Diamante, Diarco/Disco/Jumbo/Vea MODO y Tienda Nova).
+- **Frávega**: sigue rebotando en CloudFront; el texto es la lectura de casa del 13/12, ya trabajada el 14/12. Sin cambios.
+- **Dr. Ahorro**: portada de la tienda (productos), sin promos bancarias. Nada cargable.
+- **Maxiconsumo** (sucursal Moreno): catálogo de productos; solo un legal que dice que las promos bancarias no valen pagando por la web. Nada cargable.
+- **Vital**: la página muestra "Conocé todas nuestras promociones bancarias" con los botones por día, pero el texto no trae ninguna promo (no se despliegan). Nada cargable.
+- **Yaguar**: bloqueado por Cloudflare, otra vez. Nada.
+- **Shell**: idéntica a ayer (Shell Box Club, sin banco, día ni tope). Nada cargable.
+
+### Pendientes para un humano (se arrastran)
+- Recetas a revisar en `tools/recolectar.js`: Vital (habría que clickear los días para que aparezcan las promos), Maxiconsumo y Dr. Ahorro (apuntan a la tienda), Yaguar (Cloudflare), Farmacity e YPF (URL muerta), La Anónima, Axion. Mientras no se arreglen, la agenda las va a seguir poniendo sin que aporten nada.
+- El cron de GitHub otra vez no había corrido a las 07:30; hubo que dispararlo a mano (tardó 13 minutos).
+- `tools/cargar-macro.js` deja las altas sin `confianza` (hoy 2); `validar.js --arreglar` la corrige, pero conviene que el script la ponga.
+- `validar.js` marca 718 promos sin verificar hace más de 10 días, casi todas de fuentes fuera de la agenda.
+
+
 ## 2026-12-17 — Sin altas ni bajas propias: 7 promos de Comafi reconfirmadas; Macro sumó 1 y dio de baja 13; el resto de la agenda sin nada cargable
 
 **1170 promos (ayer 1169; la diferencia es el alta de Macro).** Mías: ninguna alta, ninguna baja, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; **0 con vigencia asumida**, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. El alta de Macro llegó sin `confianza` y `--arreglar` se la puso (alta, fuente nivel 1).
