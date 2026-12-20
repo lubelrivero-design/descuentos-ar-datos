@@ -1,5 +1,31 @@
 # Cambios
 
+## 2026-12-20 — 1 alta: Credicoop 30% en Coto sábado y domingo (hoy es el último día); Macro renovó 259 y dio de baja 1
+
+**1175 promos (ayer 1174).** Mías: 1 alta, ninguna baja, ninguna revivida. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`, con la lectura de hoy): `Macro: 260 promos en porcentaje armadas de 7114 filas (2265 de MODO quedan afuera por no tener provincia conocida, 4413 ya vencidas) · 0 altas · 259 renovadas · 1 revividas · 1 bajas · 0 ya estaban cargadas a mano`
+
+### Alta
+- **`credicoop-coto-19-20-dic-30`**: Coto sucursales, 30% con débito y crédito Cabal Credicoop pagando con QR MODO (app Banca Credicoop o MODO), **sábado 19 y domingo 20/12**, sin tope de reintegro; +10% para plan sueldo con tope $5.000 por cuenta (va en los requisitos, no como promo aparte). Es de riesgo (30%, sin tope, un fin de semana), así que va con tres fuentes que coinciden: bases de Credicoop en MODO (slugs nuevos de hoy `2612-credicoop-coto-30off` y `-10off`, "Vigente el 19 y 20 de diciembre de 2026"), Coto sucursales del 19/12 ("Sin tope de reintegro. Válido para el Sábado 19/12/2026 y Domingo 20/12/2026") y la tarjeta de Credicoop del 19/12 (sábado y domingo, "Hasta 40%"). Ojo: en Coto la tarjeta del +10% plan sueldo arrastra una fecha vieja ("Sábado 21/11 y Domingo 22/11"); MODO confirma que es este fin de semana. Vence hoy.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía solo la lectura de ayer (19/12) y el cron de hoy no había corrido, así que **disparé el workflow a mano solo con las fuentes de la agenda que lee GitHub + Macro + MODO** (`la-anonima maxiconsumo vital shell macro modo`). Llegó a las 07:33 ("Texto de las fuentes al 2026-12-20 07:33"). El resto de `crudo/` sigue siendo del 19/12 (Coto y Credicoop los usé fechados al 19/12).
+- **No se pudo leer hoy**: La Anónima (vino vacía; queda la del 11/12, que es la tienda online sin promos bancarias). No borré nada.
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, la-anonima, maxiconsumo, vital, shell). Se trabajaron las 7:
+- **Comafi**: la lectura de casa es la del 19/12, ya trabajada ayer (7 promos reconfirmadas). Sin texto nuevo, sin cambios.
+- **Frávega**: sigue la lectura de casa del 13/12, ya cargada. Sin cambios.
+- **Dr. Ahorro**: home de la tienda (productos y blog), sin promos bancarias. Nada cargable.
+- **La Anónima**: hoy vacía; la del 11/12 es catálogo de electro sin promos bancarias. Nada cargable.
+- **Maxiconsumo** (sucursal Moreno, 20/12): solo menú de categorías y el legal ("Promociones bancarias con tarjetas de crédito no válidas pagando desde la web. Consultar medios de pago en puntos de venta"). Ninguna promo bancaria publicada. Nada cargable.
+- **Vital** (20/12): la sección "promociones bancarias" carga el marco (días, medios de pago) pero sin ninguna tarjeta adentro: parece que el contenido se arma después y la receta no lo espera. Vale revisar la receta en `tools/recolectar.js`. Nada cargable.
+- **Shell** (20/12): Shell Box Club (10% V-Power, tiendas, lubricantes; Starbucks, Lacoste, Arredo, Samsonite; hoy salió SushiClub) sin banco, día ni tope. Nada cargable.
+
+### MODO (no estaba en la agenda, pero miré los slugs nuevos como pide el instructivo)
+- Nuevos: el de Credicoop en Coto (cargado arriba); "Navidad en Shoppings" 19 y 20/12 (el legal viene cortado, no dice % ni lista de shoppings completa: no se carga); Galicia 9/12/18 cuotas "Navidad 2026" en tiendas online adheridas sin lista de comercios (no se carga); Ciudad/Buepp 24 cuotas en Samsung y On City online del 19 al 21/12, productos seleccionados (legal cortado: no se carga, queda para quien lo quiera mirar).
+- Dejaron de aparecer: 6 cuotas en Farmacity con BNA los sábados (la tenemos, `cuotas-bna-farmacity-6-sabado`, al 31/12), 9 cuotas Frávega ICBC, vuelos BNA Viajes, El Túnel, Raspá y Ganá, transporte 50%. **No retiré nada**: el detalle de MODO trae siempre 45 promos y rota (ayer también 45), así que la ausencia no prueba que terminaran.
+
 ## 2026-12-19 — Sin altas ni bajas propias: 7 promos de Comafi reconfirmadas; Macro sumó 2 y dio de baja 13; el resto de la agenda sin nada cargable
 
 **1174 promos (ayer 1172; la diferencia son las 2 altas de Macro).** Mías: ninguna alta, ninguna baja, ninguna revivida, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. Las 2 altas de Macro (Gurisitos y Baby Store en Provincia de Buenos Aires, Paper Point en Mendoza) llegaron sin `confianza` y `--arreglar` se la puso (alta, nivel 1).
