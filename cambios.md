@@ -1,5 +1,31 @@
 # Cambios
 
+## 2026-12-21 — Sin altas ni bajas propias: 7 promos de Comafi y 5 de Frávega reconfirmadas con la lectura de casa del 20/12; Macro sumó 1 y dio de baja 8
+
+**1176 promos (ayer 1175; la diferencia es el neto de Macro).** Mías: ninguna alta, ninguna baja, ninguna revivida, 12 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. La alta de Macro (`macro-api-neuquen-autoservicio-victor-mie-25`) llegó sin `confianza` y `--arreglar` se la puso (alta, nivel 1).
+
+- Macro (`node tools/cargar-macro.js`, con la lectura de hoy): `Macro: 257 promos en porcentaje armadas de 7111 filas (2263 de MODO quedan afuera por no tener provincia conocida, 4418 ya vencidas) · 1 altas · 252 renovadas · 4 revividas · 8 bajas · 0 ya estaban cargadas a mano`
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 20/12 (más la de casa de Comafi, Frávega y Macro del 20/12 a las 20:05), y el cron de hoy no había corrido. **Disparé el workflow a mano solo con las de la agenda que lee GitHub + Macro + MODO** (`yaguar ypf axion shell macro modo`). Llegó a las 07:33 ("Texto de las fuentes al 2026-12-21 07:33"). El resto de `crudo/` sigue siendo del 20/12.
+- **No se pudieron leer hoy** (no borré nada): Yaguar (bloqueo de Cloudflare, "Verificación de seguridad en curso"; la última lectura buena es del 17/11 y también era un bloqueo) e YPF (vino vacía; queda la del 9/12, que es el menú institucional sin promos).
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, yaguar, ypf, axion, shell). Se trabajaron las 7:
+- **Comafi** (lectura de casa del 20/12, solo supermercados; combustible, salud, promos del mes y MODO siguen en Cloudflare): las mismas 28 tarjetas que el 19/12, solo reordenadas. Sumé la fuente del 20/12 y actualicé `verificado` a 7 promos: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Rappi Único 30%. Puppis no salió hoy tampoco; Comafi rota el listado, así que no la retiré.
+- **Frávega** (lectura de casa del 20/12): los legales son idénticos a los del 13/12 (solo cambió el menú: "Especial GTA VI", "Cuponera", cupón COLCHONES100K). Sumé la fuente y actualicé `verificado` a 5: MODO hasta 12 cuotas, Galicia 12 (Visa/Amex) y 18 (Mastercard), BBVA 12, Macro 12 solo MODO, todas al 31/12. No se cargan: BNA 12/18 cuotas (el legal no dice vigencia) y Santander 12 cuotas (el legal dice **diciembre de 2025**, es texto viejo). El legal viene cortado a mitad del de Macro, así que la ausencia de Patagonia, San Juan, Santa Fe, Santa Cruz, Entre Ríos y Corrientes no prueba nada: no toqué esas promos.
+- **Dr. Ahorro**: sigue con el error 526 de certificado (problema de ellos). Nada cargable.
+- **Yaguar**: bloqueada (ver arriba). Nada cargable.
+- **YPF**: vacía (ver arriba). Nada cargable.
+- **Axion** (21/12): la sección de promociones solo tiene "Promoción combustible Super" (bases cortadas, organiza Pan American, sin banco ni día), Desafío Redondo, pelotas, Coca-Cola, Lollapalooza. Ninguna promo bancaria. Nada cargable.
+- **Shell** (21/12): Shell Box Club (10% V-Power, tiendas, lubricantes; Starbucks, Lacoste, Arredo, Samsonite) sin banco, día ni tope. Nada cargable.
+
+### MODO
+Sin slugs nuevos respecto de ayer (solo cambió el contador de Navidad). Nada que cargar.
+
+### Para Lucía
+- `validar.js` sigue listando 734 promos con más de 10 días sin verificar (por mi cuenta, unas 193 de ellas siguen vigentes y visibles en la app). No las bajé a `confianza: "baja"` en masa porque las corridas anteriores tampoco lo hicieron; si querés que se aplique la regla al pie de la letra, avisá.
+
+
 ## 2026-12-20 — 1 alta: Credicoop 30% en Coto sábado y domingo (hoy es el último día); Macro renovó 259 y dio de baja 1
 
 **1175 promos (ayer 1174).** Mías: 1 alta, ninguna baja, ninguna revivida. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
