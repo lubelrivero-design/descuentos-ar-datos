@@ -1,5 +1,32 @@
 # Cambios
 
+## 2026-12-22 — Sin altas ni bajas: 7 promos de Comafi reconfirmadas con la lectura de hoy; Macro no se pudo leer y no renovó nada
+
+**1176 promos (igual que ayer).** Ninguna alta, ninguna baja, ninguna revivida, 7 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`, después de la lectura de hoy): `Macro: 257 promos en porcentaje armadas de 7111 filas (2262 de MODO quedan afuera por no tener provincia conocida, 4419 ya vencidas) · 0 altas · 0 renovadas · 0 revividas · 0 bajas · 0 ya estaban cargadas a mano · LECTURA VIEJA: no se renovó ni se dio de baja nada`. **Macro hoy vino vacía** (queda la lectura del 21/12): sus promos quedan como estaban.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 21/12 y el cron de hoy no había corrido. **Disparé el workflow completo a mano**; llegó a las 07:43 ("Texto de las fuentes al 2026-12-22 07:43"), 33 fuentes con fecha de hoy.
+- **No se pudieron leer hoy** (no borré nada): Macro (vacía), Frávega (bloqueo "The request could not be satisfied"; queda la lectura de casa del 20/12), La Anónima (vacía; queda la del 11/12).
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, farmacity, la-anonima, maxiconsumo, shell). Se trabajaron las 7:
+- **Comafi**: hoy la sección supermercados **sí cargó desde GitHub** (combustible, salud, promos del mes y MODO siguen en Cloudflare). Las mismas 28 tarjetas que el 20 y 21/12. Sumé la fuente del 22/12 y actualicé `verificado` a 7: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Rappi Único 30%. Puppis sigue sin aparecer; Comafi rota, no la retiré. Las tarjetas de 20% MODO en Jumbo/Disco/Vea, Diarco, Cooperativa Obrera, Cordiez, Alvear, Aiello, etc. vienen "sin detalle" (sin tope, vigencia ni zona): no se cargan.
+- **Frávega**: bloqueada hoy; la lectura de casa del 20/12 ya se trabajó ayer. Sin cambios.
+- **Dr. Ahorro**: home de la tienda (productos), sin promos bancarias. Nada cargable.
+- **Farmacity**: la URL `/promociones-bancarias` devuelve "No encontramos resultados para promociones-bancarias": **la página ya no existe**, hay que buscarle URL nueva a la receta en `tools/recolectar.js`. Nada cargable.
+- **La Anónima**: vacía hoy (ver arriba). Nada cargable.
+- **Maxiconsumo** (sucursal Moreno): solo menú y legal ("Promociones bancarias con tarjetas de crédito no válidas pagando desde la web"). Nada cargable.
+- **Shell**: Shell Box Club (10% V-Power, tiendas, lubricantes; Starbucks, Lacoste, Arredo, Samsonite) sin banco, día ni tope. Nada cargable.
+
+### MODO
+Sin slugs nuevos respecto de ayer (solo cambió el contador de Navidad). Nada que cargar.
+
+### Para Lucía
+- `validar.js` lista 738 promos con más de 10 días sin verificar; entre ellas siguen visibles algunas de Comafi en Farmacity/Simplicity (verificadas por última vez el 18/10, porque la sección salud de Comafi está en Cloudflare). No las bajé en masa, igual que las corridas anteriores.
+- Farmacity: hace falta una URL nueva para la receta (ver arriba).
+
+
 ## 2026-12-21 — Sin altas ni bajas propias: 7 promos de Comafi y 5 de Frávega reconfirmadas con la lectura de casa del 20/12; Macro sumó 1 y dio de baja 8
 
 **1176 promos (ayer 1175; la diferencia es el neto de Macro).** Mías: ninguna alta, ninguna baja, ninguna revivida, 12 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. La alta de Macro (`macro-api-neuquen-autoservicio-victor-mie-25`) llegó sin `confianza` y `--arreglar` se la puso (alta, nivel 1).
