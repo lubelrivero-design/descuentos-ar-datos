@@ -1,5 +1,34 @@
 # Cambios
 
+## 2026-12-24 — 1 alta (Carrefour 10% con MODO los miércoles 23 y 30/12), 8 promos de Comafi reconfirmadas; Macro sumó 7 revividas y 12 bajas
+
+**1179 promos (ayer 1178).** Mías: 1 alta, ninguna baja, ninguna revivida, 8 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`, con la lectura de hoy): `Macro: 202 promos en porcentaje armadas de 7179 filas (1478 de MODO quedan afuera por no tener provincia conocida, 5391 ya vencidas) · 0 altas · 195 renovadas · 7 revividas · 12 bajas · 0 ya estaban cargadas a mano`. (Antes de que llegara la lectura nueva lo había corrido una vez con el texto del 23/12: renovó 207 sin altas ni bajas; la corrida que vale es la de arriba.)
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 23/12 y el cron de hoy no había corrido. **Disparé el workflow completo a mano**; llegó a las 07:44 ("Texto de las fuentes al 2026-12-24 07:44"), 36 fuentes con fecha de hoy.
+- **No se pudieron leer hoy** (no borré nada): BPN, Frávega (queda la lectura de casa del 20/12), ICBC, La Anónima (queda la del 11/12), Personal Pay, Supervielle, Yaguar e YPF. Santander, como siempre, `ERROR:` (timeout; bloqueo conocido desde agosto): no toqué sus promos.
+- **MODO hoy vino entero** (44 de 44 bases), a diferencia de ayer.
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, axion, farmacity, la-anonima, shell). Se trabajaron las 7:
+- **Comafi** (supermercados desde GitHub; combustible, salud, promos del mes y MODO siguen en Cloudflare): las mismas tarjetas que ayer menos Coquitos, más una nueva: **"Coto | 30% | MODO | Del 23 al 24 de Diciembre"**, sin detalle (sin tope ni bases) y no figura en las bases de MODO: no se carga. Sumé la fuente del 24/12 y actualicé `verificado` a 8: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Puppis martes a jueves 20% y Rappi Único 30%.
+- **Frávega**: bloqueada hoy; la lectura de casa del 20/12 ya se trabajó el 21/12. Sin cambios.
+- **Dr. Ahorro**: home de la tienda (productos), sin promos bancarias. Nada cargable.
+- **Axion**: idéntica a ayer (Super, Desafío Redondo, pelotas, etc.), ninguna promo bancaria. Nada cargable.
+- **Farmacity**: sigue "No encontramos resultados para promociones-bancarias"; la receta necesita URL nueva. Nada cargable.
+- **La Anónima**: no se pudo leer hoy (queda la del 11/12, ya trabajada). Nada cargable.
+- **Shell**: idéntica a ayer (Shell Box Club, 10% V-Power/tiendas/lubricantes sin banco, día ni tope). Nada cargable.
+
+### Fuera de la agenda: Carrefour con MODO (alta)
+- **`modo-carrefour-miercoles-10-dic`**: 10% con MODO los miércoles 23 y 30/12 en Carrefour Hiper, Market y Express (no Maxi ni online), compra mínima $20.000, tope $10.000 por banco por mes, acumulable. Slug nuevo de MODO (`carrefour-dic26`). El % y el tope salen de Carrefour (nivel 2): en las bases de MODO el campo del tope viene cortado ("hasta $10") y el legal se corta antes del porcentaje; días, vigencia, mínimo y bancos sí están completos en MODO (nivel 1). Hoy queda solo el miércoles 30.
+- El resto de los slugs de MODO sin cargar son los mismos de días anteriores.
+
+### Para Lucía
+- `validar.js` lista 740 promos con más de 10 días sin verificar. No las bajé en masa, igual que las corridas anteriores.
+- Recetas a revisar: Farmacity (URL nueva) y el detalle de MODO se corta (tope/legal truncados en `carrefour-dic26`).
+
+
 ## 2026-12-23 — Sin altas ni bajas propias: 8 promos de Comafi reconfirmadas (vuelve Puppis); Macro se leyó y movió 2 altas, 16 revividas y 21 bajas
 
 **1178 promos (ayer 1176; la diferencia es el neto de Macro).** Mías: ninguna alta, ninguna baja, ninguna revivida, 8 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
