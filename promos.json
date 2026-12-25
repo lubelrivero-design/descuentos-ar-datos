@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "promos": [
     {
       "id": "mp-coto-viernes",
@@ -15355,7 +15355,7 @@
       "vigencia_desde": "2026-02-03",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.modo.com.ar/promos/20-comafi-changomas-feb26",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "confianza": "alta",
       "fuentes": [
         {
@@ -15686,6 +15686,12 @@
           "nivel": 3,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Changomas 20% MODO los martes."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): ChangoMás 20% con MODO los martes."
         }
       ]
     },
@@ -32980,7 +32986,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "id": "comafi-coto-martes-30",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -33325,6 +33331,12 @@
           "nivel": 1,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Coto 35% los martes."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): Coto 35% los martes."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -33335,7 +33347,7 @@
       "tope_periodo": "semanal",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "id": "comafi-makro-miercoles-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -33656,6 +33668,12 @@
           "nivel": 1,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Makro 20% MODO los miércoles."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): Makro 20% con MODO los miércoles."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -34157,7 +34175,7 @@
       "tope_periodo": "mensual",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "id": "comafi-petshops-mar-jue-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -34478,6 +34496,12 @@
           "nivel": 1,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Delivery Pet Food, Natural Life, Leocan y Zoocopet 20% y cuotas MODO de martes a jueves."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): Delivery Pet Food, Natural Life, Leocan y Zoocopet 20% y cuotas con MODO de martes a jueves."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -38902,7 +38926,7 @@
       "tope_publicado": false,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -39145,6 +39169,12 @@
           "nivel": 1,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Rappi 30% segmento Único/Black, lunes a viernes y domingos."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): Rappi 30% segmento Único/Black, de domingo a viernes (no sábado)."
         }
       ],
       "id": "comafi-rappi-unico-30",
@@ -39378,7 +39408,7 @@
       "tope_publicado": true,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -39675,6 +39705,12 @@
           "nivel": 1,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Makro 3 cuotas todos los días."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): Makro 3 cuotas todos los días."
         }
       ],
       "id": "cuotas-comafi-makro-3",
@@ -42170,7 +42206,7 @@
       "vigencia_desde": "2026-09-15",
       "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "confianza": "alta",
       "fuentes": [
         {
@@ -42388,6 +42424,12 @@
           "nivel": 1,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Puppis 20% y cuotas MODO de martes a jueves."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): Puppis 20% y cuotas con MODO de martes a jueves."
         }
       ]
     },
@@ -58809,7 +58851,7 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-02-28",
       "fuente": "https://www.modo.com.ar/promos/coto-noviembre26",
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-25",
       "fuentes": [
         {
           "url": "https://www.modo.com.ar/promos/coto-noviembre26",
@@ -58936,6 +58978,12 @@
           "nivel": 1,
           "fecha": "2026-12-24",
           "nota": "Comafi supermercados (lectura de GitHub 24/12): Coto 25% MODO los martes."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2026-12-25",
+          "nota": "Comafi supermercados (lectura de GitHub 25/12): Coto 25% con MODO los martes."
         }
       ],
       "confianza": "alta",

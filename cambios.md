@@ -1,5 +1,28 @@
 # Cambios
 
+## 2026-12-25 — Navidad tranquila: sin altas ni bajas, 8 promos de Comafi reconfirmadas
+
+**1179 promos (igual que ayer).** Ninguna alta, ninguna baja, ninguna revivida, 8 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 202 promos en porcentaje armadas de 7179 filas (1464 de MODO quedan afuera por no tener provincia conocida, 5405 ya vencidas) · 0 altas · 202 renovadas · 0 revividas · 0 bajas · 0 ya estaban cargadas a mano`. Ojo: corrió con la lectura de Macro del 24/12 (hoy disparé el workflow solo con las fuentes de la agenda, así que Macro no se releyó).
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 24/12. **Disparé el workflow a mano solo con las 7 fuentes de la agenda**; llegó a las 07:35 ("Texto de las fuentes al 2026-12-25 07:35"). Las otras fuentes quedaron con la lectura del 24/12, que no se usó para nada hoy.
+- **No se pudieron leer hoy** (no borré nada): Frávega (bloqueo de CloudFront; queda la lectura de casa del 20/12) y Yaguar (bloqueo de Cloudflare; queda la del 17/11, que también era un bloqueo).
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, maxiconsumo, vital, yaguar, shell). Se trabajaron las 7:
+- **Comafi** (supermercados desde GitHub; combustible, salud, promos del mes y MODO siguen en Cloudflare): las mismas tarjetas que ayer, menos "Coto 30% MODO del 23 al 24 de diciembre" (que nunca se cargó y ya venció) y con Coquitos de vuelta (sin detalle, no se carga). Sumé la fuente del 25/12 y actualicé `verificado` a 8: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Puppis martes a jueves 20% y Rappi Único 30%.
+- **Frávega**: bloqueada; la lectura del 20/12 ya se trabajó el 21/12. Sin cambios.
+- **Dr. Ahorro**: idéntica a ayer, home de la tienda con productos, sin promos bancarias. Nada cargable.
+- **Maxiconsumo** (sucursal Moreno): solo el menú de categorías y los días de la semana con "LEGALES" plegados; las promos bancarias parecen estar en imágenes y el texto no trae ninguna. Nada cargable. La receta necesitaría abrir los legales o leer otra página.
+- **Vital**: la página de promociones bancarias vino con los botones de día y medio de pago pero sin ninguna tarjeta de promo (se arman al hacer clic). Nada cargable; la receta necesitaría clickear "Ver todos".
+- **Yaguar**: bloqueada por Cloudflare desde GitHub. Nada cargable.
+- **Shell**: idéntica a ayer (Shell Box Club, 10% V-Power/tiendas/lubricantes sin banco, día ni tope). Nada cargable.
+
+### Para Lucía
+- `validar.js` lista 740 promos con más de 10 días sin verificar. No las bajé en masa, igual que las corridas anteriores.
+- Recetas a revisar: Maxiconsumo y Vital (las promos no salen en el texto), Yaguar (Cloudflare), Farmacity (URL nueva) y el detalle de MODO que se corta.
+
 ## 2026-12-24 — 1 alta (Carrefour 10% con MODO los miércoles 23 y 30/12), 8 promos de Comafi reconfirmadas; Macro sumó 7 revividas y 12 bajas
 
 **1179 promos (ayer 1178).** Mías: 1 alta, ninguna baja, ninguna revivida, 8 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
