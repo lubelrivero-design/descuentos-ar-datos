@@ -1,5 +1,29 @@
 # Cambios
 
+## 2026-12-26 — sin altas ni bajas mías, 8 promos de Comafi reconfirmadas; Macro renovó 179, revivió 7 y dio de baja 23
+
+**1179 promos (igual que ayer).** Mías: ninguna alta, ninguna baja, ninguna revivida, 8 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`, con la lectura de hoy): `Macro: 186 promos en porcentaje armadas de 7175 filas (1472 de MODO quedan afuera por no tener provincia conocida, 5412 ya vencidas) · 0 altas · 179 renovadas · 7 revividas · 23 bajas · 0 ya estaban cargadas a mano`.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 25/12. **Disparé el workflow completo a mano**; llegó a las 07:43 ("Texto de las fuentes al 2026-12-26 07:43").
+- **No se pudieron leer hoy** (no borré nada): BPN, Frávega (queda la lectura de casa del 20/12), ICBC, La Anónima, Personal Pay, Supervielle, Yaguar e YPF (queda la del 9/12). Santander y Pampa con `ERROR:` u OJO en la cabecera: no toqué sus promos.
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, ypf, axion, farmacity, shell). Se trabajaron las 7:
+- **Comafi** (supermercados desde GitHub; combustible, salud, promos del mes y MODO siguen en Cloudflare): mismas tarjetas que ayer, sin detalle. Sumé la fuente del 26/12 y actualicé `verificado` a 8: ChangoMás martes 20%, Coto martes 35%, Coto martes 25% MODO, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Puppis martes a jueves 20% y Rappi Único 30%.
+- **Frávega**: bloqueada (CloudFront); la lectura del 20/12 ya se trabajó. Sin cambios.
+- **YPF**: vino vacía hoy; queda la lectura del 9/12, menú institucional sin promos. Nada cargable.
+- **Dr. Ahorro**: home de la tienda con productos, sin promos bancarias. Nada cargable.
+- **Axion**: listado de promos propias (Descuento Super, Desafío Redondo, pelotas, Coca-Cola, Lollapalooza); las bases de "Descuento Super" vienen cortadas, sin banco, día, % ni tope. Nada cargable.
+- **Farmacity**: la URL `/promociones-bancarias` da "No encontramos resultados" (página de búsqueda). Nada cargable; hay que actualizarle la URL a la receta.
+- **Shell**: igual que ayer (Shell Box Club, 10% V-Power/tiendas/lubricantes sin banco, día ni tope). Nada cargable.
+
+### Para Lucía
+- `validar.js` lista 757 promos con más de 10 días sin verificar. No las bajé en masa, igual que las corridas anteriores.
+- Recetas a revisar: Farmacity (URL rota), Axion (abrir las bases de "Descuento Super"), YPF (vacía), Maxiconsumo y Vital (las promos no salen en el texto), Yaguar (Cloudflare).
+
+
 ## 2026-12-25 — Navidad tranquila: sin altas ni bajas, 8 promos de Comafi reconfirmadas
 
 **1179 promos (igual que ayer).** Ninguna alta, ninguna baja, ninguna revivida, 8 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
