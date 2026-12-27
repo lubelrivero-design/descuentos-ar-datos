@@ -1,5 +1,28 @@
 # Cambios
 
+## 2026-12-27 — sin altas ni bajas mías; Macro renovó 182, revivió 6 y dio de baja 4
+
+**1179 promos (igual que ayer).** Mías: ninguna alta, ninguna baja, ninguna revivida, ninguna reconfirmada (las fuentes de la agenda vinieron idénticas a ayer). `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`, con la lectura de hoy): `Macro: 188 promos en porcentaje armadas de 7184 filas (1478 de MODO quedan afuera por no tener provincia conocida, 5413 ya vencidas) · 0 altas · 182 renovadas · 6 revividas · 4 bajas · 0 ya estaban cargadas a mano`.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 26/12. **Disparé el workflow completo a mano**; llegó a las 07:44 ("Texto de las fuentes al 2026-12-27 07:44").
+- **No se pudieron leer hoy** (no borré nada): BPN, Cuenta DNI (timeout; queda la del 26/12), ICBC, La Anónima (vacía; queda la del 11/12), Patagonia (vacía; queda la del 26/12), Personal Pay, Supervielle, Yaguar, YPF y Frávega (queda la lectura de casa del 20/12). Santander con `ERROR:` (timeout): no toqué sus promos.
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, la-anonima, maxiconsumo, vital, shell). Se trabajaron las 7:
+- **Comafi**: sigue la lectura de casa del 26/12, ya cargada ayer (supermercados; el resto en Cloudflare). No hay fuente nueva que sumar, así que no toqué `verificado`.
+- **Frávega**: bloqueada (CloudFront); la lectura del 20/12 ya se trabajó. Sin cambios.
+- **Dr. Ahorro**: home de la tienda con productos, sin promos bancarias. Nada cargable.
+- **La Anónima**: vino vacía hoy; la lectura del 11/12 es la tienda online con productos en "% OFF", sin banco ni día. Nada cargable.
+- **Maxiconsumo**: la página de promociones sólo trae los días y 18 botones "LEGALES"; las promos son imágenes y no salen en el texto. Nada cargable.
+- **Vital**: filtros "Por día / Por medio de pago" sin ninguna promo en el texto (también imágenes o carga diferida). Nada cargable.
+- **Shell**: igual que ayer (Shell Box Club, 10% V-Power/tiendas/lubricantes sin banco, día ni tope). Nada cargable.
+
+### Para Lucía
+- `validar.js` lista 760 promos con más de 10 días sin verificar. No las bajé en masa, igual que las corridas anteriores.
+- Recetas a revisar: Maxiconsumo y Vital (las promos vienen en imágenes: habría que sacar el `alt` o abrir los "LEGALES"), La Anónima (vacía), Farmacity (URL rota), Axion, YPF (vacía), Yaguar (Cloudflare).
+
 ## 2026-12-26 — sin altas ni bajas mías, 8 promos de Comafi reconfirmadas; Macro renovó 179, revivió 7 y dio de baja 23
 
 **1179 promos (igual que ayer).** Mías: ninguna alta, ninguna baja, ninguna revivida, 8 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
