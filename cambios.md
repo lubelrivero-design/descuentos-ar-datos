@@ -1,5 +1,32 @@
 # Cambios
 
+## 2026-12-29 — sin altas ni bajas mías, 6 promos de Comafi reconfirmadas; Macro sumó 2, renovó 174, revivió 16 y dio de baja 16
+
+**1181 promos (ayer 1179).** Mías: ninguna alta, ninguna baja, ninguna revivida, 6 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`, con la lectura de hoy): `Macro: 192 promos en porcentaje armadas de 7318 filas (1586 de MODO quedan afuera por no tener provincia conocida, 5417 ya vencidas) · 2 altas · 174 renovadas · 16 revividas · 16 bajas · 0 ya estaban cargadas a mano`.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 28/12. **Disparé el workflow completo a mano**; llegó a las 07:43 ("Texto de las fuentes al 2026-12-29 07:43").
+- **No se pudieron leer hoy** (no borré nada): BPN, Frávega (queda la lectura de casa del 27/12), ICBC, La Anónima (queda la del 11/12), Patagonia (queda la del 26/12), Personal Pay, Supervielle, Yaguar e YPF. Santander con `ERROR:`: no toqué sus promos.
+
+### Agenda (pidió 7: dr-ahorro, fravega, comafi, farmacity, la-anonima, maxiconsumo, shell). Se trabajaron las 7:
+- **Comafi** (supermercados, lectura de GitHub de hoy; el resto sigue en Cloudflare): sumé la fuente del 29/12 y actualicé `verificado` en 6: ChangoMás martes 20%, Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves 20%, Puppis martes a jueves 20% y Rappi Único 30%.
+  - **Ojo, para que lo mire un humano:** hoy entraron 4 tarjetas de **Tienda Nova** (30% MODO todos los días, una de segmento Único/Black, y 3 cuotas) y salieron 4: **Coto martes 35%** (la general; la de Único/Black sigue), **Coto martes 25% MODO**, Pezcalandia y Coquitos. El listado trae **siempre exactamente 31 tarjetas** (todas las lecturas desde el 26/12), así que parece un tope de la página y no una baja: **no retiré nada**. `comafi-coto-martes-30` y `modo-coto-martes-25` quedan como estaban (verificadas el 28/12), sin reconfirmar hoy.
+  - **Tienda Nova no la cargué:** las tarjetas vienen sin detalle (sin vigencia, tope ni provincia), es 30% (pide cruce) y la zona no se puede verificar (aparece entre los Comercios Vecinos de Banco Ciudad, que son de CABA, y en ICBC jueves a domingo).
+- **Frávega**: bloqueada otra vez; la lectura de casa del 27/12 ya se trabajó ayer. Sin cambios.
+- **Dr. Ahorro**: home de la tienda con productos, sin promos bancarias. Nada cargable.
+- **Farmacity**: la URL `/promociones-bancarias` da "No encontramos resultados". Nada cargable.
+- **La Anónima**: no se leyó hoy (queda la del 11/12, tienda online sin banco ni día). Nada cargable.
+- **Maxiconsumo**: idéntica a ayer; las promos son imágenes con botones "LEGALES". Nada cargable.
+- **Shell**: igual que ayer (Shell Box Club, 10% sin banco, día ni tope). Nada cargable.
+
+### Para Lucía
+- `validar.js` lista 761 promos con más de 10 días sin verificar. No las bajé en masa, igual que las corridas anteriores.
+- Comafi: el listado de supermercados parece cortado en 31 tarjetas; si se puede, una lectura desde casa (con detalle) aclararía lo de Coto y Tienda Nova.
+- Recetas a revisar: Farmacity (URL rota), Maxiconsumo y Vital (promos en imágenes), La Anónima (vacía), Yaguar (Cloudflare), YPF (vacía), Axion.
+
+
 ## 2026-12-28 — sin altas ni bajas mías, 13 promos reconfirmadas (8 de Comafi, 5 de Frávega); Macro renovó 184, revivió 6 y dio de baja 4
 
 **1179 promos (igual que ayer).** Mías: ninguna alta, ninguna baja, ninguna revivida, 13 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
