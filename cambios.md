@@ -1,5 +1,50 @@
 # Cambios
 
+## 2027-01-01 — Rollover de enero: 11 estiradas, 18 confirmadas con texto de hoy, 1 alta, 1 revivida, 1 retirada. **Visibles: 94 (ayer 362)**
+
+**1187 promos (ayer 1186).** **Se ven hoy 94** (ayer 362). De esas, Macro 24 (ayer 161). La caída es el cierre de mes: casi todo vencía el 31/12, **141 promos llevaban más de 10 días sin releerse y por regla no se estiraron**. Quedan con su fecha del 31/12, sin `baja_motivo`, y vuelven en cuanto una fuente las confirme. `validar.js --arreglar` salió sin errores: 5 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
+
+- Macro (`node tools/cargar-macro.js`, con la lectura de hoy): `Macro: 28 promos en porcentaje armadas de 7077 filas (1124 de MODO quedan afuera por no tener provincia conocida, 5922 ya vencidas) · 0 altas · 27 renovadas · 1 revividas · 9 bajas · 0 ya estaban cargadas a mano`. Macro todavía no publicó las de enero: casi todo lo que tiene venció el 31/12.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 31/12. **Disparé el workflow completo a mano** y llegó a las 07:41 ("Texto de las fuentes al 2027-01-01 07:41"). 32 fuentes con `leido` de hoy.
+- **No se pudieron leer hoy** (no borré nada): BPN, **Coto** (timeout de 60 s; queda la del 30/12), Frávega (queda la lectura de casa del 27/12), ICBC, La Anónima, Maxiconsumo, Patagonia, Personal Pay, Supervielle, Yaguar e YPF. Santander con `ERROR:`: no toqué sus promos.
+
+### El rollover
+De las visibles que vencían el 31/12 (sin Macro, que va por script): **11 se estiraron al 31/01 con `vigencia_asumida: "2027-01-01"`** (las verificadas en los últimos 10 días: 6 de Comafi y 5 cuotas de Frávega), y **141 no se estiraron**. `comafi-coto-fin-de-anio-30` no se estiró porque era solo para el 30 y 31/12. Después confirmé las 6 de Comafi con el texto de hoy. **Quedan 5 asumidas**: las cuotas de Frávega (BBVA 12, Galicia 12 y 18, Macro 12 y MODO 12). Sus legales de la lectura de casa del 27/12 decían "hasta el 31/12"; desde GitHub Frávega sigue bloqueada, así que hace falta una lectura desde casa.
+
+### Confirmadas con texto de hoy (18; MODO Día cuenta en las dos listas)
+- **Comafi (7)**, listado de supermercados igual al del 31/12: Coto martes 35% (ÚNICO/Black), Makro miércoles 20%, Makro 3 cuotas, pet shops martes a jueves, Puppis martes a jueves, Rappi ÚNICO 30% y ChangoMás martes (esta ya iba hasta el 31/01). El listado no trae fechas.
+- **MODO (4)**, con las bases de hoy: **Jumbo martes y jueves, ChangoMás lunes y Día viernes y sábado estiraron la campaña de noviembre hasta el 31/01/2027**. **Vea viernes** tiene slug nuevo de enero (`supermercados-vea-ene27`, del 1 al 31/01) y **la compra mínima bajó de $100.000 a $60.000**: lo corregí en `requisitos`.
+- **Día (8)**, legales de enero: Credicoop miércoles (hasta el 31/01), Naranja X martes (hasta el 31/01; el legal dice "enero y febrero" pero el texto viene confuso: "ENERO Y FEBRERO DICIEMBRE DE 2027", así que no lo estiré más), Cuenta DNI NFC lunes 20% (hasta el 31/03), Cuenta DNI lunes 10% (hasta el 31/01), 3 cuotas los sábados (hasta el 31/03), Banco del Sol martes 25% (hasta el 31/03), Columbia lunes y viernes (ya iba al 31/03) y MODO viernes y sábado (sumé la fuente).
+
+### Alta (1)
+- **`modo-makro-jueves-20`**: Makro 20% los jueves con MODO, nacional, solo presencial por QR, del 01/11/2026 al 31/01/2027, bancos adheridos como las otras de supermercados de MODO. El campo de tope de las bases viene cortado ("$20"), así que la cargué con **tope no publicado** en vez de inventar el número.
+
+### ⚠️ Revivida (1), para que la mire un humano
+- **`modo-diarco-barrio-vie-dom-20-nov`**: Diarco Barrio y Diarco Pueblo 20% viernes a domingo con MODO, sin tope, compra mínima $35.000. La teníamos vencida el 27/12 porque así decían las bases; **hoy las mismas bases dicen "desde el 07/11/2026 hasta el 31/01/2027"**. La estiré al 31/01.
+
+### Retirada (1), con el motivo
+- **⚠️ `modo-coto-martes-25`** (Coto 25% martes con MODO, sin tope): **estaba cargada hasta el 28/02/2027 por error**. Sus propias bases de MODO (`coto-noviembre26`) decían hasta el 31/12/2026, hoy MODO ya no la publica, y Comafi dejó de listar "Coto 25% MODO martes" desde el 29/12. Queda con `vigencia_hasta` 31/12/2026 y su `baja_motivo`. Era una promo importante. Si Coto o MODO publican la de enero, se vuelve a cargar.
+
+### Agenda (pidió 10: dr-ahorro, fravega, comafi, coto, modo, rappi, axion, farmacity, la-anonima, shell). Se trabajaron las 10:
+- **comafi**: ver arriba (6 asumidas confirmadas). Siguen sin cargarse Tienda Nova, Pingüino, Alvear, Aiello martes, Cereales El Diamante, Cooperativa Obrera, CORDIEZ y Coto 10% MODO martes: vienen sin detalle (sin tope ni zona).
+- **modo**: trabajada entera por ser día 1 (47 bases). Ver arriba. **Quedan sin cargar** (faltó tiempo, o la zona no está clara): Mayorista Nini, Almacor, Josimar, Granja Benedetti, Paco García, El Túnel, Toledo, Petrelli, Cooperativa Obrera Tres Arroyos, WICO, Openfarma, Vacalin, 47 Street, Seven Sport, Showsport, BBVA 3 cuotas en Farmacity/Simplicity/Get The Look los lunes de enero, ICBC 9 cuotas en Frávega online, Galicia 12 cuotas en pinturerías (1T 2027) y varias de cuotas. Van para mañana.
+- **coto**: no se pudo leer (timeout); queda la del 30/12. No toqué sus promos.
+- **rappi**: solo títulos y fechas, sin detalle. La entrada "Comafi <> Rappi" que aparece es del 19 al 31 de enero **de 2026** (el 19 de enero cae lunes en 2026, no en 2027): no confirma nada. Aparecen "Sábados Galicia (hasta el 31/3)" y "Domingos Personal Pay enero y febrero 2027", pero sin % ni tope: no se pueden cargar.
+- **fravega**: bloqueada desde GitHub; la lectura de casa del 27/12 ya se trabajó.
+- **dr-ahorro**, **axion**, **shell**: lo mismo que ayer (tienda propia, promos de combustible sin banco, Shell Box Club). Nada cargable.
+- **farmacity**: la URL `/promociones-bancarias` sigue dando "No encontramos resultados".
+- **la-anonima**: vino vacía otra vez.
+- Fuera de la agenda, por ser día 1, trabajé además **Día**.
+
+### Para Lucía
+- **La app amanece con 94 promos visibles (ayer 362).** Es el rollover: 141 promos que vencían el 31/12 llevaban más de 10 días sin releerse. Las que más pesan: Banco Ciudad (25), Carrefour (16), Más Online (11), ICBC (10), Patagonia (10), Easy (10), Diarco (7), Jumbo (6), San Juan (6). **Carrefour, ChangoMás, Jumbo, Disco, Vea, Easy, Diarco y Ciudad se leyeron bien hoy** y ChangoMás ya tiene legales de enero: son la cola de mañana.
+- Macro tiene solo 24 visibles: todavía no publicó las de enero. El script las va a levantar solo cuando aparezcan.
+- Recetas a revisar: Farmacity (URL rota), La Anónima (vacía), Maxiconsumo y Vital (promos en imágenes), Yaguar (Cloudflare), YPF (vacía), Coto (timeout).
+- Frávega: hace falta una lectura desde la PC de casa para confirmar las 5 cuotas asumidas.
+
+
 ## 2026-12-31 — 1 alta mía (Comafi Coto 30% fin de año, vale hoy), 6 promos de Comafi reconfirmadas; Macro sumó 4, renovó 132, revivió 33 y dio de baja 62
 
 **1186 promos (ayer 1181).** Mías: 1 alta, ninguna baja, ninguna revivida, 6 reconfirmadas. `validar.js --arreglar` salió sin errores; 0 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa (corrigió la confianza de 4 promos nuevas de Macro que venían sin el campo).

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "promos": [
     {
       "id": "mp-coto-viernes",
@@ -481,9 +481,9 @@
       "requisitos": "Pagando desde MODO o desde la app de un banco adherido. La compra tiene que ser de $75.000 o más. El tope de $25.000 por mes corre por banco, así que se puede repetir con otro. Acumulable con las demás promociones.",
       "zona": "Nacional",
       "vigencia_desde": "2026-12-07",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.iprofesional.com/finanzas/461581-que-supermercados-ofrecen-descuentos-de-hasta-35-por-ciento-durante-agosto-de-2026",
-      "verificado": "2026-12-01",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -556,6 +556,12 @@
           "nivel": 1,
           "fecha": "2026-12-01",
           "nota": "bases de MODO leídas el 1/12: 20% lunes, 01/11 al 31/12/2026, presencial, online y NFC. Igual"
+        },
+        {
+          "url": "https://www.modo.com.ar/promos/changomas-noviembre26",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "bases de MODO del 1/1/2027: 20% en ChangoMás los lunes, compras desde $75.000, vigencia extendida: del 01/11/2026 al 31/01/2027."
         }
       ],
       "compra_minima": 75000,
@@ -579,9 +585,9 @@
       "requisitos": "Pagando con MODO. Compra minima de $35.000. Tope $20.000 por banco por mes. Se acumula con otras promos de MODO.",
       "zona": "Nacional",
       "vigencia_desde": "2026-08-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-      "verificado": "2026-12-09",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -660,6 +666,18 @@
           "nivel": 1,
           "fecha": "2026-12-09",
           "nota": "bases de MODO del 9/12: 20% en DIA, viernes, sabado, 2026-11-01 al 2026-12-31. Igual"
+        },
+        {
+          "url": "https://www.modo.com.ar/promos/superdia-noviembre26",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "bases de MODO del 1/1/2027: 20% en Día viernes y sábado, compras desde $35.000, vigencia extendida: del 01/11/2026 al 31/01/2027."
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal: MODO viernes y sábado del 01/01/2027 al 31/01/2027, tope $20.000 por banco por mes, compras desde $35.000. Igual."
         }
       ],
       "compra_minima": 35000
@@ -1028,9 +1046,9 @@
       "requisitos": "25% con Plan Turbo, con credito o debito Naranja X. Plan inicial 20% (tope $3.000) y Plan Epico 30% (tope $12.000). Hay stock limitado de reintegros.",
       "zona": "Nacional",
       "vigencia_desde": "2026-09-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-      "verificado": "2026-12-01",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -1162,6 +1180,12 @@
           "nivel": 2,
           "fecha": "2026-12-01",
           "nota": "Jumbo, Disco, Vea y ChangoMás 1/12, legales: martes de noviembre y diciembre 2026 (hasta agotar 80.000 reintegros): Turbo 25% tope $9.500/semana, Inicial 20% $3.000, Épico 30% $12.000"
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal: Naranja X martes de enero y febrero 2027 (el texto dice \"ENERO Y FEBRERO DICIEMBRE DE 2027\"), Turbo 25% tope $9.500/semana, Inicial 20% $3.000, Épico 30% $12.000. Cargada hasta el 31/01 por lo confuso del texto."
         }
       ]
     },
@@ -6140,7 +6164,7 @@
       "fuente": "https://www.modo.com.ar/promos",
       "zona": "Nacional",
       "vigencia_desde": "2026-12-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "verificado": "2026-12-28",
       "confianza": "alta",
       "fuentes": [
@@ -6233,7 +6257,8 @@
           "fecha": "2026-12-27",
           "nota": "lectura desde la PC de Lucía del 27/12: legal MODO hasta 12 cuotas sin interés, válido del 01/12 al 31/12. Igual que el 20/12"
         }
-      ]
+      ],
+      "vigencia_asumida": "2027-01-01"
     },
     {
       "id": "cuotas-cualquiera-coto-18",
@@ -7236,8 +7261,8 @@
       "tope_monto": null,
       "tope_periodo": null,
       "vigencia_desde": "2026-09-01",
-      "vigencia_hasta": "2026-12-31",
-      "verificado": "2026-12-03",
+      "vigencia_hasta": "2027-01-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
@@ -7323,6 +7348,12 @@
           "nivel": 1,
           "fecha": "2026-12-03",
           "nota": "legal 3/12 (dia-1076): lunes 1/10 al 31/12/2026, 10% sin tope con dinero en cuenta y Clave DNI en Día"
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal Banco Provincia: lunes de enero 2027, Pago Clave DNI 10% sin tope; jubilados que cobraron en diciembre en Provincia +5% con tope $5.000 por semana. Igual."
         }
       ]
     },
@@ -7343,9 +7374,9 @@
       "requisitos": "Pagando con Cuenta DNI por NFC (acercando el celular) con tarjeta Visa crédito habilitada en la app, solo desde celulares Android. Sin tope. En todos los locales Día, compra presencial. Solo consumo familiar. No se suma con otras promos. El reintegro llega como bonificación en el resumen de la tarjeta.",
       "zona": "Provincia de Buenos Aires",
       "vigencia_desde": "2026-09-07",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.bancoprovincia.com.ar/cuentadni/contenidos/cdniBeneficios/",
-      "verificado": "2026-12-03",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -7401,6 +7432,12 @@
           "nivel": 1,
           "fecha": "2026-12-03",
           "nota": "legal 3/12 (dia-1076): lunes 1/10 al 31/12/2026, 20% sin tope por NFC con Visa crédito (Android) en Día"
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal Banco Provincia: lunes del 1/1 al 31/3/2027, 20% sin tope con Cuenta DNI NFC y Visa crédito, Android. Igual."
         }
       ]
     },
@@ -12500,9 +12537,9 @@
       "requisitos": "Escaneando el QR de MODO y pagando desde la app Banca Credicoop o MODO, con tarjeta Cabal Credicoop. En un pago. Tope $15.000 por miercoles (una compra de $60.000 ya llega al tope).",
       "zona": "Nacional",
       "vigencia_desde": "2026-08-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-      "verificado": "2026-12-03",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -12552,6 +12589,12 @@
           "nivel": 2,
           "fecha": "2026-12-03",
           "nota": "legal 3/12: miércoles de oct, nov y dic 2026, QR MODO con Cabal Credicoop, compra de $60.000 reintegra $15.000 (tope por miércoles)"
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal: Credicoop con MODO, vigente los miércoles de diciembre 2026 y enero 2027, tope $15.000 por miércoles. Igual."
         }
       ]
     },
@@ -15361,7 +15404,7 @@
       "vigencia_desde": "2026-02-03",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.modo.com.ar/promos/20-comafi-changomas-feb26",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -15728,6 +15771,12 @@
           "nivel": 1,
           "fecha": "2026-12-31",
           "nota": "Comafi supermercados (lectura de GitHub 31/12, sin detalle): ChangoMás 20% MODO los martes. Igual que el 30/12."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "Comafi supermercados (lectura de GitHub del 1/1/2027): ChangoMás 20% con MODO los martes. Igual que el 31/12."
         }
       ]
     },
@@ -16287,7 +16336,7 @@
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "confianza": "alta",
       "zona": "Nacional",
-      "verificado": "2026-12-03",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
@@ -16335,6 +16384,12 @@
           "nivel": 2,
           "fecha": "2026-12-03",
           "nota": "legal 3/12: lunes y viernes 01/10/2026 al 31/03/2027, crédito Visa/Mastercard Columbia, 20% tope $10.000 por transacción"
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal: lunes y viernes del 01/10/2026 al 31/03/2027, 20% con crédito Visa y Mastercard de Banco Columbia, tope $10.000 por transacción. Igual."
         }
       ]
     },
@@ -16357,8 +16412,8 @@
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "confianza": "alta",
       "zona": "Nacional",
-      "vigencia_hasta": "2026-12-31",
-      "verificado": "2026-12-01",
+      "vigencia_hasta": "2027-03-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
@@ -16406,6 +16461,12 @@
           "nivel": 2,
           "fecha": "2026-12-01",
           "nota": "Día 1/12, legal: Banco del Sol débito Visa, todos los martes del 01/10 al 31/12/2026, en sucursales Día y diaonline"
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal: martes del 01/01/2027 al 31/03/2027, 25% con débito Visa o QR de la app de Banco del Sol, tope $10.000 por mes. Igual."
         }
       ]
     },
@@ -16537,10 +16598,10 @@
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "confianza": "alta",
       "zona": "Nacional",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-03-31",
       "tope_monto": null,
       "tope_periodo": null,
-      "verificado": "2026-12-01",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
@@ -16594,6 +16655,12 @@
           "nivel": 2,
           "fecha": "2026-12-01",
           "nota": "Día 1/12, legal: todos los sábados del 01/01 al 31/12/2026, 3 cuotas con Visa, Mastercard, Amex y Cabal, tarjeta física, excluye Mastercard Cencosud"
+        },
+        {
+          "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+          "nivel": 2,
+          "fecha": "2027-01-01",
+          "nota": "Día 1/1/2027, legal: sábados del 01/01/2027 al 31/03/2027, 3 cuotas sin interés con Visa, Mastercard, Amex y Cabal, tarjeta física, excluye Mastercard Cencosud. Igual."
         }
       ]
     },
@@ -24697,7 +24764,7 @@
       "requisitos": "20% de reintegro en compras iguales o superiores a $100.000, pagando con la billetera MODO con tarjeta de débito o de crédito adherida en 1 cuota. No vale en compras hechas en la localidad de Pilar.",
       "zona": "Nacional",
       "vigencia_desde": "2026-06-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "confianza": "alta",
       "fuente": "https://www.jumbo.com.ar/descuentos-del-dia",
       "fuentes": [
@@ -24759,9 +24826,15 @@
           "nivel": 1,
           "fecha": "2026-12-01",
           "nota": "bases de MODO leídas el 1/12: 20% martes y jueves, 01/11 al 31/12/2026, presencial y online. Igual"
+        },
+        {
+          "url": "https://www.modo.com.ar/promos/jumbo-noviembre26",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "bases de MODO del 1/1/2027: 20% en Jumbo martes y jueves, compras desde $100.000, vigencia extendida: del 01/11/2026 al 31/01/2027."
         }
       ],
-      "verificado": "2026-12-01"
+      "verificado": "2027-01-01"
     },
     {
       "id": "modo-disco-viernes-sabado-20",
@@ -24894,11 +24967,11 @@
       "tope_monto": 25000,
       "tope_periodo": "mensual",
       "tope_publicado": true,
-      "requisitos": "20% de reintegro en compras iguales o superiores a $100.000, pagando con la billetera MODO con tarjeta de débito o de crédito adherida en 1 cuota. Tope $25.000 por banco, por usuario y por mes. No vale en compras hechas en la localidad de Pilar.",
+      "requisitos": "20% de reintegro en compras iguales o superiores a $60.000, pagando con la billetera MODO con tarjeta de débito o de crédito adherida en 1 cuota. Tope $25.000 por banco, por usuario y por mes. No vale en compras hechas en la localidad de Pilar.",
       "zona": "Nacional",
       "vigencia_desde": "2026-11-01",
-      "vigencia_hasta": "2026-12-31",
-      "fuente": "https://www.vea.com.ar/descuentos-del-dia?type=por-dia&day=1",
+      "vigencia_hasta": "2027-01-31",
+      "fuente": "https://www.modo.com.ar/promos/supermercados-vea-ene27",
       "fuentes": [
         {
           "url": "https://www.vea.com.ar/descuentos-del-dia",
@@ -24934,9 +25007,15 @@
           "nivel": 1,
           "fecha": "2026-12-09",
           "nota": "bases de MODO del 9/12: 20% en Vea, viernes, 2026-11-01 al 2026-12-31. Igual"
+        },
+        {
+          "url": "https://www.modo.com.ar/promos/supermercados-vea-ene27",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "bases de MODO de enero (slug nuevo, leídas el 1/1/2027): Vea viernes, del 01/01/2027 al 31/01/2027, compras desde $60.000 (en diciembre era $100.000); el campo de tope viene cortado (\"$25\"), coincide con el $25.000 de diciembre."
         }
       ],
-      "verificado": "2026-12-09",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "bancos": [
         "bna_mas",
@@ -33022,7 +33101,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-28",
+      "verificado": "2027-01-01",
       "id": "comafi-coto-martes-30",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -33036,7 +33115,7 @@
       "tope_publicado": true,
       "requisitos": "Pagando con MODO desde la app de Comafi con crédito Visa o Mastercard o Visa débito del banco (no Credial, Business ni corporativas). Solo en sucursales, en un pago, productos sin oferta. Sin tope. Es el 25% de MODO más 10% adicional de Comafi.",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuentes": [
         {
           "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
@@ -33385,6 +33464,12 @@
           "nivel": 1,
           "fecha": "2026-12-28",
           "nota": "Comafi supermercados (lectura de GitHub 28/12): Coto 35% los martes. Igual que el 26/12 y que la lectura de casa del 27/12."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "Comafi supermercados (lectura de GitHub del 1/1/2027): Coto 35% martes (segmento ÚNICO/Black). Igual que el 31/12; el listado no trae vigencia."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -33395,7 +33480,7 @@
       "tope_periodo": "semanal",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "id": "comafi-makro-miercoles-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -33409,7 +33494,7 @@
       "tope_publicado": true,
       "requisitos": "Pagando a través de MODO con crédito Visa o Mastercard o Visa Débito de Banco Comafi (no Credial ni corporativas). Tope $15.000 por semana.",
       "vigencia_desde": "2026-09-02",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuentes": [
         {
           "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
@@ -33752,6 +33837,12 @@
           "nivel": 1,
           "fecha": "2026-12-31",
           "nota": "Comafi supermercados (lectura de GitHub 31/12, sin detalle): Makro 20% MODO los miércoles. Igual que el 30/12."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "Comafi supermercados (lectura de GitHub del 1/1/2027): Makro 20% con MODO los miércoles. Igual que el 31/12; el listado no trae vigencia."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -34253,7 +34344,7 @@
       "tope_periodo": "mensual",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "id": "comafi-petshops-mar-jue-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -34273,7 +34364,7 @@
       "tope_publicado": true,
       "requisitos": "Pagando a través de MODO con crédito Visa o Mastercard o Visa Débito de Banco Comafi (no Credial ni corporativas). Tope $20.000 por mes. Hasta 3 cuotas sin interés con crédito.",
       "vigencia_desde": "2026-09-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuentes": [
         {
           "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
@@ -34610,6 +34701,12 @@
           "nivel": 1,
           "fecha": "2026-12-31",
           "nota": "Comafi supermercados (lectura de GitHub 31/12, sin detalle): Delivery Pet Food, Natural Life, Zoocopet y Leocan 20% y cuotas MODO de martes a jueves. Igual que el 30/12."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "Comafi supermercados (lectura de GitHub del 1/1/2027): Delivery Pet Food, Natural Life, Zoocopet y Leocan 20% con MODO de martes a jueves. Igual que el 31/12; el listado no trae vigencia."
         }
       ],
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
@@ -34744,7 +34841,7 @@
       "cuotas": 12,
       "requisitos": "Con tarjeta de crédito BBVA pagando a través de MODO, en productos seleccionados, en locales adheridos y en fravega.com.",
       "vigencia_desde": "2026-12-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuentes": [
         {
           "url": "https://www.fravega.com/e/promociones/",
@@ -34825,7 +34922,8 @@
           "nota": "lectura desde la PC de Lucía del 27/12: BBVA hasta 12 cuotas, del 01/12/2026 al 31/12/2026, tarjetas de crédito BBVA y vía MODO. Igual que el 20/12"
         }
       ],
-      "fuente": "https://www.fravega.com/e/promociones/"
+      "fuente": "https://www.fravega.com/e/promociones/",
+      "vigencia_asumida": "2027-01-01"
     },
     {
       "descuento_pct": 0,
@@ -34853,7 +34951,7 @@
       "cuotas": 12,
       "requisitos": "Con tarjeta de crédito Visa o American Express Galicia, en productos seleccionados. Vale por MODO, Google Pay y Apple Pay; no con otras billeteras ni con débito. Con Mastercard Galicia son hasta 18 cuotas.",
       "vigencia_desde": "2026-12-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuentes": [
         {
           "url": "https://www.fravega.com/e/promociones/",
@@ -34934,7 +35032,8 @@
           "nota": "lectura desde la PC de Lucía del 27/12: Galicia hasta 12 cuotas con Visa y Amex, del 01/12/2026 al 31/12/2026, productos seleccionados. Igual que el 20/12"
         }
       ],
-      "fuente": "https://www.fravega.com/e/promociones/"
+      "fuente": "https://www.fravega.com/e/promociones/",
+      "vigencia_asumida": "2027-01-01"
     },
     {
       "descuento_pct": 0,
@@ -34962,7 +35061,7 @@
       "cuotas": 12,
       "requisitos": "Con tarjeta de crédito Visa, Mastercard o American Express Macro pagando con MODO, en productos seleccionados, en locales y en fravega.com.",
       "vigencia_desde": "2026-12-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuentes": [
         {
           "url": "https://www.fravega.com/e/promociones/",
@@ -35043,7 +35142,8 @@
           "nota": "lectura desde la PC de Lucía del 27/12: Macro hasta 12 cuotas solo con MODO, del 01/12/2026 al 31/12/2026. Igual que el 20/12"
         }
       ],
-      "fuente": "https://www.fravega.com/e/promociones/"
+      "fuente": "https://www.fravega.com/e/promociones/",
+      "vigencia_asumida": "2027-01-01"
     },
     {
       "descuento_pct": 0,
@@ -39052,7 +39152,7 @@
       "tope_publicado": false,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -39331,6 +39431,12 @@
           "nivel": 1,
           "fecha": "2026-12-31",
           "nota": "Comafi supermercados (lectura de GitHub 31/12, sin detalle): Rappi 30% solo segmento Único/Black, lunes a viernes y domingos. Igual que el 30/12."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "Comafi supermercados (lectura de GitHub del 1/1/2027): Rappi 30% (segmento ÚNICO/Black) de domingo a viernes. Igual que el 31/12; el listado no trae vigencia."
         }
       ],
       "id": "comafi-rappi-unico-30",
@@ -39349,7 +39455,7 @@
       "descuento_pct": 30,
       "requisitos": "Solo para tarjetas Visa Signature y Mastercard Black de cuenta Único de Banco Comafi. De domingo a viernes. Tiene tope, consultá el monto en el legal del banco.",
       "vigencia_desde": "2026-11-18",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
     },
     {
@@ -39564,7 +39670,7 @@
       "tope_publicado": true,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -39897,6 +40003,12 @@
           "nivel": 1,
           "fecha": "2026-12-31",
           "nota": "Comafi supermercados (lectura de GitHub 31/12, sin detalle): Makro 3 cuotas todos los días. Igual que el 30/12."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "Comafi supermercados (lectura de GitHub del 1/1/2027): Makro 3 cuotas todos los días. Igual que el 31/12; el listado no trae vigencia."
         }
       ],
       "id": "cuotas-comafi-makro-3",
@@ -39917,7 +40029,7 @@
       "cuotas": 3,
       "requisitos": "3 cuotas sin interés con crédito Visa o Mastercard de Banco Comafi (no Credial ni corporativas). Los miércoles conviene el 20% por MODO.",
       "vigencia_desde": "2026-09-01",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236"
     },
     {
@@ -42390,9 +42502,9 @@
       "requisitos": "Pagando a través de MODO con crédito Visa o Mastercard o Visa Débito de Banco Comafi (no Credial ni corporativas). Tope $20.000 por mes. Hasta 3 cuotas sin interés con crédito. No vale pagando con Mercado Pago.",
       "zona": "Nacional",
       "vigencia_desde": "2026-09-15",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -42646,6 +42758,12 @@
           "nivel": 1,
           "fecha": "2026-12-31",
           "nota": "Comafi supermercados (lectura de GitHub 31/12, sin detalle): Puppis 20% y cuotas MODO de martes a jueves. Igual que el 30/12."
+        },
+        {
+          "url": "https://www.promocionescomafi.com/beneficios.aspx?trade=1236",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "Comafi supermercados (lectura de GitHub del 1/1/2027): Puppis 20% con MODO de martes a jueves. Igual que el 31/12; el listado no trae vigencia."
         }
       ]
     },
@@ -44723,21 +44841,21 @@
         "lunes"
       ],
       "descuento_pct": 30,
-      "tope_monto": 7000,
-      "tope_periodo": "sin_aclarar",
-      "tope_publicado": true,
-      "requisitos": "Con tarjeta de débito Macro. Solo para jubilados que cobran en Macro. Tope de reintegro: $7.000 (el banco no aclara si es por mes o por compra).",
+      "tope_monto": null,
+      "tope_periodo": null,
+      "tope_publicado": false,
+      "requisitos": "Con tarjeta de débito Macro. Solo para jubilados que cobran en Macro. El banco no publica el tope de reintegro.",
       "zona": "Nacional",
-      "vigencia_desde": "2026-10-01",
+      "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-0, Gastronomia): 30% de reintegro General / 30% de reintegro General"
+          "fecha": "2027-01-01",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-0, Gastronomia): 30% de reintegro General"
         }
       ],
       "origen": "macro-api",
@@ -44761,7 +44879,7 @@
       "requisitos": "Con tarjeta de débito Macro. Solo para jubilados que cobran en Macro. Tope de reintegro: $7.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Nacional",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -44773,7 +44891,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-nacional-farmacia-jubilados-jue-30",
@@ -44793,7 +44912,7 @@
       "requisitos": "Con tarjeta de débito Macro. Solo para jubilados que cobran en Macro. Tope de reintegro: $7.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Nacional",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -44805,7 +44924,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-salta-cabana-juramento-todos-10",
@@ -45022,12 +45142,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-A, Librerias): 10% y 3 cuotas sin interés General"
         }
       ],
@@ -45099,12 +45219,12 @@
       "vigencia_desde": "2026-11-26",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Entretenimiento): 20% de reintegro Selecta"
         }
       ],
@@ -45243,16 +45363,16 @@
       "tope_publicado": false,
       "requisitos": "Con tarjeta de crédito Macro. Con Macro Selecta, 30%. El banco no publica el tope de reintegro.",
       "zona": "Provincia de Buenos Aires",
-      "vigencia_desde": "2026-10-19",
+      "vigencia_desde": "2027-01-06",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Gastronomia): 20% de reintegro Platinum / 30% de reintegro Selecta / 30% de reintegro Selecta"
+          "fecha": "2027-01-01",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Gastronomia): 20% de reintegro Platinum / 30% de reintegro Selecta"
         }
       ],
       "origen": "macro-api",
@@ -45545,20 +45665,19 @@
       "requisitos": "Con tarjeta de crédito Macro. Además, 12 cuotas sin interés. El banco no publica el tope de reintegro.",
       "zona": "Provincia de Buenos Aires",
       "vigencia_desde": "2026-11-05",
-      "vigencia_hasta": "2026-12-30",
+      "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-30",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-30",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Hogar y Deco): 10% y 12 cuotas sin interés General"
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta",
-      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2026-12-31)."
+      "confianza": "alta"
     },
     {
       "id": "macro-api-provincia-de-buenos-aires-open-sports-jue-vie-20",
@@ -45580,7 +45699,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Además, 12 cuotas sin interés. Tope de reintegro: $30.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Provincia de Buenos Aires",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -45592,7 +45711,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-provincia-de-buenos-aires-estacion-del-libro-todos-10",
@@ -45621,12 +45741,12 @@
       "vigencia_desde": "2026-11-03",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Librerias): 10% y 3 cuotas sin interés General"
         }
       ],
@@ -45958,12 +46078,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro y 6 cuotas General"
         }
       ],
@@ -46035,12 +46155,12 @@
       "vigencia_desde": "2026-06-24",
       "vigencia_hasta": "2027-05-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 20% de reintegro Selecta"
         }
       ],
@@ -46283,21 +46403,21 @@
         "martes"
       ],
       "descuento_pct": 35,
-      "tope_monto": 10000,
-      "tope_periodo": "sin_aclarar",
-      "tope_publicado": true,
-      "requisitos": "Con tarjeta de débito Macro. Tope de reintegro: $10.000 (el banco no aclara si es por mes o por compra).",
+      "tope_monto": null,
+      "tope_periodo": null,
+      "tope_publicado": false,
+      "requisitos": "Con tarjeta de débito Macro. El banco no publica el tope de reintegro.",
       "zona": "Provincia de Buenos Aires",
-      "vigencia_desde": "2026-08-04",
+      "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-06-30",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 35% de reintegro General / 35% de reintegro General"
+          "fecha": "2027-01-01",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 35% de reintegro General"
         }
       ],
       "origen": "macro-api",
@@ -46681,12 +46801,12 @@
       "vigencia_desde": "2026-11-20",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Turismo): 10% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -46903,12 +47023,12 @@
       "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-C, Otros Beneficios): 30% de reintegro General"
         }
       ],
@@ -47905,12 +48025,12 @@
       "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-03-15",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-J, Otros Beneficios): 20% de reintegro General / 20% y hasta 6 cuotas sin interés General"
         }
       ],
@@ -49562,12 +49682,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Gastronomia): 20% de reintegro General"
         }
       ],
@@ -50052,12 +50172,12 @@
       "vigencia_desde": "2026-10-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Indumentaria): 10% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -50476,12 +50596,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-M, Turismo): 10%  y hasta 6 cuotas sin interés Selecta"
         }
       ],
@@ -52873,12 +52993,12 @@
       "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Turismo): 10% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -54622,21 +54742,21 @@
         "lunes"
       ],
       "descuento_pct": 15,
-      "tope_monto": 10000,
-      "tope_periodo": "sin_aclarar",
-      "tope_publicado": true,
-      "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $10.000 (el banco no aclara si es por mes o por compra).",
+      "tope_monto": null,
+      "tope_periodo": null,
+      "tope_publicado": false,
+      "requisitos": "Con tarjeta de débito Macro. El banco no publica el tope de reintegro.",
       "zona": "Santa Fe",
-      "vigencia_desde": "2026-09-25",
+      "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-02-28",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Gastronomia): 15% de reintegro General / 15% de reintegro General"
+          "fecha": "2027-01-01",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Gastronomia): 15% de reintegro General"
         }
       ],
       "origen": "macro-api",
@@ -54660,7 +54780,7 @@
       "requisitos": "Con tarjeta de débito Macro. El banco no publica el tope de reintegro.",
       "zona": "Santa Fe",
       "vigencia_desde": "2027-01-01",
-      "vigencia_hasta": "2027-02-28",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -54672,7 +54792,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-santa-fe-valentinos-todos-20",
@@ -54739,12 +54860,12 @@
       "vigencia_desde": "2026-11-13",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 10% de reintegro General / 5% de reintegro General"
         }
       ],
@@ -54808,16 +54929,16 @@
       "tope_publicado": false,
       "requisitos": "Con tarjeta de crédito Macro. Además, 3 cuotas sin interés. El banco no publica el tope de reintegro.",
       "zona": "Santa Fe",
-      "vigencia_desde": "2026-11-03",
+      "vigencia_desde": "2027-01-04",
       "vigencia_hasta": "2027-02-28",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 15% y hasta 3 cuotas sin interés General / 15% y hasta 3 cuotas sin interés General"
+          "fecha": "2027-01-01",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Indumentaria): 15% y hasta 3 cuotas sin interés General"
         }
       ],
       "origen": "macro-api",
@@ -54877,7 +54998,7 @@
       "requisitos": "Con tarjeta de crédito Macro. El banco no publica el tope de reintegro.",
       "zona": "Santa Fe",
       "vigencia_desde": "2026-08-14",
-      "vigencia_hasta": "2027-05-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -54889,7 +55010,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-santa-fe-delivery-pet-food-rafaela-todos-20",
@@ -55012,16 +55134,16 @@
       "tope_publicado": false,
       "requisitos": "Con tarjeta de crédito Macro. Además, 12 cuotas sin interés. El banco no publica el tope de reintegro.",
       "zona": "Santa Fe",
-      "vigencia_desde": "2026-10-21",
+      "vigencia_desde": "2027-01-04",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 15% y hasta 12 cuotas sin interés General / 15% y hasta 12 cuotas sin interés General"
+          "fecha": "2027-01-01",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Otros Beneficios): 15% y hasta 12 cuotas sin interés General"
         }
       ],
       "origen": "macro-api",
@@ -55613,7 +55735,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Tope de reintegro: $5.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Santa Fe",
       "vigencia_desde": "2026-08-10",
-      "vigencia_hasta": "2027-01-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -55625,7 +55747,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-santa-fe-pescaderia-santa-lucia-mie-15",
@@ -55940,12 +56063,12 @@
       "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-02-28",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 10% de reintegro General"
         }
       ],
@@ -55972,12 +56095,12 @@
       "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-S, Supermercados): 10% de reintegro General"
         }
       ],
@@ -57450,7 +57573,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Solo para clientes Macro Selecta. Tope de reintegro: $30.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Córdoba",
       "vigencia_desde": "2026-12-01",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -57462,7 +57585,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-cordoba-arizona-todos-20",
@@ -57645,7 +57769,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Con Macro Selecta, 20%. Solo para clientes Macro Selecta. Además, 3 cuotas sin interés. Tope de reintegro: $20.000 (el banco no aclara si es por mes o por compra).",
       "zona": "Córdoba",
       "vigencia_desde": "2026-07-01",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -57657,7 +57781,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-cordoba-hotel-el-potrerillo-de-larreta-todos-10",
@@ -57723,7 +57848,7 @@
       "requisitos": "Con tarjeta de crédito Macro. Solo para clientes Macro Selecta. Además, 12 cuotas sin interés. El banco no publica el tope de reintegro.",
       "zona": "Córdoba",
       "vigencia_desde": "2026-10-01",
-      "vigencia_hasta": "2027-03-31",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.macro.com.ar/beneficios",
       "verificado": "2026-12-31",
       "fuentes": [
@@ -57735,7 +57860,8 @@
         }
       ],
       "origen": "macro-api",
-      "confianza": "alta"
+      "confianza": "alta",
+      "baja_motivo": "Macro dejó de listarla en su catálogo completo (lectura del 2027-01-01)."
     },
     {
       "id": "macro-api-cordoba-la-olivia-hotel-boutique-web-todos-10",
@@ -59109,7 +59235,7 @@
       "requisitos": "Pagando con QR desde MODO o desde la app de un banco adherido, con tarjeta de crédito, débito o prepaga. Bancos: Nación, Santander, BBVA, Galicia, Santa Fe, Entre Ríos, San Juan, Santa Cruz, Credicoop, Supervielle, Comafi, Columbia, ICBC, Macro, Ciudad, Bancor, Hipotecario y Montemar, y las billeteras YOY y Buepp. Sin tope de reintegro. No vale con NFC, ni en coto.com.ar, ni con American Express. No incluye carnes, pollo, harina, azúcar, aceite, leches infantiles, gaseosas de Coca-Cola, vinos premium, electro ni productos que ya tengan otra promo. No se suma con otras promos bancarias.",
       "zona": "Nacional",
       "vigencia_desde": "2026-11-01",
-      "vigencia_hasta": "2027-02-28",
+      "vigencia_hasta": "2026-12-31",
       "fuente": "https://www.modo.com.ar/promos/coto-noviembre26",
       "verificado": "2026-12-28",
       "fuentes": [
@@ -59277,7 +59403,8 @@
         "ciudad",
         "buepp",
         "hipotecario"
-      ]
+      ],
+      "baja_motivo": "Las bases de MODO (coto-noviembre26) decían vigencia hasta el 31/12/2026; el 1/1/2027 MODO ya no la publica y Comafi dejó de listar \"Coto 25% MODO martes\" desde el 29/12. Estaba cargada por error hasta el 28/02/2027."
     },
     {
       "id": "macro-api-misiones-ahora-estudiantes-jue-vie-15",
@@ -59577,12 +59704,12 @@
       "vigencia_desde": "2026-11-01",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-R, Turismo): 30% de reintegro Selecta"
         }
       ],
@@ -59939,10 +60066,10 @@
       "compra_minima": 35000,
       "zona": "AMBA",
       "vigencia_desde": "2026-11-07",
-      "vigencia_hasta": "2026-12-27",
+      "vigencia_hasta": "2027-01-31",
       "requisitos": "Viernes, sábados y domingos, pagando con el QR de MODO desde la app MODO o desde la app de tu banco. Compra mínima de $35.000. Sin tope: el descuento se hace en la caja. Solo compras presenciales en Diarco Barrio (también vale en las sucursales Diarco de Pilar, Chilecito, Chos Malal, El Bolsón, Pehuajó, Pico Truncado, Piedrabuena, Puerto Deseado, Rafaela y Trenque Lauquen). No incluye carnes, embutidos ni pollo, ni precios mayoristas. No se suma a otras promos bancarias ni de otras billeteras.",
       "fuente": "https://www.modo.com.ar/promos/diarcopueblo-pdv-nov26",
-      "verificado": "2026-12-09",
+      "verificado": "2027-01-01",
       "confianza": "alta",
       "fuentes": [
         {
@@ -59986,6 +60113,12 @@
           "nivel": 1,
           "fecha": "2026-12-09",
           "nota": "bases de MODO del 9/12: 20% en Diarco Pueblo, viernes, sabado, domingo, 2026-11-07 al 2026-12-27. Igual"
+        },
+        {
+          "url": "https://www.modo.com.ar/promos/diarcopueblo-pdv-nov26",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "bases de MODO del 1/1/2027: 20% viernes, sábados y domingos, sin tope, compra mínima $35.000, DESDE EL 07/11/2026 HASTA EL 31/01/2027 (antes decían hasta el 27/12). Mismas sucursales."
         }
       ]
     },
@@ -60562,16 +60695,16 @@
       "tope_publicado": false,
       "requisitos": "Con tarjeta de crédito Macro. El banco no publica el tope de reintegro.",
       "zona": "Provincia de Buenos Aires",
-      "vigencia_desde": "2026-11-05",
+      "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
-          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 35% de reintegro General / 35% reintegro General"
+          "fecha": "2027-01-01",
+          "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Otros Beneficios): 35% de reintegro General"
         }
       ],
       "origen": "macro-api",
@@ -60603,12 +60736,12 @@
       "vigencia_desde": "2026-11-05",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Gastronomia): 30% de reintegro Selecta"
         }
       ],
@@ -60864,12 +60997,12 @@
       "vigencia_desde": "2026-11-07",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-X, Gastronomia): 30% de reintegro Selecta"
         }
       ],
@@ -61940,7 +62073,7 @@
       "cuotas": 18,
       "requisitos": "Con tarjeta de crédito Mastercard Galicia, en productos seleccionados. Vale por MODO, Google Pay y Apple Pay; no con otras billeteras ni con débito. Con Visa o American Express Galicia son hasta 12 cuotas.",
       "vigencia_desde": "2026-11-26",
-      "vigencia_hasta": "2026-12-31",
+      "vigencia_hasta": "2027-01-31",
       "fuentes": [
         {
           "url": "https://www.fravega.com/e/promociones/",
@@ -61978,7 +62111,8 @@
           "fecha": "2026-12-27",
           "nota": "lectura desde la PC de Lucía del 27/12: Galicia hasta 18 cuotas con Mastercard, del 01/12/2026 al 31/12/2026. Igual que el 20/12"
         }
-      ]
+      ],
+      "vigencia_asumida": "2027-01-01"
     },
     {
       "descuento_pct": 0,
@@ -64250,12 +64384,12 @@
       "vigencia_desde": "2027-01-06",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-Q, Turismo): 10% y hasta 12 cuotas sin interés Selecta"
         }
       ],
@@ -64284,12 +64418,12 @@
       "vigencia_desde": "2027-01-01",
       "vigencia_hasta": "2027-03-31",
       "fuente": "https://www.macro.com.ar/beneficios",
-      "verificado": "2026-12-31",
+      "verificado": "2027-01-01",
       "fuentes": [
         {
           "url": "https://www.macro.com.ar/beneficios",
           "nivel": 1,
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-01",
           "nota": "Catálogo de Macro en MODO; provincia según la API de Macro del 28/10/2026 (AR-B, Indumentaria): 20% y hasta 12 cuotas sin interés General"
         }
       ],
@@ -64463,6 +64597,56 @@
           "fecha": "2026-12-31",
           "nota": "Comafi supermercados (lectura de GitHub 31/12, sin detalle): \"Coto | 30% | MODO | Del 30 al 31 de Diciembre\". Coincide con las bases de MODO."
         }
+      ]
+    },
+    {
+      "id": "modo-makro-jueves-20",
+      "medio": "modo",
+      "medio_nombre": "MODO",
+      "rubro": "supermercados",
+      "comercios": [
+        "Makro"
+      ],
+      "dias": [
+        "jueves"
+      ],
+      "descuento_pct": 20,
+      "tope_monto": null,
+      "tope_periodo": null,
+      "tope_publicado": false,
+      "requisitos": "20% de reintegro los jueves pagando con el QR de MODO (desde la app MODO o la de tu banco) con tarjeta de crédito, débito o prepaga de un banco adherido. Solo en el local: no vale para compras online. El reintegro llega a la cuenta del banco con el que pagaste.",
+      "zona": "Nacional",
+      "vigencia_desde": "2026-11-01",
+      "vigencia_hasta": "2027-01-31",
+      "fuente": "https://www.modo.com.ar/promos/makro-noviembre26",
+      "fuentes": [
+        {
+          "url": "https://www.modo.com.ar/promos/makro-noviembre26",
+          "nivel": 1,
+          "fecha": "2027-01-01",
+          "nota": "bases de MODO del 1/1/2027: 20% en Makro los jueves, del 01/11/2026 al 31/01/2027, solo presencial con QR; el campo de tope viene cortado (\"$20\"), por eso queda como tope no publicado."
+        }
+      ],
+      "verificado": "2027-01-01",
+      "confianza": "alta",
+      "bancos": [
+        "bna_mas",
+        "santander",
+        "bbva",
+        "galicia",
+        "santa_fe",
+        "san_juan",
+        "santa_cruz",
+        "credicoop",
+        "supervielle",
+        "comafi",
+        "columbia",
+        "icbc",
+        "yoy",
+        "macro",
+        "ciudad",
+        "buepp",
+        "hipotecario"
       ]
     }
   ]
