@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "promos": [
     {
       "id": "mp-coto-viernes",
@@ -483,7 +483,7 @@
       "vigencia_desde": "2026-12-07",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.iprofesional.com/finanzas/461581-que-supermercados-ofrecen-descuentos-de-hasta-35-por-ciento-durante-agosto-de-2026",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "fuentes": [
         {
@@ -587,7 +587,7 @@
       "vigencia_desde": "2026-08-01",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "fuentes": [
         {
@@ -15404,7 +15404,7 @@
       "vigencia_desde": "2026-02-03",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.modo.com.ar/promos/20-comafi-changomas-feb26",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "fuentes": [
         {
@@ -24834,7 +24834,7 @@
           "nota": "bases de MODO del 1/1/2027: 20% en Jumbo martes y jueves, compras desde $100.000, vigencia extendida: del 01/11/2026 al 31/01/2027."
         }
       ],
-      "verificado": "2027-01-01"
+      "verificado": "2027-01-02"
     },
     {
       "id": "modo-disco-viernes-sabado-20",
@@ -25015,7 +25015,7 @@
           "nota": "bases de MODO de enero (slug nuevo, leídas el 1/1/2027): Vea viernes, del 01/01/2027 al 31/01/2027, compras desde $60.000 (en diciembre era $100.000); el campo de tope viene cortado (\"$25\"), coincide con el $25.000 de diciembre."
         }
       ],
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "bancos": [
         "bna_mas",
@@ -32549,7 +32549,7 @@
       "tope_periodo": "semanal",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2026-11-10",
+      "verificado": "2027-01-02",
       "id": "icbc-farmacity-gtl-simplicity-viernes-20",
       "medio": "icbc",
       "medio_nombre": "ICBC",
@@ -33101,7 +33101,7 @@
       "tope_periodo": null,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "id": "comafi-coto-martes-30",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -33480,7 +33480,7 @@
       "tope_periodo": "semanal",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "id": "comafi-makro-miercoles-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -34344,7 +34344,7 @@
       "tope_periodo": "mensual",
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "id": "comafi-petshops-mar-jue-20",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
@@ -39152,7 +39152,7 @@
       "tope_publicado": false,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -39670,7 +39670,7 @@
       "tope_publicado": true,
       "zona": "Nacional",
       "confianza": "alta",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "medio": "comafi",
       "medio_nombre": "Banco Comafi",
       "fuentes": [
@@ -42504,7 +42504,7 @@
       "vigencia_desde": "2026-09-15",
       "vigencia_hasta": "2027-01-31",
       "fuente": "https://www.promocionescomafi.com/beneficios.aspx",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "fuentes": [
         {
@@ -60069,7 +60069,7 @@
       "vigencia_hasta": "2027-01-31",
       "requisitos": "Viernes, sábados y domingos, pagando con el QR de MODO desde la app MODO o desde la app de tu banco. Compra mínima de $35.000. Sin tope: el descuento se hace en la caja. Solo compras presenciales en Diarco Barrio (también vale en las sucursales Diarco de Pilar, Chilecito, Chos Malal, El Bolsón, Pehuajó, Pico Truncado, Piedrabuena, Puerto Deseado, Rafaela y Trenque Lauquen). No incluye carnes, embutidos ni pollo, ni precios mayoristas. No se suma a otras promos bancarias ni de otras billeteras.",
       "fuente": "https://www.modo.com.ar/promos/diarcopueblo-pdv-nov26",
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "fuentes": [
         {
@@ -62293,7 +62293,7 @@
     },
     {
       "zona": "Nacional",
-      "verificado": "2026-12-09",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "tope_publicado": true,
       "id": "macro-modo-farmacity-lunes-10",
@@ -62339,7 +62339,7 @@
     },
     {
       "zona": "Nacional",
-      "verificado": "2026-12-09",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "tope_publicado": true,
       "id": "macro-modo-simplicity-lunes-10",
@@ -64627,7 +64627,7 @@
           "nota": "bases de MODO del 1/1/2027: 20% en Makro los jueves, del 01/11/2026 al 31/01/2027, solo presencial con QR; el campo de tope viene cortado (\"$20\"), por eso queda como tope no publicado."
         }
       ],
-      "verificado": "2027-01-01",
+      "verificado": "2027-01-02",
       "confianza": "alta",
       "bancos": [
         "bna_mas",
@@ -64648,6 +64648,265 @@
         "buepp",
         "hipotecario"
       ]
+    },
+    {
+      "id": "modo-openfarma-martes-15",
+      "medio": "modo",
+      "medio_nombre": "MODO",
+      "rubro": "farmacia",
+      "comercios": [
+        "Openfarma"
+      ],
+      "dias": [
+        "martes"
+      ],
+      "descuento_pct": 15,
+      "tope_monto": null,
+      "tope_periodo": null,
+      "tope_publicado": false,
+      "requisitos": "15% de reintegro los martes comprando en la tienda online de Openfarma con el botón de pago de MODO, con tarjeta de crédito, débito o prepaga de un banco adherido. Compra mínima $85.000. No vale pagando con transferencia. El reintegro llega a la cuenta del banco con el que pagaste.",
+      "zona": "Nacional",
+      "vigencia_desde": "2026-12-01",
+      "vigencia_hasta": "2027-02-23",
+      "fuente": "https://www.modo.com.ar/promos/openfarma-dic26",
+      "fuentes": [
+        {
+          "url": "https://www.modo.com.ar/promos/openfarma-dic26",
+          "nivel": 1,
+          "fecha": "2027-01-02",
+          "nota": "bases de MODO del 2/1/2027: 15% en Openfarma online los martes, del 01/12/2026 al 23/02/2027, compra mínima $85.000; el campo de tope viene cortado (\"$13\"), por eso queda como tope no publicado."
+        }
+      ],
+      "verificado": "2027-01-02",
+      "confianza": "alta",
+      "bancos": [
+        "bna_mas",
+        "santander",
+        "galicia",
+        "bbva",
+        "macro",
+        "credicoop",
+        "icbc",
+        "supervielle",
+        "ciudad",
+        "santa_fe",
+        "hipotecario",
+        "entre_rios",
+        "san_juan",
+        "santa_cruz",
+        "buepp",
+        "yoy",
+        "comafi"
+      ]
+    },
+    {
+      "id": "modo-vacalin-lun-jue-vie-20",
+      "medio": "modo",
+      "medio_nombre": "MODO",
+      "rubro": "hogar",
+      "comercios": [
+        "Vacalin"
+      ],
+      "dias": [
+        "lunes",
+        "jueves",
+        "viernes"
+      ],
+      "descuento_pct": 20,
+      "tope_monto": null,
+      "tope_periodo": null,
+      "tope_publicado": false,
+      "requisitos": "20% de reintegro los lunes, jueves y viernes comprando en la tienda online de Vacalin con el botón de pago de MODO, con tarjeta de crédito, débito o prepaga de un banco adherido. Compra mínima $30.000. No vale pagando con transferencia. El reintegro llega a la cuenta del banco con el que pagaste.",
+      "zona": "Nacional",
+      "vigencia_desde": "2026-11-02",
+      "vigencia_hasta": "2027-01-29",
+      "fuente": "https://www.modo.com.ar/promos/vacalin-nov26",
+      "fuentes": [
+        {
+          "url": "https://www.modo.com.ar/promos/vacalin-nov26",
+          "nivel": 1,
+          "fecha": "2027-01-02",
+          "nota": "bases de MODO del 2/1/2027: 20% en Vacalin online lunes, jueves y viernes, del 02/11/2026 al 29/01/2027, compra mínima $30.000; el campo de tope viene cortado (\"$10\"), por eso queda como tope no publicado."
+        }
+      ],
+      "verificado": "2027-01-02",
+      "confianza": "alta",
+      "bancos": [
+        "bna_mas",
+        "santander",
+        "galicia",
+        "bbva",
+        "macro",
+        "credicoop",
+        "icbc",
+        "supervielle",
+        "ciudad",
+        "santa_fe",
+        "hipotecario",
+        "entre_rios",
+        "san_juan",
+        "santa_cruz",
+        "buepp",
+        "yoy",
+        "comafi"
+      ]
+    },
+    {
+      "id": "modo-leloir-beauty-lunes-10",
+      "medio": "modo",
+      "medio_nombre": "MODO",
+      "rubro": "belleza",
+      "comercios": [
+        "Leloir Beauty Store"
+      ],
+      "dias": [
+        "lunes"
+      ],
+      "descuento_pct": 10,
+      "tope_monto": null,
+      "tope_periodo": null,
+      "tope_publicado": false,
+      "requisitos": "10% de reintegro los lunes comprando en la tienda online de Leloir Beauty Store con el botón de pago de MODO, con tarjeta de crédito, débito o prepaga de un banco adherido. Compra mínima $75.000. No vale pagando con transferencia. El reintegro llega a la cuenta del banco con el que pagaste.",
+      "zona": "Nacional",
+      "vigencia_desde": "2026-11-16",
+      "vigencia_hasta": "2027-04-26",
+      "fuente": "https://www.modo.com.ar/promos/leloir-beautystore-nov26",
+      "fuentes": [
+        {
+          "url": "https://www.modo.com.ar/promos/leloir-beautystore-nov26",
+          "nivel": 1,
+          "fecha": "2027-01-02",
+          "nota": "bases de MODO del 2/1/2027: 10% en Leloir Beauty Store online los lunes, del 16/11/2026 al 26/04/2027, compra mínima $75.000; el campo de tope viene cortado (\"$8\"), por eso queda como tope no publicado."
+        }
+      ],
+      "verificado": "2027-01-02",
+      "confianza": "alta",
+      "bancos": [
+        "bna_mas",
+        "santander",
+        "galicia",
+        "bbva",
+        "macro",
+        "credicoop",
+        "icbc",
+        "supervielle",
+        "ciudad",
+        "santa_fe",
+        "hipotecario",
+        "entre_rios",
+        "san_juan",
+        "santa_cruz",
+        "buepp",
+        "yoy",
+        "comafi"
+      ]
+    },
+    {
+      "id": "cuotas-icbc-fravega-modo-9",
+      "medio": "icbc",
+      "medio_nombre": "ICBC",
+      "rubro": "electro",
+      "comercios": [
+        "Frávega"
+      ],
+      "dias": [
+        "lunes",
+        "martes",
+        "miercoles",
+        "jueves",
+        "viernes",
+        "sabado",
+        "domingo"
+      ],
+      "descuento_pct": 0,
+      "cuotas": 9,
+      "tope_monto": null,
+      "tope_periodo": null,
+      "requisitos": "Hasta 9 cuotas sin interés en fravega.com pagando con MODO con tarjeta de crédito Visa o Mastercard de ICBC. No acumulable con otras promociones. No vale con tarjetas corporativas ni para clientes que solo tienen caja de ahorro en ICBC.",
+      "zona": "Nacional",
+      "vigencia_desde": "2026-07-03",
+      "vigencia_hasta": "2027-01-31",
+      "fuente": "https://www.modo.com.ar/promos/9-fravega-icbc-jul26",
+      "fuentes": [
+        {
+          "url": "https://www.modo.com.ar/promos/9-fravega-icbc-jul26",
+          "nivel": 1,
+          "fecha": "2027-01-02",
+          "nota": "bases de MODO del 2/1/2027 (legal de ICBC): hasta 9 cuotas sin interés con crédito Visa y Mastercard ICBC, tienda online fravega.com, del 03/07/2026 al 31/01/2027."
+        }
+      ],
+      "verificado": "2027-01-02",
+      "confianza": "alta"
+    },
+    {
+      "id": "cuotas-bbva-farmacity-simplicity-gtl-lunes-3",
+      "medio": "bbva",
+      "medio_nombre": "BBVA",
+      "rubro": "farmacia",
+      "comercios": [
+        "Farmacity",
+        "Simplicity",
+        "Get The Look"
+      ],
+      "dias": [
+        "lunes"
+      ],
+      "descuento_pct": 0,
+      "cuotas": 3,
+      "tope_monto": null,
+      "tope_periodo": null,
+      "requisitos": "Los lunes, hasta 3 cuotas sin interés en farmacity.com, simplicity.com.ar y getthelook.com.ar pagando con MODO (o con el QR MODO desde la app BBVA) con tarjeta de crédito BBVA. No vale con Mercado Pago, Ualá ni otras billeteras, ni con tarjetas corporativas.",
+      "zona": "Nacional",
+      "vigencia_desde": "2027-01-01",
+      "vigencia_hasta": "2027-01-31",
+      "fuente": "https://www.modo.com.ar/promos/2701-bbva-farmacity-simplicity-getthelook-3csi",
+      "fuentes": [
+        {
+          "url": "https://www.modo.com.ar/promos/2701-bbva-farmacity-simplicity-getthelook-3csi",
+          "nivel": 1,
+          "fecha": "2027-01-02",
+          "nota": "bases de MODO del 2/1/2027 (legal de BBVA): lunes del 01/01/2027 al 31/01/2027, hasta 3 cuotas con crédito BBVA, tiendas online Farmacity, Simplicity y Get The Look."
+        }
+      ],
+      "verificado": "2027-01-02",
+      "confianza": "alta"
+    },
+    {
+      "id": "cuotas-supervielle-prestigio-9",
+      "medio": "supervielle",
+      "medio_nombre": "Supervielle",
+      "rubro": "hogar",
+      "comercios": [
+        "Prestigio"
+      ],
+      "dias": [
+        "lunes",
+        "martes",
+        "miercoles",
+        "jueves",
+        "viernes",
+        "sabado",
+        "domingo"
+      ],
+      "descuento_pct": 0,
+      "cuotas": 9,
+      "tope_monto": null,
+      "tope_periodo": null,
+      "requisitos": "Hasta 9 cuotas sin interés en locales de Prestigio adheridos y en prestigio.com.ar con tarjeta de crédito Visa o Mastercard de Supervielle que forme parte de un paquete. Vale pagando con la tarjeta o con MODO; no con otras billeteras. No aplica a tarjetas corporativas.",
+      "zona": "Nacional",
+      "vigencia_desde": "2026-12-01",
+      "vigencia_hasta": "2027-03-31",
+      "fuente": "https://www.modo.com.ar/promos/9csi-supervielle-prestigio-dic26",
+      "fuentes": [
+        {
+          "url": "https://www.modo.com.ar/promos/9csi-supervielle-prestigio-dic26",
+          "nivel": 1,
+          "fecha": "2027-01-02",
+          "nota": "bases de MODO del 2/1/2027 (legal de Supervielle): hasta 9 cuotas sin interés en Prestigio, presencial y online, con crédito Visa/Mastercard de paquete, del 01/12/2026 al 31/03/2027."
+        }
+      ],
+      "verificado": "2027-01-02",
+      "confianza": "alta"
     }
   ]
 }

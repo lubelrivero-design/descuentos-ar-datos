@@ -1,5 +1,44 @@
 # Cambios
 
+## 2027-01-02 — 6 altas de MODO (3 reintegros online y 3 de cuotas), 16 promos reconfirmadas, ninguna baja. Macro no se pudo leer
+
+**1193 promos (ayer 1187).** Ninguna baja, ninguna revivida. `validar.js --arreglar` salió sin errores: siguen 5 con vigencia asumida (las cuotas de Frávega), 0 de riesgo sin cruzar, 0 con una sola fuente de prensa. Con el mismo cálculo (confianza no baja, con días y vigentes hoy) hay **158 visibles** (ayer 152).
+
+- Macro (`node tools/cargar-macro.js`): `Macro: 28 promos en porcentaje armadas de 7077 filas (1119 de MODO quedan afuera por no tener provincia conocida, 5927 ya vencidas) · 0 altas · 0 renovadas · 0 revividas · 0 bajas · 0 ya estaban cargadas a mano · LECTURA VIEJA: no se renovó ni se dio de baja nada`. **Macro vino vacía hoy**; queda la lectura del 1/1. No toqué sus promos.
+
+### Cómo se juntó el texto
+A las 07:30 `crudo/` tenía la lectura del 1/1 (el cron de las 7 no había corrido). **Disparé el workflow completo a mano** y llegó a las 07:42 ("Texto de las fuentes al 2027-01-02 07:42"). 32 fuentes con `leido` de hoy.
+- **No se pudieron leer hoy** (no borré nada): **Macro** (vacía), **Coto** (timeout; queda la del 30/12), Frávega (bloqueo; queda la de casa del 27/12), ICBC (timeout; queda la del 8/11), La Anónima, Maxiconsumo, Patagonia, Supervielle e YPF (vacías), Personal Pay y Yaguar (bloqueo). Santander con `ERROR:`: no toqué sus promos.
+
+### Altas (6), todas con las bases de MODO de hoy (nivel 1, nacional, online salvo Prestigio)
+- **`modo-openfarma-martes-15`**: Openfarma online 15% los martes con MODO, compra mínima $85.000, del 01/12/2026 al 23/02/2027.
+- **`modo-vacalin-lun-jue-vie-20`**: Vacalin online 20% lunes, jueves y viernes con MODO, compra mínima $30.000, hasta el 29/01/2027. `cruzar.js` la muestra también en Credicoop (mismo slug "20% MODO lunes-jueves-viernes").
+- **`modo-leloir-beauty-lunes-10`**: Leloir Beauty Store online 10% los lunes con MODO, compra mínima $75.000, hasta el 26/04/2027.
+  - En las tres **el campo de tope viene cortado en `crudo/modo.txt`** ("$13", "$10", "$8") y el legal llega truncado antes del punto del tope, así que van con **tope no publicado** (como Makro ayer). Llevan los bancos adheridos de sus bases.
+- **`cuotas-icbc-fravega-modo-9`**: hasta 9 cuotas sin interés en fravega.com con crédito ICBC pagando con MODO, hasta el 31/01/2027. **No confirma `cuotas-modo-fravega-9`**: es la promo propia de ICBC, no la de "MODO hasta 12 cuotas" del legal de Frávega.
+- **`cuotas-bbva-farmacity-simplicity-gtl-lunes-3`**: lunes de enero, hasta 3 cuotas con crédito BBVA vía MODO en Farmacity, Simplicity y Get The Look online.
+- **`cuotas-supervielle-prestigio-9`**: hasta 9 cuotas en Prestigio (locales adheridos y online) con crédito Supervielle de paquete, hasta el 31/03/2027.
+
+### Reconfirmadas (16, solo `verificado` a hoy)
+- Las promos de MODO cuyas bases siguen publicadas igual hoy: Jumbo, Makro, Día, Vea, ChangoMás, Diarco Barrio/Pueblo, ICBC Farmacity/GTL/Simplicity viernes, Macro Farmacity y Simplicity lunes. El bloque `=== DETALLE` de hoy es idéntico al de ayer.
+- Las 7 de Comafi confirmadas ayer (Coto martes 30/35%, Makro miércoles, Makro 3 cuotas, pet shops, Puppis, Rappi ÚNICO, ChangoMás martes): el listado de supermercados de hoy es el mismo que el del 1/1.
+
+### Agenda (pidió 8: dr-ahorro, fravega, comafi, modo, maxiconsumo, vital, yaguar, shell). Se trabajaron las 8, pero varias sin nada que sacar:
+- **modo**: trabajada (ver arriba). **Quedan sin cargar**: Mayorista Nini, Almacor, Josimar, Granja Benedetti, Paco García, El Túnel, Toledo, Petrelli, Mercado Municipal (zona local sin aclarar); 47 Street y Seven Sport (30%: piden cruce con otra fuente); EXTY, TelePASE, transporte Macro, WICO, YPF Selecta, Tienda Nova, Galicia Éminent pinturerías (sin lista de comercios), Compra Gamer, Quilmes Rock, Samsung, Jugueterías, Simmons/Belmo. BedTime y SommierCenter vencen el 4/1 y Cooperativa Obrera Tres Arroyos hoy: no las cargué.
+- **comafi**: listado igual al de ayer (reconfirmé sus 7). El resto de los rubros sigue en Cloudflare.
+- **fravega**: bloqueada desde GitHub; la lectura de casa del 27/12 ya estaba trabajada. **Las 5 cuotas asumidas siguen sin confirmar**: hace falta una lectura desde la PC de Lucía.
+- **dr-ahorro**: la página trae solo productos y notas del blog, ninguna promo bancaria.
+- **vital**: solo el menú de días y medios de pago; las promos deben estar en imágenes. Nada cargable.
+- **shell**: Shell Box Club, 10% en V-Power, tiendas y lubricantes para socios de la app (es un programa de puntos, no un medio de pago). Nada cargable.
+- **maxiconsumo**: vino vacía hoy (queda la del 31/12, que no trae promos en texto).
+- **yaguar**: bloqueada por Cloudflare desde noviembre.
+
+### Para Lucía
+- Fuentes caídas que pesan: **Macro vacía** (el script no renovó nada), **Coto** y **ICBC** con timeout, Supervielle vacía desde noviembre.
+- Receta de MODO: el campo `tope` y el `legal` de las promos que organiza MODO llegan cortados (el tope a los pocos caracteres, el legal a ~1.500). Si se alargan, esas promos pueden llevar el tope real.
+- La cola grande sigue siendo el rollover: Carrefour, ChangoMás, Jumbo, Disco, Vea, Easy, Diarco y Ciudad tienen texto de hoy y muchas de sus promos quedaron sin estirar el 1/1. Hoy no llegué a trabajarlas.
+
+
 ## 2027-01-01 — Rollover de enero: 11 estiradas, 18 confirmadas con texto de hoy, 1 alta, 1 revivida, 1 retirada. **Visibles: 94 (ayer 362)**
 
 **1187 promos (ayer 1186).** **Se ven hoy 94** (ayer 362). De esas, Macro 24 (ayer 161). La caída es el cierre de mes: casi todo vencía el 31/12, **141 promos llevaban más de 10 días sin releerse y por regla no se estiraron**. Quedan con su fecha del 31/12, sin `baja_motivo`, y vuelven en cuanto una fuente las confirme. `validar.js --arreglar` salió sin errores: 5 con vigencia asumida, 0 de riesgo sin cruzar, 0 con una sola fuente de prensa.
